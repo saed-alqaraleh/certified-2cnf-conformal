@@ -1,0 +1,31 @@
+{
+  "vote_counts": {
+    "00": 2,
+    "01": 2,
+    "10": 1,
+    "11": 0
+  },
+  "annotations": 5,
+  "quadratic_size": 3,
+  "interval_size": 4,
+  "fixed_false": [
+    "admiration",
+    "approval",
+    "annoyance",
+    "gratitude"
+  ],
+  "selection": {
+    "status": "Post hoc illustration from the frozen GoEmotions-6 test results",
+    "eligibility": [
+      "Common-pool candidate whose union is excluded by quadratic 2-CNF and admitted by the marginal interval",
+      "Each constituent contributes exactly one exclusive label",
+      "Quadratic set with exact cardinality three, two free labels and one binary exclusion"
+    ],
+    "priority": [
+      "Prefer a shared active label",
+      "Then prefer candidates with neither alternative containing neutral",
+      "Then prefer a four-vector marginal interval",
+      "Then select the earliest test region, keeping the first enumerated candidate within a tied region"
+    ]
+  }
+}

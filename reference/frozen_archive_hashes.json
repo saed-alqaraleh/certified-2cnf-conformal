@@ -1,0 +1,9 @@
+{
+  "plans/RD2CNF_PhaseB2_Addendum_Plan.md": "4120e4d7aa7fc0dd2c2116c12a19f1d5cfdf4cc4d61b1f26b09d4689da19d967",
+  "plans/RD2CNF_PhaseB_Frozen_Analysis_Plan.md": "ac321dc21e2d4629af299aedd9878c37a1d33fb69c33b554725c5cb8a6cedf3e",
+  "reference/CONFIRM_LOCK.json": "1ca3b6c479f641b714f74aedd3e1db0f5057c57bf394df31c7bc9a91663d8b4d",
+  "reference/ingestion_report.json": "4817987719d890703be51f07218e7b7ff5531ba8326401b75ce498894891d438",
+  "reference/source/rd2cnf_phaseB.py": "c578029b3af92a67de4a7e23b55dd3f7ad13666176fc163f5ca38597bde46484",
+  "reference/source/rd2cnf_phaseB2.py": "b0c12112617ca7275e6bd88a82a427f4e9ca567e52b4314c351d9dd3573c9e7b",
+  "reference/source/rd2cnf_validate_results.py": "3bbe4ba70287742e29bc75a1e86a09b0c0c1a702b9c950fb75be242bb938bb42"
+}

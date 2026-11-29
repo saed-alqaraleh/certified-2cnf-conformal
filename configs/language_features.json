@@ -1,0 +1,81 @@
+{
+  "goemotions": {
+    "config": {
+      "SPLIT_SEED": 20261020,
+      "MAX_COMMENTS": 6000,
+      "SPLITS": [
+        3200,
+        800,
+        1000,
+        1000
+      ],
+      "ENCODER_MODEL": "sentence-transformers/all-MiniLM-L6-v2",
+      "MAX_SEQUENCE_LENGTH": 256,
+      "EMBED_BATCH_SIZE": 64,
+      "HEAD_SEEDS": [
+        11,
+        23,
+        37
+      ],
+      "WEIGHT_DECAYS": [
+        0.0001,
+        0.001
+      ],
+      "PAIR_WEIGHT_DECAYS": [
+        0.001,
+        0.01,
+        0.05
+      ],
+      "HEAD_EPOCHS": 14,
+      "ALPHA": 0.1,
+      "CPU_BUDGET_MINUTES": 90,
+      "BOOTSTRAP_RESAMPLES": 1000,
+      "BOOTSTRAP_SEED": 20261020,
+      "CPU_ONLY": true
+    },
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "original_config_sha256": "8d8d2f2e0c60b6995cdf8a43b2c7b675b83a4e3fffd07ef6faf99bdb0bbf8b11",
+    "original_source_sha256": "6ee4d19ad73a2a63e6340383b122b080755b2829d7adeee0aab36e37efbda31f"
+  },
+  "redocred": {
+    "config": {
+      "SPLIT_SEED": 20261021,
+      "DOC_SPLITS": [
+        900,
+        250,
+        350,
+        350
+      ],
+      "ENCODER_MODEL": "sentence-transformers/all-MiniLM-L6-v2",
+      "MAX_SEQUENCE_LENGTH": 256,
+      "EMBED_BATCH_SIZE": 256,
+      "FORCE_CPU_ENCODING": false,
+      "MAX_WORKERS": 2,
+      "HEAD_SEEDS": [
+        11,
+        23,
+        37
+      ],
+      "HEAD_EPOCHS": 14,
+      "ALPHA": 0.1,
+      "ALPHAS_PARETO": [
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "POS_CAP_ABLATION_GRID": [
+        0.0,
+        0.05,
+        0.15,
+        0.5,
+        99.0
+      ],
+      "BOOTSTRAP_RESAMPLES": 1000,
+      "BOOTSTRAP_SEED": 20261021
+    },
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "original_config_sha256": "9b1fe12d5d0d9784b7e2cb4d82aca3c3423a1b926309e0f42590d92cebe3f46f",
+    "original_source_sha256": "0087cd80e53399b1c5a1af158b2b2354b46602a12ea51da8e93b4cc49797d512"
+  }
+}

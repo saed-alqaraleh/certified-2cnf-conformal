@@ -1,0 +1,60 @@
+{
+  "goe_split_sizes": {
+    "assess": 999,
+    "cal": 1000,
+    "fit": 3200,
+    "tune": 801
+  },
+  "goe_pool": 6000,
+  "goe_components": {
+    "assess": 796,
+    "cal": 810,
+    "fit": 2559,
+    "tune": 633
+  },
+  "redocred_pool_sizes": {
+    "assess": 350,
+    "cal": 350,
+    "fit": 900,
+    "tune": 250
+  },
+  "redocred_pool": 1850,
+  "redocred_internal_counts": {
+    "ReD_q28": {
+      "assess": [
+        336,
+        4208
+      ],
+      "cal": [
+        343,
+        4189
+      ],
+      "fit": [
+        859,
+        10555
+      ],
+      "tune": [
+        240,
+        3123
+      ]
+    },
+    "ReD_q6": {
+      "assess": [
+        280,
+        3026
+      ],
+      "cal": [
+        278,
+        2885
+      ],
+      "fit": [
+        698,
+        7393
+      ],
+      "tune": [
+        207,
+        2258
+      ]
+    }
+  }
+}

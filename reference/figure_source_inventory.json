@@ -1,0 +1,67 @@
+{
+  "figures": [
+    {
+      "figure": 1,
+      "source": "fig1_overview.pdf",
+      "sha256": "367935e3d45f62af865f7a6fe8f21161a27a5cd10223784261c566e7f6732f8c",
+      "reference": "fig1_reference.png",
+      "clip_top_pt": 0
+    },
+    {
+      "figure": 2,
+      "source": "fig2_frontier.pdf",
+      "sha256": "8494641f16de245ab0dfba81dadbf6d0656d474b28492ba6cccd6bb9d7a30144",
+      "reference": "fig2_reference.png",
+      "clip_top_pt": 0
+    },
+    {
+      "figure": 3,
+      "source": "fig3_example.pdf",
+      "sha256": "ebb2287a54c550030512fd1f2a611438942cc03e33cc8c516a58f4b4b047bc24",
+      "reference": "fig3_reference.png",
+      "clip_top_pt": 34
+    },
+    {
+      "figure": 4,
+      "source": "fig3_coherence.pdf",
+      "sha256": "cb5e8ec620a1f6bd97f00c68bcf77e8c25806a15671252bf93fd01cea85bd279",
+      "reference": "fig4_reference.png",
+      "clip_top_pt": 0
+    },
+    {
+      "figure": 5,
+      "source": "fig4_coverage.pdf",
+      "sha256": "b78824ebada0a0777aff7ed6186485d6afa334ad188fe035dbe92ee2143947e9",
+      "reference": "fig5_reference.png",
+      "clip_top_pt": 0
+    }
+  ],
+  "render_dpi": 288,
+  "source_register_sha256": "9ddd8f549dc955bf904242659cb6ef2dd45aed981e8db8e1a7378811f9c86598",
+  "generated_tables": {
+    "supp_b2_provenance.tex": "c99948ec36e895fd576f2a6e6375d403b19010105bdc434bce40d49215cfdffb",
+    "supp_chimera.tex": "ece0d9aa7c2c4dec0e6d3ae23be4dc6221778ad855270a4014d82ae193ae6c8a",
+    "supp_e12_all.tex": "203384915d6d1d9e2abb440ea9e1a73cb1fbba17f082f09b973c0a7e4ca9fe8f",
+    "supp_e12_sizes.tex": "69ece4a1ed5ea2ba386331e669a122de3dc61414ce4f169f444bff8c707233df",
+    "supp_e4.tex": "4012c8d90780da34f9469405a75f0b9ad460098bd3ce032e62053bc1a560a6b8",
+    "supp_e5.tex": "0719f05cca45ef61714dae4526b3efdb330437968bbd52919e72feba3981c263",
+    "supp_full_calonly.tex": "f780697cf4057fdbbf41a362b5e84af1f8e5da64745bb46b7361156cc24c4eed",
+    "supp_full_primary.tex": "2aa085c5656567a462143ceae6c0afb548a8266e66b5a519c1a7a8d8b6370c0e",
+    "supp_full_testall.tex": "a6c6800a07b9c9231b8d7992fe078f3aa0b17f3a87409f2ee14413f3cd4052ce",
+    "supp_provenance.tex": "a929f4f084d8489623d58d9b0b1a68f5983a6e1e0779b0f310b42aebc55a9256",
+    "supp_selected.tex": "544e164aa4ca57c98843f20ac82616f623d4eeb5e09601150bccc92eb6259eed",
+    "supp_sensitivity.tex": "80d1291db8e239c97ca0947786637df27664c4ab70c83b3ff876f63c58cf017b",
+    "supp_tree_all.tex": "87e367e62a5c45e288c40f0211a975bbec7687d452e46d84a5b599ccaf51a5b0",
+    "supp_tree_coherence.tex": "21b9903e0c968fd12867de3801fc5f592f0a5084455583a6435b95f325e934b5",
+    "tab_annotation.tex": "65c623a3dfa2377f5ea327cd958c50fa7f3e510771b52896d37620fd976ff6df",
+    "tab_chimera.tex": "f67c3b9e4d304e28c7ec3780c0161f9e97451b29222bf2579b4acd183ab506d4",
+    "tab_contrasts.tex": "a7ae03e10757cce1e6a05749ef397a69d0ff0b6a5fc52d641981146d204ae7a5",
+    "tab_data.tex": "21c046ab20ba87c886d6fbcb33e1bb8ef7c52f8a9d6c2538f6c999652953ff37",
+    "tab_dev.tex": "db9e884f20ce6c77ace5ad787e07a6f9713a606777d617ce75d752adb105c5c5",
+    "tab_e6.tex": "799ac640565a5c73bd9c681dd3c195ddfcad520bb35d2148fe8f25422625e453",
+    "tab_primary.tex": "112d3d395ba145294f3a5e5b1e07dc1d79f21e8b47ea168a8e947cfbfb96dbee",
+    "tab_secondary.tex": "db681cfcb24457a067c4602c68f92133d41fe23b83bd3860791f9abfd047b90c",
+    "tab_timing.tex": "ebfebada24ff57054c15a7d8acbdabe448719c6e3c07532ac9d093bfef1cf783",
+    "tab_tree.tex": "446363bf40e354f7b27076b54eda60a4f062c544e26eb9fac5ebbd493119fbdf"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checkpoints": 20,
+  "cells": 960,
+  "scalar_checks": 14160,
+  "size_cells": 768,
+  "cluster_coverage_cells": 384,
+  "chimera_cells": 576,
+  "contrast_cells": 704,
+  "holm_comparisons": 16,
+  "additional_holm_comparisons": 20
+}

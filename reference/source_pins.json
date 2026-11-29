@@ -1,0 +1,7 @@
+{
+  "phaseB_script_sha256": "c578029b3af92a67de4a7e23b55dd3f7ad13666176fc163f5ca38597bde46484",
+  "script_sha256": "b0c12112617ca7275e6bd88a82a427f4e9ca567e52b4314c351d9dd3573c9e7b",
+  "addendum_plan_sha256": "4120e4d7aa7fc0dd2c2116c12a19f1d5cfdf4cc4d61b1f26b09d4689da19d967",
+  "frozen_config_sha256": "7c356c9d51924907dc0f0efe735f53dfc30e938461b4b61a5054d9135f067bd0",
+  "test_results_sha256": "99ee4db8b2f8ec4ee4035eae9eff8ed693b7562419d7a7a17b6fc82c65f4a3a2"
+}

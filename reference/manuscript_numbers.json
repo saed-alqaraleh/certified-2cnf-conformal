@@ -1,0 +1,7757 @@
+{
+ "goe_split_sizes": {
+  "assess": 999,
+  "cal": 1000,
+  "fit": 3200,
+  "tune": 801
+ },
+ "goe_pool": 6000,
+ "goe_components": {
+  "assess": 796,
+  "cal": 810,
+  "fit": 2559,
+  "tune": 633
+ },
+ "redocred_pool_sizes": {
+  "assess": 350,
+  "cal": 350,
+  "fit": 900,
+  "tune": 250
+ },
+ "redocred_pool": 1850,
+ "data.goe_test": {
+  "excluded_for_text_or_thread_overlap_with_internal_pool": 242,
+  "official_test_ids": 5427,
+  "test_comments_after_overlap_exclusion": 5185,
+  "test_comments_before_overlap_exclusion": 5427,
+  "test_tsv_sha256": "0587b2dd8b27b97352adbfc3fb083d46005c8946657fdc2b1ca8b1cc7f1f8be4"
+ },
+ "data.red_test": {
+  "commit": "https://raw.githubusercontent.com/tonytan48/Re-DocRED/ccfb54f5ddf5836027c87badda10f6dfc56efaac/data/",
+  "eligible_docs": 499,
+  "removed_by_duplicate_firewall": 0,
+  "test_docs": 500,
+  "test_revised_sha256": "ea673b7ef91e16510d7eb88863d3903e47318dc5653ef361266f27ae3b84723c"
+ },
+ "data.e6": {
+  "emotions": {
+   "d": 72,
+   "n": 593,
+   "never_cooccurring_pairs": 2,
+   "openml_data_id": 40589,
+   "q": 6,
+   "split_sizes": {
+    "assess": 59,
+    "cal": 88,
+    "fit": 266,
+    "test": 121,
+    "tune": 59
+   }
+  },
+  "enron": {
+   "d": 1001,
+   "n": 1702,
+   "never_cooccurring_pairs": 817,
+   "openml_data_id": 40590,
+   "q": 53,
+   "split_sizes": {
+    "assess": 170,
+    "cal": 255,
+    "fit": 765,
+    "test": 342,
+    "tune": 170
+   }
+  },
+  "scene": {
+   "d": 294,
+   "n": 2407,
+   "never_cooccurring_pairs": 7,
+   "openml_data_id": 40595,
+   "q": 6,
+   "split_sizes": {
+    "assess": 240,
+    "cal": 361,
+    "fit": 1083,
+    "test": 483,
+    "tune": 240
+   }
+  },
+  "yeast": {
+   "d": 103,
+   "n": 2417,
+   "never_cooccurring_pairs": 5,
+   "openml_data_id": 40597,
+   "q": 14,
+   "split_sizes": {
+    "assess": 241,
+    "cal": 362,
+    "fit": 1087,
+    "test": 486,
+    "tune": 241
+   }
+  }
+ },
+ "design.constants": {
+  "B_primary": 10000,
+  "B_other": 2000,
+  "E4_R": 1000,
+  "dpll_cap": 4096
+ },
+ "pereps.GoE_q6.0.05.BOX_M0": [
+  0.9507360977177757,
+  3.373384763741562
+ ],
+ "pereps.GoE_q6.0.05.CDIOC": [
+  0.9544969463195114,
+  3.8586306653809066
+ ],
+ "pereps.GoE_q6.0.05.BOX_WR": [
+  0.9499582127933139,
+  3.358341369334619
+ ],
+ "pereps.GoE_q6.0.05.2CNF_M0": [
+  0.950189649630344,
+  2.427721539862661
+ ],
+ "pereps.GoE_q6.0.05.RD_PERM": [
+  0.9498682095789135,
+  2.2555992510065597
+ ],
+ "pereps.GoE_q6.0.05.LP_RESTRICTED": [
+  0.950189649630344,
+  2.237364165239302
+ ],
+ "pereps.GoE_q6.0.05.RD_WR": [
+  0.9487110253937641,
+  2.2302662869054948
+ ],
+ "pereps.GoE_q6.0.10.BOX_M0": [
+  0.9054869816779171,
+  2.5388621022179363
+ ],
+ "pereps.GoE_q6.0.10.CDIOC": [
+  0.9032047573127612,
+  3.0040501446480232
+ ],
+ "pereps.GoE_q6.0.10.BOX_WR": [
+  0.9055126968820316,
+  2.532304725168756
+ ],
+ "pereps.GoE_q6.0.10.2CNF_M0": [
+  0.902928318868531,
+  1.9183617313100865
+ ],
+ "pereps.GoE_q6.0.10.RD_PERM": [
+  0.9025425908068143,
+  1.8357560213596127
+ ],
+ "pereps.GoE_q6.0.10.LP_RESTRICTED": [
+  0.902864030858245,
+  1.8350729224001023
+ ],
+ "pereps.GoE_q6.0.10.RD_WR": [
+  0.9027450980392158,
+  1.8324677003468874
+ ],
+ "pereps.GoE_q6.0.15.BOX_M0": [
+  0.8578077788492446,
+  1.9074252651880423
+ ],
+ "pereps.GoE_q6.0.15.CDIOC": [
+  0.8513179042108646,
+  2.335390549662488
+ ],
+ "pereps.GoE_q6.0.15.BOX_WR": [
+  0.8582063645130181,
+  1.907810993249759
+ ],
+ "pereps.GoE_q6.0.15.2CNF_M0": [
+  0.8568016714882674,
+  1.5679022274550423
+ ],
+ "pereps.GoE_q6.0.15.RD_PERM": [
+  0.8565445194471232,
+  1.526019369131177
+ ],
+ "pereps.GoE_q6.0.15.LP_RESTRICTED": [
+  0.8568016714882674,
+  1.5287227089099564
+ ],
+ "pereps.GoE_q6.0.15.RD_WR": [
+  0.8568723882995821,
+  1.5210867166768127
+ ],
+ "pereps.GoE_q6.0.20.BOX_M0": [
+  0.8018482802957247,
+  1.401542912246866
+ ],
+ "pereps.GoE_q6.0.20.CDIOC": [
+  0.8002828672452589,
+  2.0034715525554483
+ ],
+ "pereps.GoE_q6.0.20.BOX_WR": [
+  0.8014175506268082,
+  1.396142719382835
+ ],
+ "pereps.GoE_q6.0.20.2CNF_M0": [
+  0.8004082288653166,
+  1.2578434041840256
+ ],
+ "pereps.GoE_q6.0.20.RD_PERM": [
+  0.8006910961105753,
+  1.2425506329677527
+ ],
+ "pereps.GoE_q6.0.20.LP_RESTRICTED": [
+  0.8004082288653166,
+  1.2444240383306626
+ ],
+ "pereps.GoE_q6.0.20.RD_WR": [
+  0.8030954676952747,
+  1.2455301442287814
+ ],
+ "pereps.GoE_q28.0.05.BOX_M0": [
+  0.9528351012536161,
+  17.273095467695274
+ ],
+ "pereps.GoE_q28.0.05.CDIOC": [
+  0.9580295724847315,
+  19.756412729026035
+ ],
+ "pereps.GoE_q28.0.05.BOX_WR": [
+  0.9536547733847639,
+  17.34175506268081
+ ],
+ "pereps.GoE_q28.0.05.2CNF_M0": [
+  0.9527225972356156,
+  9.237790442519731
+ ],
+ "pereps.GoE_q28.0.05.RD_PERM": [
+  0.9521343619414977,
+  8.372272574294731
+ ],
+ "pereps.GoE_q28.0.05.LP_RESTRICTED": [
+  0.9504982320797173,
+  6.648419462860691
+ ],
+ "pereps.GoE_q28.0.05.RD_WR": [
+  0.9500289296046288,
+  7.6721895817197625
+ ],
+ "pereps.GoE_q28.0.10.BOX_M0": [
+  0.900498232079717,
+  12.871745419479268
+ ],
+ "pereps.GoE_q28.0.10.CDIOC": [
+  0.903371906139505,
+  15.63837994214079
+ ],
+ "pereps.GoE_q28.0.10.BOX_WR": [
+  0.9005625200900031,
+  12.8526518804243
+ ],
+ "pereps.GoE_q28.0.10.2CNF_M0": [
+  0.9046737383477982,
+  6.5795940889118985
+ ],
+ "pereps.GoE_q28.0.10.RD_PERM": [
+  0.9021407907425266,
+  6.073130234490571
+ ],
+ "pereps.GoE_q28.0.10.LP_RESTRICTED": [
+  0.904111218257795,
+  5.4158960033762105
+ ],
+ "pereps.GoE_q28.0.10.RD_WR": [
+  0.902600450016072,
+  5.578404409522089
+ ],
+ "pereps.GoE_q28.0.15.BOX_M0": [
+  0.8537737062037928,
+  10.40443587270974
+ ],
+ "pereps.GoE_q28.0.15.CDIOC": [
+  0.8523368691738991,
+  13.107232401157184
+ ],
+ "pereps.GoE_q28.0.15.BOX_WR": [
+  0.8553841208614592,
+  10.486210221793636
+ ],
+ "pereps.GoE_q28.0.15.2CNF_M0": [
+  0.860793956927033,
+  5.370087666801271
+ ],
+ "pereps.GoE_q28.0.15.RD_PERM": [
+  0.8576277724204434,
+  4.992282447466621
+ ],
+ "pereps.GoE_q28.0.15.LP_RESTRICTED": [
+  0.8597074895531983,
+  4.640363010997932
+ ],
+ "pereps.GoE_q28.0.15.RD_WR": [
+  0.8578142076502732,
+  4.755325979164516
+ ],
+ "pereps.GoE_q28.0.20.BOX_M0": [
+  0.8059787849566056,
+  8.443394406943105
+ ],
+ "pereps.GoE_q28.0.20.CDIOC": [
+  0.7977756348441016,
+  11.440501446480232
+ ],
+ "pereps.GoE_q28.0.20.BOX_WR": [
+  0.8064320154291226,
+  8.445901639344262
+ ],
+ "pereps.GoE_q28.0.20.2CNF_M0": [
+  0.8067309546769527,
+  4.384802936406475
+ ],
+ "pereps.GoE_q28.0.20.RD_PERM": [
+  0.8064673738347797,
+  4.134798928326189
+ ],
+ "pereps.GoE_q28.0.20.LP_RESTRICTED": [
+  0.8059787849566056,
+  3.8943099382114377
+ ],
+ "pereps.GoE_q28.0.20.RD_WR": [
+  0.8091674702667951,
+  4.04940795730653
+ ],
+ "pereps.ReD_q6.0.05.BOX_M0": [
+  0.9349624772564782,
+  3.7957836322497194
+ ],
+ "pereps.ReD_q6.0.05.CDIOC": [
+  0.9490306408467452,
+  4.163035867249357
+ ],
+ "pereps.ReD_q6.0.05.BOX_WR": [
+  0.9558550646899887,
+  4.218633365240191
+ ],
+ "pereps.ReD_q6.0.05.2CNF_M0": [
+  0.9515360827044405,
+  3.994192540298623
+ ],
+ "pereps.ReD_q6.0.05.RD_PERM": [
+  0.947239886980382,
+  3.4466694176610346
+ ],
+ "pereps.ReD_q6.0.05.LP_RESTRICTED": [
+  0.9489915816480962,
+  3.2255371281030927
+ ],
+ "pereps.ReD_q6.0.05.RD_WR": [
+  0.9532090205008006,
+  2.6942636986775916
+ ],
+ "pereps.ReD_q6.0.10.BOX_M0": [
+  0.8903756425591539,
+  3.3615594450962356
+ ],
+ "pereps.ReD_q6.0.10.CDIOC": [
+  0.8972675151536593,
+  3.646418814662734
+ ],
+ "pereps.ReD_q6.0.10.BOX_WR": [
+  0.8977334577828862,
+  3.4963705625647847
+ ],
+ "pereps.ReD_q6.0.10.2CNF_M0": [
+  0.8901874862352247,
+  3.3869720789926214
+ ],
+ "pereps.ReD_q6.0.10.RD_PERM": [
+  0.8945650093179125,
+  2.891510044188094
+ ],
+ "pereps.ReD_q6.0.10.LP_RESTRICTED": [
+  0.8994870398760388,
+  2.880886725664883
+ ],
+ "pereps.ReD_q6.0.10.RD_WR": [
+  0.9020679652652794,
+  2.373232094651776
+ ],
+ "pereps.ReD_q6.0.15.BOX_M0": [
+  0.8373747715633507,
+  2.957810730094969
+ ],
+ "pereps.ReD_q6.0.15.CDIOC": [
+  0.8357689560115099,
+  3.2547776837488454
+ ],
+ "pereps.ReD_q6.0.15.BOX_WR": [
+  0.8455483416950355,
+  2.9410397671190744
+ ],
+ "pereps.ReD_q6.0.15.2CNF_M0": [
+  0.837446192052544,
+  2.9169149952353015
+ ],
+ "pereps.ReD_q6.0.15.RD_PERM": [
+  0.8401887814934138,
+  2.4935834587300807
+ ],
+ "pereps.ReD_q6.0.15.LP_RESTRICTED": [
+  0.8356877151240887,
+  2.4770383236900795
+ ],
+ "pereps.ReD_q6.0.15.RD_WR": [
+  0.8435036477246399,
+  1.9527376102800993
+ ],
+ "pereps.ReD_q6.0.20.BOX_M0": [
+  0.7913505478314558,
+  2.5981714252899093
+ ],
+ "pereps.ReD_q6.0.20.CDIOC": [
+  0.7936649122161188,
+  2.959035761845675
+ ],
+ "pereps.ReD_q6.0.20.BOX_WR": [
+  0.7874308570614507,
+  2.5221885883190316
+ ],
+ "pereps.ReD_q6.0.20.2CNF_M0": [
+  0.7946208650043672,
+  2.618746969698452
+ ],
+ "pereps.ReD_q6.0.20.RD_PERM": [
+  0.7929462872451495,
+  2.229233234812479
+ ],
+ "pereps.ReD_q6.0.20.LP_RESTRICTED": [
+  0.792213434505171,
+  2.202087021204176
+ ],
+ "pereps.ReD_q6.0.20.RD_WR": [
+  0.7974312809900196,
+  1.6999397278048822
+ ],
+ "pereps.ReD_q28.0.05.BOX_M0": [
+  0.9334758896358013,
+  10.969395309325414
+ ],
+ "pereps.ReD_q28.0.05.CDIOC": [
+  0.9385598109210399,
+  14.431426635949276
+ ],
+ "pereps.ReD_q28.0.05.BOX_WR": [
+  0.9313145764028979,
+  13.998709978946325
+ ],
+ "pereps.ReD_q28.0.05.2CNF_M0": [
+  0.9411522666658224,
+  9.257174408952533
+ ],
+ "pereps.ReD_q28.0.05.RD_PERM": [
+  0.9388995419371093,
+  6.866360494628361
+ ],
+ "pereps.ReD_q28.0.05.LP_RESTRICTED": [
+  0.9426495188131321,
+  5.162904697342946
+ ],
+ "pereps.ReD_q28.0.05.RD_WR": [
+  0.9357780384840144,
+  4.48061353500575
+ ],
+ "pereps.ReD_q28.0.10.BOX_M0": [
+  0.8772578839496554,
+  8.192857352213226
+ ],
+ "pereps.ReD_q28.0.10.CDIOC": [
+  0.8881128683709035,
+  11.655097172191157
+ ],
+ "pereps.ReD_q28.0.10.BOX_WR": [
+  0.8807968845954621,
+  10.333288196604256
+ ],
+ "pereps.ReD_q28.0.10.2CNF_M0": [
+  0.8957338442715661,
+  6.912463336233275
+ ],
+ "pereps.ReD_q28.0.10.RD_PERM": [
+  0.8886274515175673,
+  5.417834274244436
+ ],
+ "pereps.ReD_q28.0.10.LP_RESTRICTED": [
+  0.8868794703190879,
+  4.547492390751791
+ ],
+ "pereps.ReD_q28.0.10.RD_WR": [
+  0.8760194042582105,
+  3.7628706374697245
+ ],
+ "pereps.ReD_q28.0.15.BOX_M0": [
+  0.8312666746552323,
+  6.617529420347556
+ ],
+ "pereps.ReD_q28.0.15.CDIOC": [
+  0.8382264747102643,
+  9.954584615680979
+ ],
+ "pereps.ReD_q28.0.15.BOX_WR": [
+  0.8248939263778365,
+  8.255131519544646
+ ],
+ "pereps.ReD_q28.0.15.2CNF_M0": [
+  0.8416569981275672,
+  5.581646279563866
+ ],
+ "pereps.ReD_q28.0.15.RD_PERM": [
+  0.8313234441047833,
+  4.566830986755334
+ ],
+ "pereps.ReD_q28.0.15.LP_RESTRICTED": [
+  0.8417197056833925,
+  4.103733445179996
+ ],
+ "pereps.ReD_q28.0.15.RD_WR": [
+  0.8278720373022077,
+  3.3305198388602464
+ ],
+ "pereps.ReD_q28.0.20.BOX_M0": [
+  0.7806603393791955,
+  5.525778767008444
+ ],
+ "pereps.ReD_q28.0.20.CDIOC": [
+  0.7928191305448951,
+  8.954436296543353
+ ],
+ "pereps.ReD_q28.0.20.BOX_WR": [
+  0.7648770362122981,
+  6.671117524893936
+ ],
+ "pereps.ReD_q28.0.20.2CNF_M0": [
+  0.7770498979785553,
+  4.715958857129726
+ ],
+ "pereps.ReD_q28.0.20.RD_PERM": [
+  0.7706922731545226,
+  3.8901582483453616
+ ],
+ "pereps.ReD_q28.0.20.LP_RESTRICTED": [
+  0.7807800960921943,
+  3.623788313792481
+ ],
+ "pereps.ReD_q28.0.20.RD_WR": [
+  0.7651401633292108,
+  2.8823307691398385
+ ],
+ "pereps.E6_emotions.0.05.BOX_M0": [
+  0.9752066115702479,
+  5.223140495867769
+ ],
+ "pereps.E6_emotions.0.05.CDIOC": [
+  0.9421487603305785,
+  4.991735537190083
+ ],
+ "pereps.E6_emotions.0.05.BOX_WR": [
+  0.9586776859504132,
+  4.735537190082645
+ ],
+ "pereps.E6_emotions.0.05.2CNF_M0": [
+  0.9504132231404959,
+  4.9257412480976255
+ ],
+ "pereps.E6_emotions.0.05.RD_PERM": [
+  0.9752066115702479,
+  5.076519141101944
+ ],
+ "pereps.E6_emotions.0.05.LP_RESTRICTED": [
+  0.9917355371900827,
+  4.139971174659912
+ ],
+ "pereps.E6_emotions.0.05.RD_WR": [
+  0.9421487603305785,
+  3.929763022797771
+ ],
+ "pereps.E6_emotions.0.10.BOX_M0": [
+  0.9504132231404959,
+  4.768595041322314
+ ],
+ "pereps.E6_emotions.0.10.CDIOC": [
+  0.9090909090909091,
+  4.487603305785124
+ ],
+ "pereps.E6_emotions.0.10.BOX_WR": [
+  0.9338842975206612,
+  4.107438016528926
+ ],
+ "pereps.E6_emotions.0.10.2CNF_M0": [
+  0.9256198347107438,
+  4.275998060073165
+ ],
+ "pereps.E6_emotions.0.10.RD_PERM": [
+  0.9173553719008265,
+  4.0816142103652355
+ ],
+ "pereps.E6_emotions.0.10.LP_RESTRICTED": [
+  0.9338842975206612,
+  3.6096959946846856
+ ],
+ "pereps.E6_emotions.0.10.RD_WR": [
+  0.8925619834710744,
+  3.5998914053288624
+ ],
+ "pereps.E6_emotions.0.15.BOX_M0": [
+  0.859504132231405,
+  4.190082644628099
+ ],
+ "pereps.E6_emotions.0.15.CDIOC": [
+  0.8842975206611571,
+  4.1652892561983474
+ ],
+ "pereps.E6_emotions.0.15.BOX_WR": [
+  0.859504132231405,
+  3.5867768595041323
+ ],
+ "pereps.E6_emotions.0.15.2CNF_M0": [
+  0.8925619834710744,
+  3.9580341362636307
+ ],
+ "pereps.E6_emotions.0.15.RD_PERM": [
+  0.8925619834710744,
+  3.803084296763674
+ ],
+ "pereps.E6_emotions.0.15.LP_RESTRICTED": [
+  0.8760330578512396,
+  3.368402494352253
+ ],
+ "pereps.E6_emotions.0.15.RD_WR": [
+  0.8347107438016529,
+  2.8356378308955565
+ ],
+ "pereps.E6_emotions.0.20.BOX_M0": [
+  0.8181818181818182,
+  3.8925619834710745
+ ],
+ "pereps.E6_emotions.0.20.CDIOC": [
+  0.7768595041322314,
+  3.644628099173554
+ ],
+ "pereps.E6_emotions.0.20.BOX_WR": [
+  0.8429752066115702,
+  3.3388429752066116
+ ],
+ "pereps.E6_emotions.0.20.2CNF_M0": [
+  0.8264462809917356,
+  3.5252158699560865
+ ],
+ "pereps.E6_emotions.0.20.RD_PERM": [
+  0.8016528925619835,
+  3.4039992932648673
+ ],
+ "pereps.E6_emotions.0.20.LP_RESTRICTED": [
+  0.8512396694214877,
+  3.1643514238102686
+ ],
+ "pereps.E6_emotions.0.20.RD_WR": [
+  0.8264462809917356,
+  2.706398648246832
+ ],
+ "pereps.E6_scene.0.05.BOX_M0": [
+  0.94824016563147,
+  2.631469979296066
+ ],
+ "pereps.E6_scene.0.05.CDIOC": [
+  0.9668737060041408,
+  3.2753623188405796
+ ],
+ "pereps.E6_scene.0.05.BOX_WR": [
+  0.9523809523809523,
+  2.3954451345755694
+ ],
+ "pereps.E6_scene.0.05.2CNF_M0": [
+  0.9523809523809523,
+  2.7150739803378
+ ],
+ "pereps.E6_scene.0.05.RD_PERM": [
+  0.9585921325051759,
+  2.3521503156399066
+ ],
+ "pereps.E6_scene.0.05.LP_RESTRICTED": [
+  0.9503105590062112,
+  1.9353566538363727
+ ],
+ "pereps.E6_scene.0.05.RD_WR": [
+  0.9523809523809523,
+  1.8649629953868745
+ ],
+ "pereps.E6_scene.0.10.BOX_M0": [
+  0.8923395445134575,
+  1.9296066252587991
+ ],
+ "pereps.E6_scene.0.10.CDIOC": [
+  0.9047619047619048,
+  2.329192546583851
+ ],
+ "pereps.E6_scene.0.10.BOX_WR": [
+  0.8985507246376812,
+  1.6149068322981366
+ ],
+ "pereps.E6_scene.0.10.2CNF_M0": [
+  0.8902691511387164,
+  1.969949584340093
+ ],
+ "pereps.E6_scene.0.10.RD_PERM": [
+  0.8985507246376812,
+  1.5606320843516643
+ ],
+ "pereps.E6_scene.0.10.LP_RESTRICTED": [
+  0.8881987577639752,
+  1.3697517873384173
+ ],
+ "pereps.E6_scene.0.10.RD_WR": [
+  0.9006211180124224,
+  1.34824726585807
+ ],
+ "pereps.E6_scene.0.15.BOX_M0": [
+  0.8322981366459627,
+  1.4057971014492754
+ ],
+ "pereps.E6_scene.0.15.CDIOC": [
+  0.84472049689441,
+  1.8674948240165632
+ ],
+ "pereps.E6_scene.0.15.BOX_WR": [
+  0.8571428571428571,
+  1.2028985507246377
+ ],
+ "pereps.E6_scene.0.15.2CNF_M0": [
+  0.8385093167701864,
+  1.4833973194939827
+ ],
+ "pereps.E6_scene.0.15.RD_PERM": [
+  0.8633540372670807,
+  1.2224756384259805
+ ],
+ "pereps.E6_scene.0.15.LP_RESTRICTED": [
+  0.8364389233954451,
+  0.9487048108721418
+ ],
+ "pereps.E6_scene.0.15.RD_WR": [
+  0.8633540372670807,
+  1.0562188499519547
+ ],
+ "pereps.E6_scene.0.20.BOX_M0": [
+  0.772256728778468,
+  1.0165631469979297
+ ],
+ "pereps.E6_scene.0.20.CDIOC": [
+  0.7908902691511387,
+  1.4761904761904763
+ ],
+ "pereps.E6_scene.0.20.BOX_WR": [
+  0.7888198757763976,
+  0.8302277432712215
+ ],
+ "pereps.E6_scene.0.20.2CNF_M0": [
+  0.7805383022774327,
+  1.0709750383293095
+ ],
+ "pereps.E6_scene.0.20.RD_PERM": [
+  0.7888198757763976,
+  0.7751386642348762
+ ],
+ "pereps.E6_scene.0.20.LP_RESTRICTED": [
+  0.7805383022774327,
+  0.5937561203204079
+ ],
+ "pereps.E6_scene.0.20.RD_WR": [
+  0.7971014492753623,
+  0.7325057065403845
+ ],
+ "pereps.E6_yeast.0.05.BOX_M0": [
+  0.9526748971193416,
+  12.248971193415638
+ ],
+ "pereps.E6_yeast.0.05.CDIOC": [
+  0.9588477366255144,
+  12.337448559670781
+ ],
+ "pereps.E6_yeast.0.05.BOX_WR": [
+  0.9609053497942387,
+  12.440329218106996
+ ],
+ "pereps.E6_yeast.0.05.2CNF_M0": [
+  0.9465020576131687,
+  11.960399588642066
+ ],
+ "pereps.E6_yeast.0.05.RD_PERM": [
+  0.9547325102880658,
+  12.33961066222915
+ ],
+ "pereps.E6_yeast.0.05.LP_RESTRICTED": [
+  0.948559670781893,
+  7.040354699561853
+ ],
+ "pereps.E6_yeast.0.05.RD_WR": [
+  0.9526748971193416,
+  11.52170100235742
+ ],
+ "pereps.E6_yeast.0.10.BOX_M0": [
+  0.9176954732510288,
+  11.504115226337449
+ ],
+ "pereps.E6_yeast.0.10.CDIOC": [
+  0.9032921810699589,
+  11.213991769547325
+ ],
+ "pereps.E6_yeast.0.10.BOX_WR": [
+  0.8991769547325102,
+  11.38477366255144
+ ],
+ "pereps.E6_yeast.0.10.2CNF_M0": [
+  0.8930041152263375,
+  11.00995087308172
+ ],
+ "pereps.E6_yeast.0.10.RD_PERM": [
+  0.9156378600823045,
+  11.512705958733086
+ ],
+ "pereps.E6_yeast.0.10.LP_RESTRICTED": [
+  0.9012345679012346,
+  6.277590698256857
+ ],
+ "pereps.E6_yeast.0.10.RD_WR": [
+  0.8991769547325102,
+  10.246057209066771
+ ],
+ "pereps.E6_yeast.0.15.BOX_M0": [
+  0.8621399176954733,
+  10.676954732510287
+ ],
+ "pereps.E6_yeast.0.15.CDIOC": [
+  0.8621399176954733,
+  10.61522633744856
+ ],
+ "pereps.E6_yeast.0.15.BOX_WR": [
+  0.8518518518518519,
+  10.5
+ ],
+ "pereps.E6_yeast.0.15.2CNF_M0": [
+  0.8724279835390947,
+  10.514040256950418
+ ],
+ "pereps.E6_yeast.0.15.RD_PERM": [
+  0.8703703703703703,
+  10.651822090186073
+ ],
+ "pereps.E6_yeast.0.15.LP_RESTRICTED": [
+  0.8662551440329218,
+  5.939995580761543
+ ],
+ "pereps.E6_yeast.0.15.RD_WR": [
+  0.8621399176954733,
+  9.536232428717707
+ ],
+ "pereps.E6_yeast.0.20.BOX_M0": [
+  0.7962962962962963,
+  9.783950617283951
+ ],
+ "pereps.E6_yeast.0.20.CDIOC": [
+  0.8168724279835391,
+  10.01440329218107
+ ],
+ "pereps.E6_yeast.0.20.BOX_WR": [
+  0.7839506172839507,
+  9.545267489711934
+ ],
+ "pereps.E6_yeast.0.20.2CNF_M0": [
+  0.8045267489711934,
+  9.638665048916305
+ ],
+ "pereps.E6_yeast.0.20.RD_PERM": [
+  0.8209876543209876,
+  9.862834923082874
+ ],
+ "pereps.E6_yeast.0.20.LP_RESTRICTED": [
+  0.808641975308642,
+  5.584909522881397
+ ],
+ "pereps.E6_yeast.0.20.RD_WR": [
+  0.8004115226337448,
+  8.72950147467113
+ ],
+ "pereps.E6_enron.0.05.BOX_M0": [
+  0.9385964912280702,
+  39.1578947368421
+ ],
+ "pereps.E6_enron.0.05.CDIOC": [
+  0.9590643274853801,
+  43.14912280701754
+ ],
+ "pereps.E6_enron.0.05.BOX_WR": [
+  0.9473684210526315,
+  41.00292397660819
+ ],
+ "pereps.E6_enron.0.05.2CNF_M0": [
+  0.9619883040935673,
+  30.845702493870448
+ ],
+ "pereps.E6_enron.0.05.RD_PERM": [
+  0.9707602339181286,
+  32.87905764679196
+ ],
+ "pereps.E6_enron.0.05.LP_RESTRICTED": [
+  1.0,
+  53.0
+ ],
+ "pereps.E6_enron.0.05.RD_WR": [
+  0.935672514619883,
+  26.93612256998217
+ ],
+ "pereps.E6_enron.0.10.BOX_M0": [
+  0.8801169590643275,
+  31.23391812865497
+ ],
+ "pereps.E6_enron.0.10.CDIOC": [
+  0.9064327485380117,
+  36.058479532163744
+ ],
+ "pereps.E6_enron.0.10.BOX_WR": [
+  0.8859649122807017,
+  32.111111111111114
+ ],
+ "pereps.E6_enron.0.10.2CNF_M0": [
+  0.9035087719298246,
+  23.667724854080113
+ ],
+ "pereps.E6_enron.0.10.RD_PERM": [
+  0.8859649122807017,
+  21.38348779710249
+ ],
+ "pereps.E6_enron.0.10.LP_RESTRICTED": [
+  1.0,
+  53.0
+ ],
+ "pereps.E6_enron.0.10.RD_WR": [
+  0.9005847953216374,
+  19.506398037705956
+ ],
+ "pereps.E6_enron.0.15.BOX_M0": [
+  0.8216374269005848,
+  25.596491228070175
+ ],
+ "pereps.E6_enron.0.15.CDIOC": [
+  0.8538011695906432,
+  29.178362573099417
+ ],
+ "pereps.E6_enron.0.15.BOX_WR": [
+  0.8391812865497076,
+  26.441520467836256
+ ],
+ "pereps.E6_enron.0.15.2CNF_M0": [
+  0.8654970760233918,
+  17.88063764846119
+ ],
+ "pereps.E6_enron.0.15.RD_PERM": [
+  0.8596491228070176,
+  19.000987304135364
+ ],
+ "pereps.E6_enron.0.15.LP_RESTRICTED": [
+  1.0,
+  53.0
+ ],
+ "pereps.E6_enron.0.15.RD_WR": [
+  0.847953216374269,
+  15.745340729406
+ ],
+ "pereps.E6_enron.0.20.BOX_M0": [
+  0.783625730994152,
+  20.74561403508772
+ ],
+ "pereps.E6_enron.0.20.CDIOC": [
+  0.7953216374269005,
+  24.353801169590643
+ ],
+ "pereps.E6_enron.0.20.BOX_WR": [
+  0.804093567251462,
+  22.36549707602339
+ ],
+ "pereps.E6_enron.0.20.2CNF_M0": [
+  0.804093567251462,
+  14.521283236220066
+ ],
+ "pereps.E6_enron.0.20.RD_PERM": [
+  0.804093567251462,
+  15.404587915701079
+ ],
+ "pereps.E6_enron.0.20.LP_RESTRICTED": [
+  1.0,
+  53.0
+ ],
+ "pereps.E6_enron.0.20.RD_WR": [
+  0.8216374269005848,
+  14.25225717334654
+ ],
+ "redocred_internal_counts": {
+  "ReD_q28": {
+   "assess": [
+    336,
+    4208
+   ],
+   "cal": [
+    343,
+    4189
+   ],
+   "fit": [
+    859,
+    10555
+   ],
+   "tune": [
+    240,
+    3123
+   ]
+  },
+  "ReD_q6": {
+   "assess": [
+    280,
+    3026
+   ],
+   "cal": [
+    278,
+    2885
+   ],
+   "fit": [
+    698,
+    7393
+   ],
+   "tune": [
+    207,
+    2258
+   ]
+  }
+ },
+ "data.GoE_q6.test_clusters": 5185,
+ "data.GoE_q6.test_regions": 5185,
+ "data.GoE_q6.test_units": 18395,
+ "data.GoE_q28.test_clusters": 5185,
+ "data.GoE_q28.test_regions": 5185,
+ "data.GoE_q28.test_units": 18395,
+ "data.ReD_q6.cal_docs": 278,
+ "data.ReD_q6.assess_docs": 280,
+ "data.ReD_q6.fit_docs": 698,
+ "data.ReD_q6.tune_docs": 207,
+ "data.ReD_q6.test_clusters": 417,
+ "data.ReD_q6.test_regions": 5084,
+ "data.ReD_q6.test_units": 5084,
+ "data.ReD_q28.cal_docs": 343,
+ "data.ReD_q28.assess_docs": 336,
+ "data.ReD_q28.fit_docs": 859,
+ "data.ReD_q28.tune_docs": 240,
+ "data.ReD_q28.test_clusters": 486,
+ "data.ReD_q28.test_regions": 7292,
+ "data.ReD_q28.test_units": 7292,
+ "primary.GoE_q6.BOX_M0.cov": 0.9054869816779171,
+ "primary.GoE_q6.BOX_M0.bits": 2.5388621022179363,
+ "primary.GoE_q6.BOX_M0.cov_ci": [
+  0.9000773941531355,
+  0.9106885031827849
+ ],
+ "primary.GoE_q6.BOX_M0.bits_ci": [
+  2.5118344378299198,
+  2.5662609213217524
+ ],
+ "primary.GoE_q28.BOX_M0.cov": 0.900498232079717,
+ "primary.GoE_q28.BOX_M0.bits": 12.871745419479268,
+ "primary.GoE_q28.BOX_M0.cov_ci": [
+  0.8951953454769366,
+  0.9057970944581704
+ ],
+ "primary.GoE_q28.BOX_M0.bits_ci": [
+  12.818547138719664,
+  12.923970747290795
+ ],
+ "primary.ReD_q6.BOX_M0.cov": 0.8903756425591539,
+ "primary.ReD_q6.BOX_M0.bits": 3.3615594450962356,
+ "primary.ReD_q6.BOX_M0.cov_ci": [
+  0.8725123762445622,
+  0.9072116989274395
+ ],
+ "primary.ReD_q6.BOX_M0.bits_ci": [
+  3.3010828800813576,
+  3.42108785796815
+ ],
+ "primary.ReD_q28.BOX_M0.cov": 0.8772578839496554,
+ "primary.ReD_q28.BOX_M0.bits": 8.192857352213226,
+ "primary.ReD_q28.BOX_M0.cov_ci": [
+  0.8636004089043561,
+  0.8903686588996608
+ ],
+ "primary.ReD_q28.BOX_M0.bits_ci": [
+  8.015848772895508,
+  8.375983380295008
+ ],
+ "primary.GoE_q6.CDIOC.cov": 0.9032047573127612,
+ "primary.GoE_q6.CDIOC.bits": 3.0040501446480232,
+ "primary.GoE_q6.CDIOC.cov_ci": [
+  0.8972758850736776,
+  0.909121299219835
+ ],
+ "primary.GoE_q6.CDIOC.bits_ci": [
+  2.963950457242052,
+  3.044390596027459
+ ],
+ "primary.GoE_q28.CDIOC.cov": 0.903371906139505,
+ "primary.GoE_q28.CDIOC.bits": 15.63837994214079,
+ "primary.GoE_q28.CDIOC.cov_ci": [
+  0.8974682984300351,
+  0.9090609860714167
+ ],
+ "primary.GoE_q28.CDIOC.bits_ci": [
+  15.474657841428119,
+  15.800271071268451
+ ],
+ "primary.ReD_q6.CDIOC.cov": 0.8972675151536593,
+ "primary.ReD_q6.CDIOC.bits": 3.646418814662734,
+ "primary.ReD_q6.CDIOC.cov_ci": [
+  0.8811091290827092,
+  0.9126131276412821
+ ],
+ "primary.ReD_q6.CDIOC.bits_ci": [
+  3.549987809159068,
+  3.741297853898685
+ ],
+ "primary.ReD_q28.CDIOC.cov": 0.8881128683709035,
+ "primary.ReD_q28.CDIOC.bits": 11.655097172191157,
+ "primary.ReD_q28.CDIOC.cov_ci": [
+  0.8739266809503746,
+  0.901263436868702
+ ],
+ "primary.ReD_q28.CDIOC.bits_ci": [
+  11.232766848985488,
+  12.07780159670696
+ ],
+ "primary.GoE_q6.BOX_WR.cov": 0.9055126968820316,
+ "primary.GoE_q6.BOX_WR.bits": 2.532304725168756,
+ "primary.GoE_q6.BOX_WR.cov_ci": [
+  0.9001796420136815,
+  0.9107749945086699
+ ],
+ "primary.GoE_q6.BOX_WR.bits_ci": [
+  2.505417851900804,
+  2.559595333873602
+ ],
+ "primary.GoE_q28.BOX_WR.cov": 0.9005625200900031,
+ "primary.GoE_q28.BOX_WR.bits": 12.8526518804243,
+ "primary.GoE_q28.BOX_WR.cov_ci": [
+  0.8951955861033157,
+  0.9058184442663779
+ ],
+ "primary.GoE_q28.BOX_WR.bits_ci": [
+  12.796622606543407,
+  12.907986037133302
+ ],
+ "primary.ReD_q6.BOX_WR.cov": 0.8977334577828862,
+ "primary.ReD_q6.BOX_WR.bits": 3.4963705625647847,
+ "primary.ReD_q6.BOX_WR.cov_ci": [
+  0.8817661992939599,
+  0.9129562975508979
+ ],
+ "primary.ReD_q6.BOX_WR.bits_ci": [
+  3.3922443128559814,
+  3.5981507185687116
+ ],
+ "primary.ReD_q28.BOX_WR.cov": 0.8807968845954621,
+ "primary.ReD_q28.BOX_WR.bits": 10.333288196604256,
+ "primary.ReD_q28.BOX_WR.cov_ci": [
+  0.8651138336856958,
+  0.89556630486011
+ ],
+ "primary.ReD_q28.BOX_WR.bits_ci": [
+  10.005525849972237,
+  10.653480510940934
+ ],
+ "primary.GoE_q6.2CNF_M0.cov": 0.902928318868531,
+ "primary.GoE_q6.2CNF_M0.bits": 1.9183617313100865,
+ "primary.GoE_q6.2CNF_M0.cov_ci": [
+  0.897602000651792,
+  0.9081919311713588
+ ],
+ "primary.GoE_q6.2CNF_M0.bits_ci": [
+  1.9045714048005715,
+  1.9326226225880418
+ ],
+ "primary.GoE_q28.2CNF_M0.cov": 0.9046737383477982,
+ "primary.GoE_q28.2CNF_M0.bits": 6.5795940889118985,
+ "primary.GoE_q28.2CNF_M0.cov_ci": [
+  0.8996718168613855,
+  0.9095899759880778
+ ],
+ "primary.GoE_q28.2CNF_M0.bits_ci": [
+  6.5559974902028415,
+  6.602900433768372
+ ],
+ "primary.ReD_q6.2CNF_M0.cov": 0.8901874862352247,
+ "primary.ReD_q6.2CNF_M0.bits": 3.3869720789926214,
+ "primary.ReD_q6.2CNF_M0.cov_ci": [
+  0.873061163048416,
+  0.9067332075024183
+ ],
+ "primary.ReD_q6.2CNF_M0.bits_ci": [
+  3.346326805707043,
+  3.4264624362564247
+ ],
+ "primary.ReD_q28.2CNF_M0.cov": 0.8957338442715661,
+ "primary.ReD_q28.2CNF_M0.bits": 6.912463336233275,
+ "primary.ReD_q28.2CNF_M0.cov_ci": [
+  0.8829957429101767,
+  0.9082215773478
+ ],
+ "primary.ReD_q28.2CNF_M0.bits_ci": [
+  6.826589258173896,
+  7.001656545005927
+ ],
+ "primary.GoE_q6.RD_PERM.cov": 0.9025425908068143,
+ "primary.GoE_q6.RD_PERM.bits": 1.8357560213596127,
+ "primary.GoE_q6.RD_PERM.cov_ci": [
+  0.8972445079772524,
+  0.9078063182503361
+ ],
+ "primary.GoE_q6.RD_PERM.bits_ci": [
+  1.823189563932363,
+  1.8484073404697672
+ ],
+ "primary.GoE_q28.RD_PERM.cov": 0.9021407907425266,
+ "primary.GoE_q28.RD_PERM.bits": 6.073130234490571,
+ "primary.GoE_q28.RD_PERM.cov_ci": [
+  0.896867644180884,
+  0.9071640051211399
+ ],
+ "primary.GoE_q28.RD_PERM.bits_ci": [
+  6.056373179487095,
+  6.089720998357935
+ ],
+ "primary.ReD_q6.RD_PERM.cov": 0.8945650093179125,
+ "primary.ReD_q6.RD_PERM.bits": 2.891510044188094,
+ "primary.ReD_q6.RD_PERM.cov_ci": [
+  0.8781827242587714,
+  0.9103218658448425
+ ],
+ "primary.ReD_q6.RD_PERM.bits_ci": [
+  2.8505283470405223,
+  2.931712430563337
+ ],
+ "primary.ReD_q28.RD_PERM.cov": 0.8886274515175673,
+ "primary.ReD_q28.RD_PERM.bits": 5.417834274244436,
+ "primary.ReD_q28.RD_PERM.cov_ci": [
+  0.8756178522745018,
+  0.9011812879060652
+ ],
+ "primary.ReD_q28.RD_PERM.bits_ci": [
+  5.356140095653308,
+  5.481010982677476
+ ],
+ "primary.GoE_q6.LP_RESTRICTED.cov": 0.902864030858245,
+ "primary.GoE_q6.LP_RESTRICTED.bits": 1.8350729224001023,
+ "primary.GoE_q6.LP_RESTRICTED.cov_ci": [
+  0.897547230017272,
+  0.9081297179210561
+ ],
+ "primary.GoE_q6.LP_RESTRICTED.bits_ci": [
+  1.8225494740704318,
+  1.8475741563251622
+ ],
+ "primary.GoE_q28.LP_RESTRICTED.cov": 0.904111218257795,
+ "primary.GoE_q28.LP_RESTRICTED.bits": 5.4158960033762105,
+ "primary.GoE_q28.LP_RESTRICTED.cov_ci": [
+  0.8990555992232474,
+  0.9090947649431557
+ ],
+ "primary.GoE_q28.LP_RESTRICTED.bits_ci": [
+  5.402643890878648,
+  5.429068725991188
+ ],
+ "primary.ReD_q6.LP_RESTRICTED.cov": 0.8994870398760388,
+ "primary.ReD_q6.LP_RESTRICTED.bits": 2.880886725664883,
+ "primary.ReD_q6.LP_RESTRICTED.cov_ci": [
+  0.8836439435721476,
+  0.9147583120017241
+ ],
+ "primary.ReD_q6.LP_RESTRICTED.bits_ci": [
+  2.8508532803722106,
+  2.910060918101081
+ ],
+ "primary.ReD_q28.LP_RESTRICTED.cov": 0.8868794703190879,
+ "primary.ReD_q28.LP_RESTRICTED.bits": 4.547492390751791,
+ "primary.ReD_q28.LP_RESTRICTED.cov_ci": [
+  0.8739305843732491,
+  0.8992474033090464
+ ],
+ "primary.ReD_q28.LP_RESTRICTED.bits_ci": [
+  4.5174352286277495,
+  4.576549857751879
+ ],
+ "primary.GoE_q6.RD_WR.cov": 0.9027450980392158,
+ "primary.GoE_q6.RD_WR.bits": 1.8324677003468874,
+ "primary.GoE_q6.RD_WR.cov_ci": [
+  0.8974036516525284,
+  0.9079011577681864
+ ],
+ "primary.GoE_q6.RD_WR.bits_ci": [
+  1.8204913157255025,
+  1.8444013313410406
+ ],
+ "primary.GoE_q28.RD_WR.cov": 0.902600450016072,
+ "primary.GoE_q28.RD_WR.bits": 5.578404409522089,
+ "primary.GoE_q28.RD_WR.cov_ci": [
+  0.897354366148637,
+  0.907656878258522
+ ],
+ "primary.GoE_q28.RD_WR.bits_ci": [
+  5.557362340792778,
+  5.599454265683871
+ ],
+ "primary.ReD_q6.RD_WR.cov": 0.9020679652652794,
+ "primary.ReD_q6.RD_WR.bits": 2.373232094651776,
+ "primary.ReD_q6.RD_WR.cov_ci": [
+  0.8864827074631106,
+  0.9168598371512301
+ ],
+ "primary.ReD_q6.RD_WR.bits_ci": [
+  2.322726191999578,
+  2.419831154691215
+ ],
+ "primary.ReD_q28.RD_WR.cov": 0.8760194042582105,
+ "primary.ReD_q28.RD_WR.bits": 3.7628706374697245,
+ "primary.ReD_q28.RD_WR.cov_ci": [
+  0.8600874517805059,
+  0.8912110041105945
+ ],
+ "primary.ReD_q28.RD_WR.bits_ci": [
+  3.6923932536695587,
+  3.832155316331039
+ ],
+ "contrast.GoE_q6.BOX_M0.mean": 0.706394401871049,
+ "contrast.GoE_q6.BOX_M0.ci": [
+  0.689611019794446,
+  0.7232978595871337
+ ],
+ "contrast.GoE_q6.BOX_M0.ratio": 1.6317210032231495,
+ "contrast.GoE_q6.BOX_M0.dcov": 0.0027418836387013146,
+ "contrast.GoE_q6.BOX_M0.holm": 0.0031996800319968005,
+ "contrast.GoE_q6.BOX_M0.p": 0.00019998000199980003,
+ "contrast.GoE_q6.2CNF_M0.mean": 0.08589403096319927,
+ "contrast.GoE_q6.2CNF_M0.ci": [
+  0.08063906958865404,
+  0.09144573899478603
+ ],
+ "contrast.GoE_q6.2CNF_M0.ratio": 1.0613452480078567,
+ "contrast.GoE_q6.2CNF_M0.dcov": 0.00018322082931521155,
+ "contrast.GoE_q6.2CNF_M0.holm": 0.0031996800319968005,
+ "contrast.GoE_q6.2CNF_M0.p": 0.00019998000199980003,
+ "contrast.GoE_q6.RD_PERM.mean": 0.00328832101272573,
+ "contrast.GoE_q6.RD_PERM.ci": [
+  0.0004587907785744787,
+  0.0061336644185820835
+ ],
+ "contrast.GoE_q6.RD_PERM.ratio": 1.0022818899958723,
+ "contrast.GoE_q6.RD_PERM.dcov": -0.00020250723240144985,
+ "contrast.GoE_q6.RD_PERM.holm": 0.023397660233976603,
+ "contrast.GoE_q6.RD_PERM.p": 0.023397660233976603,
+ "contrast.GoE_q6.CDIOC.mean": 1.1715824443011358,
+ "contrast.GoE_q6.CDIOC.ci": [
+  1.1319830560439637,
+  1.2111099740306868
+ ],
+ "contrast.GoE_q6.CDIOC.ratio": 2.2525864020621142,
+ "contrast.GoE_q6.CDIOC.dcov": 0.0004596592735454097,
+ "contrast.GoE_q6.CDIOC.holm": 0.0031996800319968005,
+ "contrast.GoE_q6.CDIOC.p": 0.00019998000199980003,
+ "contrast.GoE_q28.BOX_M0.mean": 7.293341009957179,
+ "contrast.GoE_q28.BOX_M0.ci": [
+  7.236586758927929,
+  7.350682094955372
+ ],
+ "contrast.GoE_q28.BOX_M0.ratio": 156.86079530253298,
+ "contrast.GoE_q28.BOX_M0.dcov": -0.002102217936355011,
+ "contrast.GoE_q28.BOX_M0.holm": 0.0031996800319968005,
+ "contrast.GoE_q28.BOX_M0.p": 0.00019998000199980003,
+ "contrast.GoE_q28.2CNF_M0.mean": 1.0011896793898087,
+ "contrast.GoE_q28.2CNF_M0.ci": [
+  0.9913402780108636,
+  1.0112231429235807
+ ],
+ "contrast.GoE_q28.2CNF_M0.ratio": 2.001649926019538,
+ "contrast.GoE_q28.2CNF_M0.dcov": 0.002073288331726153,
+ "contrast.GoE_q28.2CNF_M0.holm": 0.0031996800319968005,
+ "contrast.GoE_q28.2CNF_M0.p": 0.00019998000199980003,
+ "contrast.GoE_q28.RD_PERM.mean": 0.4947258249684822,
+ "contrast.GoE_q28.RD_PERM.ci": [
+  0.4860945858022022,
+  0.5034089103108207
+ ],
+ "contrast.GoE_q28.RD_PERM.ratio": 1.4090529481299008,
+ "contrast.GoE_q28.RD_PERM.dcov": -0.0004596592735454097,
+ "contrast.GoE_q28.RD_PERM.holm": 0.0031996800319968005,
+ "contrast.GoE_q28.RD_PERM.p": 0.00019998000199980003,
+ "contrast.GoE_q28.CDIOC.mean": 10.059975532618703,
+ "contrast.GoE_q28.CDIOC.ci": [
+  9.893910133047848,
+  10.222651620551765
+ ],
+ "contrast.GoE_q28.CDIOC.ratio": 1067.4668352478836,
+ "contrast.GoE_q28.CDIOC.dcov": 0.0007714561234329897,
+ "contrast.GoE_q28.CDIOC.holm": 0.0031996800319968005,
+ "contrast.GoE_q28.CDIOC.p": 0.00019998000199980003,
+ "contrast.ReD_q6.BOX_M0.mean": 0.9883273504444594,
+ "contrast.ReD_q6.BOX_M0.ci": [
+  0.9336291741147681,
+  1.0432212321824872
+ ],
+ "contrast.ReD_q6.BOX_M0.ratio": 1.9838835576324394,
+ "contrast.ReD_q6.BOX_M0.dcov": -0.011692322706125524,
+ "contrast.ReD_q6.BOX_M0.holm": 0.0031996800319968005,
+ "contrast.ReD_q6.BOX_M0.p": 0.00019998000199980003,
+ "contrast.ReD_q6.2CNF_M0.mean": 1.0137399843408452,
+ "contrast.ReD_q6.2CNF_M0.ci": [
+  0.9644108200272764,
+  1.0645728341277676
+ ],
+ "contrast.ReD_q6.2CNF_M0.ratio": 2.019138654813005,
+ "contrast.ReD_q6.2CNF_M0.dcov": -0.011880479030054736,
+ "contrast.ReD_q6.2CNF_M0.holm": 0.0031996800319968005,
+ "contrast.ReD_q6.2CNF_M0.p": 0.00019998000199980003,
+ "contrast.ReD_q6.RD_PERM.mean": 0.5182779495363177,
+ "contrast.ReD_q6.RD_PERM.ci": [
+  0.471384609187654,
+  0.5658868590534536
+ ],
+ "contrast.ReD_q6.RD_PERM.ratio": 1.4322446507867428,
+ "contrast.ReD_q6.RD_PERM.dcov": -0.0075029559473669405,
+ "contrast.ReD_q6.RD_PERM.holm": 0.0031996800319968005,
+ "contrast.ReD_q6.RD_PERM.p": 0.00019998000199980003,
+ "contrast.ReD_q6.CDIOC.mean": 1.2731867200109575,
+ "contrast.ReD_q6.CDIOC.ci": [
+  1.1863508917463315,
+  1.3604582527697529
+ ],
+ "contrast.ReD_q6.CDIOC.ratio": 2.4169484787634694,
+ "contrast.ReD_q6.CDIOC.dcov": -0.004800450111620114,
+ "contrast.ReD_q6.CDIOC.holm": 0.0031996800319968005,
+ "contrast.ReD_q6.CDIOC.p": 0.00019998000199980003,
+ "contrast.ReD_q28.BOX_M0.mean": 4.429986714743501,
+ "contrast.ReD_q28.BOX_M0.ci": [
+  4.229211699871736,
+  4.635946922830834
+ ],
+ "contrast.ReD_q28.BOX_M0.ratio": 21.555538731782185,
+ "contrast.ReD_q28.BOX_M0.dcov": 0.0012384796914449714,
+ "contrast.ReD_q28.BOX_M0.holm": 0.0031996800319968005,
+ "contrast.ReD_q28.BOX_M0.p": 0.00019998000199980003,
+ "contrast.ReD_q28.2CNF_M0.mean": 3.14959269876355,
+ "contrast.ReD_q28.2CNF_M0.ci": [
+  3.0188410671720356,
+  3.283563386493648
+ ],
+ "contrast.ReD_q28.2CNF_M0.ratio": 8.874050103663247,
+ "contrast.ReD_q28.2CNF_M0.dcov": 0.01971444001335565,
+ "contrast.ReD_q28.2CNF_M0.holm": 0.0031996800319968005,
+ "contrast.ReD_q28.2CNF_M0.p": 0.00019998000199980003,
+ "contrast.ReD_q28.RD_PERM.mean": 1.6549636367747123,
+ "contrast.ReD_q28.RD_PERM.ci": [
+  1.5444908404346995,
+  1.7666341540932986
+ ],
+ "contrast.ReD_q28.RD_PERM.ratio": 3.1491525306756896,
+ "contrast.ReD_q28.RD_PERM.dcov": 0.012608047259356825,
+ "contrast.ReD_q28.RD_PERM.holm": 0.0031996800319968005,
+ "contrast.ReD_q28.RD_PERM.p": 0.00019998000199980003,
+ "contrast.ReD_q28.CDIOC.mean": 7.892226534721432,
+ "contrast.ReD_q28.CDIOC.ci": [
+  7.4559134505199465,
+  8.33136774207719
+ ],
+ "contrast.ReD_q28.CDIOC.ratio": 237.5729111987442,
+ "contrast.ReD_q28.CDIOC.dcov": 0.012093464112693075,
+ "contrast.ReD_q28.CDIOC.holm": 0.0031996800319968005,
+ "contrast.ReD_q28.CDIOC.p": 0.00019998000199980003,
+ "secondary.GoE_q6.box_vs_add_mem.mean": 0.6205003709078497,
+ "secondary.GoE_q6.box_vs_add_mem.ci": [
+  0.6045708437985712,
+  0.6367539683123904
+ ],
+ "secondary.GoE_q6.box_vs_add_mem.dcov": 0.002558662809386103,
+ "secondary.GoE_q6.box_vs_add_score.mean": 0.739690341978245,
+ "secondary.GoE_q6.box_vs_add_score.ci": [
+  0.724080844400594,
+  0.7553107417942271
+ ],
+ "secondary.GoE_q6.box_vs_add_score.dcov": 0.011028608164577403,
+ "secondary.GoE_q6.boxwr.mean": 0.6998370248218686,
+ "secondary.GoE_q6.boxwr.ci": [
+  0.6830417010550095,
+  0.7168162359969276
+ ],
+ "secondary.GoE_q6.boxwr.dcov": 0.002767598842815855,
+ "secondary.GoE_q6.lp.mean": 0.0026052220532148626,
+ "secondary.GoE_q6.lp.ci": [
+  -0.00012714327589599268,
+  0.005400147557128933
+ ],
+ "secondary.GoE_q6.lp.dcov": 0.00011893281902919384,
+ "secondary.GoE_q6.box_score.cov": 0.9139569270331084,
+ "secondary.GoE_q6.box_score.bits": 2.658052073288332,
+ "secondary.GoE_q28.box_vs_add_mem.mean": 6.2921513305673695,
+ "secondary.GoE_q28.box_vs_add_mem.ci": [
+  6.233746327560509,
+  6.349802438799807
+ ],
+ "secondary.GoE_q28.box_vs_add_mem.dcov": -0.004175506268081164,
+ "secondary.GoE_q28.box_vs_add_score.mean": 19.16381954280521,
+ "secondary.GoE_q28.box_vs_add_score.ci": [
+  19.12968457042508,
+  19.19784436528395
+ ],
+ "secondary.GoE_q28.box_vs_add_score.dcov": 0.08779492124718746,
+ "secondary.GoE_q28.boxwr.mean": 7.274247470902213,
+ "secondary.GoE_q28.boxwr.ci": [
+  7.2130409329584735,
+  7.334840196721439
+ ],
+ "secondary.GoE_q28.boxwr.dcov": -0.002037929926068882,
+ "secondary.GoE_q28.lp.mean": -0.1625084061458788,
+ "secondary.GoE_q28.lp.ci": [
+  -0.1729737031042539,
+  -0.15208214036313772
+ ],
+ "secondary.GoE_q28.lp.dcov": 0.0015107682417229151,
+ "secondary.GoE_q28.box_score.cov": 0.9958791385406621,
+ "secondary.GoE_q28.box_score.bits": 25.870588235294118,
+ "secondary.ReD_q6.box_vs_add_mem.mean": -0.025412633896385844,
+ "secondary.ReD_q6.box_vs_add_mem.ci": [
+  -0.061247124654668667,
+  0.010598699926932624
+ ],
+ "secondary.ReD_q6.box_vs_add_mem.dcov": 0.00018815632392921167,
+ "secondary.ReD_q6.box_vs_add_score.mean": 0.9858982888738386,
+ "secondary.ReD_q6.box_vs_add_score.ci": [
+  0.9267029404375214,
+  1.0469438334711367
+ ],
+ "secondary.ReD_q6.box_vs_add_score.dcov": 0.07242714496520275,
+ "secondary.ReD_q6.boxwr.mean": 1.1231384679130083,
+ "secondary.ReD_q6.boxwr.ci": [
+  1.0611120889853742,
+  1.1853426390778037
+ ],
+ "secondary.ReD_q6.boxwr.dcov": -0.004334507482393279,
+ "secondary.ReD_q6.lp.mean": 0.507654631013107,
+ "secondary.ReD_q6.lp.ci": [
+  0.4651360660725965,
+  0.5519185704751407
+ ],
+ "secondary.ReD_q6.lp.dcov": -0.002580925389240596,
+ "secondary.ReD_q6.box_score.cov": 0.977240759617248,
+ "secondary.ReD_q6.box_score.bits": 4.478340672694629,
+ "secondary.ReD_q28.box_vs_add_mem.mean": 1.2803940159799516,
+ "secondary.ReD_q28.box_vs_add_mem.ci": [
+  1.156123316669988,
+  1.4071993142994332
+ ],
+ "secondary.ReD_q28.box_vs_add_mem.dcov": -0.01847596032191068,
+ "secondary.ReD_q28.box_vs_add_score.mean": 12.023628263117425,
+ "secondary.ReD_q28.box_vs_add_score.ci": [
+  11.81146365957177,
+  12.231784662031087
+ ],
+ "secondary.ReD_q28.box_vs_add_score.dcov": 0.08851257144447089,
+ "secondary.ReD_q28.boxwr.mean": 6.570417559134532,
+ "secondary.ReD_q28.boxwr.ci": [
+  6.3022305534268614,
+  6.83872321584246
+ ],
+ "secondary.ReD_q28.boxwr.dcov": 0.004777480337251672,
+ "secondary.ReD_q28.lp.mean": 0.784621753282066,
+ "secondary.ReD_q28.lp.ci": [
+  0.715311366891373,
+  0.8553681149439911
+ ],
+ "secondary.ReD_q28.lp.dcov": 0.010860066060877416,
+ "secondary.ReD_q28.box_score.cov": 0.9927584947040733,
+ "secondary.ReD_q28.box_score.bits": 19.314254630317578,
+ "chimera.GoE_q6.denominator": 1745,
+ "chimera.GoE_q6.2CNF_M0.common": 0.7404011461318052,
+ "chimera.GoE_q6.2CNF_M0.common_ci": [
+  0.7086194169790685,
+  0.7715079711856401
+ ],
+ "chimera.GoE_q6.2CNF_M0.cond": 0.7758470894874022,
+ "chimera.GoE_q6.2CNF_M0.cond_n": [
+  1786.0,
+  2302.0
+ ],
+ "chimera.GoE_q6.RD_PERM.common": 0.9644699140401146,
+ "chimera.GoE_q6.RD_PERM.common_ci": [
+  0.9510930542352529,
+  0.9773242630385488
+ ],
+ "chimera.GoE_q6.RD_PERM.cond": 0.9648132059079062,
+ "chimera.GoE_q6.RD_PERM.cond_n": [
+  2221.0,
+  2302.0
+ ],
+ "chimera.GoE_q6.LP_RESTRICTED.common": 0.9856733524355301,
+ "chimera.GoE_q6.LP_RESTRICTED.common_ci": [
+  0.9771686238000985,
+  0.9929865575686733
+ ],
+ "chimera.GoE_q6.LP_RESTRICTED.cond": 0.9813205907906168,
+ "chimera.GoE_q6.LP_RESTRICTED.cond_n": [
+  2259.0,
+  2302.0
+ ],
+ "chimera.GoE_q6.RD_WR.common": 0.9954154727793696,
+ "chimera.GoE_q6.RD_WR.common_ci": [
+  0.9904817143990255,
+  0.9989023051591658
+ ],
+ "chimera.GoE_q6.RD_WR.cond": 0.9901032702237521,
+ "chimera.GoE_q6.RD_WR.cond_n": [
+  2301.0,
+  2324.0
+ ],
+ "chimera.GoE_q28.denominator": 9422,
+ "chimera.GoE_q28.2CNF_M0.common": 0.18520483973678625,
+ "chimera.GoE_q28.2CNF_M0.common_ci": [
+  0.17336763548662923,
+  0.1973771122267643
+ ],
+ "chimera.GoE_q28.2CNF_M0.cond": 0.2916795307193578,
+ "chimera.GoE_q28.2CNF_M0.cond_n": [
+  3779.0,
+  12956.0
+ ],
+ "chimera.GoE_q28.RD_PERM.common": 0.22213967310549776,
+ "chimera.GoE_q28.RD_PERM.common_ci": [
+  0.20970502191908624,
+  0.23479388381251778
+ ],
+ "chimera.GoE_q28.RD_PERM.cond": 0.34858857010999156,
+ "chimera.GoE_q28.RD_PERM.cond_n": [
+  4532.0,
+  13001.0
+ ],
+ "chimera.GoE_q28.LP_RESTRICTED.common": 0.7799830184674167,
+ "chimera.GoE_q28.LP_RESTRICTED.common_ci": [
+  0.7675646269844338,
+  0.7926546324606478
+ ],
+ "chimera.GoE_q28.LP_RESTRICTED.cond": 0.8216702553060596,
+ "chimera.GoE_q28.LP_RESTRICTED.cond_n": [
+  10685.0,
+  13004.0
+ ],
+ "chimera.GoE_q28.RD_WR.common": 0.7582254298450435,
+ "chimera.GoE_q28.RD_WR.common_ci": [
+  0.7447437547992877,
+  0.7716481162559113
+ ],
+ "chimera.GoE_q28.RD_WR.cond": 0.7974025974025974,
+ "chimera.GoE_q28.RD_WR.cond_n": [
+  10438.0,
+  13090.0
+ ],
+ "chimera.ReD_q6.denominator": 9957,
+ "chimera.ReD_q6.2CNF_M0.common": 0.08014462187405845,
+ "chimera.ReD_q6.2CNF_M0.common_ci": [
+  0.06155929129028225,
+  0.10148137942863235
+ ],
+ "chimera.ReD_q6.2CNF_M0.cond": 0.14828708946772368,
+ "chimera.ReD_q6.2CNF_M0.cond_n": [
+  2095.0,
+  14128.0
+ ],
+ "chimera.ReD_q6.RD_PERM.common": 0.28693381540624685,
+ "chimera.ReD_q6.RD_PERM.common_ci": [
+  0.23808939412579846,
+  0.3407278395826766
+ ],
+ "chimera.ReD_q6.RD_PERM.cond": 0.37842491390926786,
+ "chimera.ReD_q6.RD_PERM.cond_n": [
+  5055.0,
+  13358.0
+ ],
+ "chimera.ReD_q6.LP_RESTRICTED.common": 0.3386562217535402,
+ "chimera.ReD_q6.LP_RESTRICTED.common_ci": [
+  0.2999247987414818,
+  0.38181038346110185
+ ],
+ "chimera.ReD_q6.LP_RESTRICTED.cond": 0.4199346405228758,
+ "chimera.ReD_q6.LP_RESTRICTED.cond_n": [
+  5911.0,
+  14076.0
+ ],
+ "chimera.ReD_q6.RD_WR.common": 0.9990961132871347,
+ "chimera.ReD_q6.RD_WR.common_ci": [
+  0.9979806988458547,
+  0.9999009822545069
+ ],
+ "chimera.ReD_q6.RD_WR.cond": 0.9993811881188119,
+ "chimera.ReD_q6.RD_WR.cond_n": [
+  16150.0,
+  16160.0
+ ],
+ "chimera.ReD_q28.denominator": 19232,
+ "chimera.ReD_q28.2CNF_M0.common": 0.04752495840266223,
+ "chimera.ReD_q28.2CNF_M0.common_ci": [
+  0.03423779321241485,
+  0.06297649797178008
+ ],
+ "chimera.ReD_q28.2CNF_M0.cond": 0.1433223754954069,
+ "chimera.ReD_q28.2CNF_M0.cond_n": [
+  4665.0,
+  32549.0
+ ],
+ "chimera.ReD_q28.RD_PERM.common": 0.18646006655574043,
+ "chimera.ReD_q28.RD_PERM.common_ci": [
+  0.15200854772862532,
+  0.22665718396033152
+ ],
+ "chimera.ReD_q28.RD_PERM.cond": 0.30192509167103193,
+ "chimera.ReD_q28.RD_PERM.cond_n": [
+  9222.0,
+  30544.0
+ ],
+ "chimera.ReD_q28.LP_RESTRICTED.common": 0.6076851081530782,
+ "chimera.ReD_q28.LP_RESTRICTED.common_ci": [
+  0.5728218290325041,
+  0.6438011949860205
+ ],
+ "chimera.ReD_q28.LP_RESTRICTED.cond": 0.7036022549925152,
+ "chimera.ReD_q28.LP_RESTRICTED.cond_n": [
+  22091.0,
+  31397.0
+ ],
+ "chimera.ReD_q28.RD_WR.common": 0.985648918469218,
+ "chimera.ReD_q28.RD_WR.common_ci": [
+  0.9785065692481342,
+  0.9917379110665202
+ ],
+ "chimera.ReD_q28.RD_WR.cond": 0.9879352421544702,
+ "chimera.ReD_q28.RD_WR.cond_n": [
+  28742.0,
+  29093.0
+ ],
+ "e6.E6_emotions.BOX_M0.cov": 0.9504132231404959,
+ "e6.E6_emotions.BOX_M0.bits": 4.768595041322314,
+ "e6.E6_emotions.CDIOC.cov": 0.9090909090909091,
+ "e6.E6_emotions.CDIOC.bits": 4.487603305785124,
+ "e6.E6_emotions.2CNF_M0.cov": 0.9256198347107438,
+ "e6.E6_emotions.2CNF_M0.bits": 4.275998060073165,
+ "e6.E6_emotions.RD_PERM.cov": 0.9173553719008265,
+ "e6.E6_emotions.RD_PERM.bits": 4.0816142103652355,
+ "e6.E6_emotions.LP_RESTRICTED.cov": 0.9338842975206612,
+ "e6.E6_emotions.LP_RESTRICTED.bits": 3.6096959946846856,
+ "e6.E6_emotions.RD_WR.cov": 0.8925619834710744,
+ "e6.E6_emotions.RD_WR.bits": 3.5998914053288624,
+ "e6.E6_scene.BOX_M0.cov": 0.8923395445134575,
+ "e6.E6_scene.BOX_M0.bits": 1.9296066252587991,
+ "e6.E6_scene.CDIOC.cov": 0.9047619047619048,
+ "e6.E6_scene.CDIOC.bits": 2.329192546583851,
+ "e6.E6_scene.2CNF_M0.cov": 0.8902691511387164,
+ "e6.E6_scene.2CNF_M0.bits": 1.969949584340093,
+ "e6.E6_scene.RD_PERM.cov": 0.8985507246376812,
+ "e6.E6_scene.RD_PERM.bits": 1.5606320843516643,
+ "e6.E6_scene.LP_RESTRICTED.cov": 0.8881987577639752,
+ "e6.E6_scene.LP_RESTRICTED.bits": 1.3697517873384173,
+ "e6.E6_scene.RD_WR.cov": 0.9006211180124224,
+ "e6.E6_scene.RD_WR.bits": 1.34824726585807,
+ "e6.E6_yeast.BOX_M0.cov": 0.9176954732510288,
+ "e6.E6_yeast.BOX_M0.bits": 11.504115226337449,
+ "e6.E6_yeast.CDIOC.cov": 0.9032921810699589,
+ "e6.E6_yeast.CDIOC.bits": 11.213991769547325,
+ "e6.E6_yeast.2CNF_M0.cov": 0.8930041152263375,
+ "e6.E6_yeast.2CNF_M0.bits": 11.00995087308172,
+ "e6.E6_yeast.RD_PERM.cov": 0.9156378600823045,
+ "e6.E6_yeast.RD_PERM.bits": 11.512705958733086,
+ "e6.E6_yeast.LP_RESTRICTED.cov": 0.9012345679012346,
+ "e6.E6_yeast.LP_RESTRICTED.bits": 6.277590698256857,
+ "e6.E6_yeast.RD_WR.cov": 0.8991769547325102,
+ "e6.E6_yeast.RD_WR.bits": 10.246057209066771,
+ "e6.E6_enron.BOX_M0.cov": 0.8801169590643275,
+ "e6.E6_enron.BOX_M0.bits": 31.23391812865497,
+ "e6.E6_enron.CDIOC.cov": 0.9064327485380117,
+ "e6.E6_enron.CDIOC.bits": 36.058479532163744,
+ "e6.E6_enron.2CNF_M0.cov": 0.9035087719298246,
+ "e6.E6_enron.2CNF_M0.bits": 23.667724854080113,
+ "e6.E6_enron.RD_PERM.cov": 0.8859649122807017,
+ "e6.E6_enron.RD_PERM.bits": 21.38348779710249,
+ "e6.E6_enron.LP_RESTRICTED.cov": 1.0,
+ "e6.E6_enron.LP_RESTRICTED.bits": 53.0,
+ "e6.E6_enron.RD_WR.cov": 0.9005847953216374,
+ "e6.E6_enron.RD_WR.bits": 19.506398037705956,
+ "e6c.E6_emotions.BOX_M0.mean": 1.1687036359934515,
+ "e6c.E6_emotions.BOX_M0.ci": [
+  1.015162075500743,
+  1.3249460141690623
+ ],
+ "e6c.E6_emotions.BOX_M0.ratio": 2.248095987529935,
+ "e6c.E6_emotions.2CNF_M0.mean": 0.6761066547443034,
+ "e6c.E6_emotions.2CNF_M0.ci": [
+  0.5489737403253925,
+  0.8047894813304521
+ ],
+ "e6c.E6_emotions.2CNF_M0.ratio": 1.5978219514110883,
+ "e6c.E6_emotions.RD_PERM.mean": 0.4817228050363725,
+ "e6c.E6_emotions.RD_PERM.ci": [
+  0.35560113024026985,
+  0.609609301652754
+ ],
+ "e6c.E6_emotions.RD_PERM.ratio": 1.3964102047520466,
+ "e6c.E6_emotions.CDIOC.mean": 0.8877119004562615,
+ "e6c.E6_emotions.CDIOC.ci": [
+  0.652788843831363,
+  1.1077990245457863
+ ],
+ "e6c.E6_emotions.CDIOC.ratio": 1.8502393349220614,
+ "e6nc.E6_emotions.RD_WR.rate": 0.9655172413793104,
+ "e6nc.E6_emotions.RD_WR.n": [
+  168,
+  174
+ ],
+ "e6nc.E6_emotions.2CNF_M0.rate": 0.21195652173913043,
+ "e6nc.E6_emotions.2CNF_M0.n": [
+  39,
+  184
+ ],
+ "e6nc.E6_emotions.RD_PERM.rate": 0.5,
+ "e6nc.E6_emotions.RD_PERM.n": [
+  92,
+  184
+ ],
+ "e6c.E6_emotions.LP_RESTRICTED.mean": 0.009804589355822915,
+ "e6c.E6_emotions.LP_RESTRICTED.ci": [
+  -0.06695970755122337,
+  0.08638922524629691
+ ],
+ "e6c.E6_scene.BOX_M0.mean": 0.5813593594007292,
+ "e6c.E6_scene.BOX_M0.ci": [
+  0.5190226582052786,
+  0.6436066745856099
+ ],
+ "e6c.E6_scene.BOX_M0.ratio": 1.4962584133935724,
+ "e6c.E6_scene.2CNF_M0.mean": 0.6217023184820231,
+ "e6c.E6_scene.2CNF_M0.ci": [
+  0.5718948321611931,
+  0.671262774063672
+ ],
+ "e6c.E6_scene.2CNF_M0.ratio": 1.5386896986260126,
+ "e6c.E6_scene.RD_PERM.mean": 0.21238481849359472,
+ "e6c.E6_scene.RD_PERM.ci": [
+  0.17741229121283073,
+  0.24706211300152564
+ ],
+ "e6c.E6_scene.RD_PERM.ratio": 1.1586018056241076,
+ "e6c.E6_scene.CDIOC.mean": 0.9809452807257809,
+ "e6c.E6_scene.CDIOC.ci": [
+  0.8496160884093693,
+  1.1124968350477926
+ ],
+ "e6c.E6_scene.CDIOC.ratio": 1.973758228641979,
+ "e6nc.E6_scene.RD_WR.rate": 0.9962406015037594,
+ "e6nc.E6_scene.RD_WR.n": [
+  265,
+  266
+ ],
+ "e6nc.E6_scene.2CNF_M0.rate": 0.2909090909090909,
+ "e6nc.E6_scene.2CNF_M0.n": [
+  112,
+  385
+ ],
+ "e6nc.E6_scene.RD_PERM.rate": 0.6147058823529412,
+ "e6nc.E6_scene.RD_PERM.n": [
+  209,
+  340
+ ],
+ "e6c.E6_scene.LP_RESTRICTED.mean": 0.02150452148034755,
+ "e6c.E6_scene.LP_RESTRICTED.ci": [
+  -0.03329516929761914,
+  0.07680597321187412
+ ],
+ "e6c.E6_yeast.BOX_M0.mean": 1.2580580172706777,
+ "e6c.E6_yeast.BOX_M0.ci": [
+  1.12527207890935,
+  1.3927254658197148
+ ],
+ "e6c.E6_yeast.BOX_M0.ratio": 2.3917357740947587,
+ "e6c.E6_yeast.2CNF_M0.mean": 0.7638936640149488,
+ "e6c.E6_yeast.2CNF_M0.ci": [
+  0.6703996558756395,
+  0.8576732761774702
+ ],
+ "e6c.E6_yeast.2CNF_M0.ratio": 1.6980673297014155,
+ "e6c.E6_yeast.RD_PERM.mean": 1.2666487496663132,
+ "e6c.E6_yeast.RD_PERM.ci": [
+  1.1273545471099964,
+  1.408063746997148
+ ],
+ "e6c.E6_yeast.RD_PERM.ratio": 2.406020191329349,
+ "e6c.E6_yeast.CDIOC.mean": 0.9679345604805544,
+ "e6c.E6_yeast.CDIOC.ci": [
+  0.7276115406416027,
+  1.197483105231131
+ ],
+ "e6c.E6_yeast.CDIOC.ratio": 1.9560382205175693,
+ "e6nc.E6_yeast.RD_WR.rate": 1.0,
+ "e6nc.E6_yeast.RD_WR.n": [
+  1450,
+  1450
+ ],
+ "e6nc.E6_yeast.2CNF_M0.rate": 0.9466063348416289,
+ "e6nc.E6_yeast.2CNF_M0.n": [
+  1046,
+  1105
+ ],
+ "e6nc.E6_yeast.RD_PERM.rate": 0.8976377952755905,
+ "e6nc.E6_yeast.RD_PERM.n": [
+  1026,
+  1143
+ ],
+ "e6c.E6_yeast.LP_RESTRICTED.mean": -3.9684665108099137,
+ "e6c.E6_yeast.LP_RESTRICTED.ci": [
+  -4.104289914255109,
+  -3.830789292977783
+ ],
+ "e6c.E6_enron.BOX_M0.mean": 11.727520090949016,
+ "e6c.E6_enron.BOX_M0.ci": [
+  11.396269208575275,
+  12.06052517710624
+ ],
+ "e6c.E6_enron.BOX_M0.ratio": 3391.0588135928133,
+ "e6c.E6_enron.2CNF_M0.mean": 4.1613268163741575,
+ "e6c.E6_enron.2CNF_M0.ci": [
+  3.889051386581983,
+  4.434514667437377
+ ],
+ "e6c.E6_enron.2CNF_M0.ratio": 17.893042500372164,
+ "e6c.E6_enron.RD_PERM.mean": 1.8770897593965328,
+ "e6c.E6_enron.RD_PERM.ci": [
+  1.695328531182132,
+  2.0640030366417377
+ ],
+ "e6c.E6_enron.RD_PERM.ratio": 3.673333183927828,
+ "e6c.E6_enron.CDIOC.mean": 16.552081494457788,
+ "e6c.E6_enron.CDIOC.ci": [
+  15.082239216937348,
+  17.990745623834442
+ ],
+ "e6c.E6_enron.CDIOC.ratio": 96088.85547983977,
+ "e6nc.E6_enron.RD_WR.rate": 0.8479500293451832,
+ "e6nc.E6_enron.RD_WR.n": [
+  202270,
+  238540
+ ],
+ "e6nc.E6_enron.2CNF_M0.rate": 0.7470033854881508,
+ "e6nc.E6_enron.2CNF_M0.n": [
+  195936,
+  262296
+ ],
+ "e6nc.E6_enron.RD_PERM.rate": 0.726160143010831,
+ "e6nc.E6_enron.RD_PERM.n": [
+  179546,
+  247254
+ ],
+ "e6c.E6_enron.LP_RESTRICTED.mean": 33.49360196229405,
+ "e6c.E6_enron.LP_RESTRICTED.ci": [
+  33.06282191504148,
+  33.93514368740872
+ ],
+ "e3.GoE_q6.gap": 0.0,
+ "e3.GoE_q6.zero": 1.0,
+ "e3.GoE_q6.oracle_bits": 1.839047857713018,
+ "e3.GoE_q6.rd_bits": 1.839047857713018,
+ "e3.GoE_q6.oracle_cov": 0.9090423757090422,
+ "e9.GoE_q6.lp_tighter": 0.0,
+ "e9.GoE_q6.rd_tighter": 0.0,
+ "e9.GoE_q6.clamps": 12000,
+ "e5.GoE_q6.joint": -0.04994790175347427,
+ "e5.GoE_q6.joint_ci": [
+  -0.07516071584228318,
+  -0.025134674418825238
+ ],
+ "seed.GoE_q6.maxdev": 0.02169121476793512,
+ "seed.GoE_q6.order_ok": false,
+ "e8.GoE_q6.struct_ms": 1.2287705015019306,
+ "e3.GoE_q28.zero_slack": 1.0,
+ "e3.GoE_q28.missed": 0.0,
+ "e3.GoE_q28.size_gap": 0.0,
+ "e5.GoE_q28.joint": -0.04756612183257976,
+ "e5.GoE_q28.joint_ci": [
+  -0.12201436999267053,
+  0.019964805815621725
+ ],
+ "seed.GoE_q28.maxdev": 0.034243358203362995,
+ "seed.GoE_q28.order_ok": true,
+ "e8.GoE_q28.struct_ms": 21.78187640440699,
+ "e3.ReD_q6.gap": 0.0009574860720377593,
+ "e3.ReD_q6.zero": 0.9970257766027759,
+ "e3.ReD_q6.oracle_bits": 2.3247489359488385,
+ "e3.ReD_q6.rd_bits": 2.3333081504069058,
+ "e3.ReD_q6.oracle_cov": 0.9191421786247566,
+ "e9.ReD_q6.lp_tighter": 0.024333333333333332,
+ "e9.ReD_q6.rd_tighter": 0.0,
+ "e9.ReD_q6.clamps": 12000,
+ "e5.ReD_q6.joint": -0.33010795312481167,
+ "e5.ReD_q6.joint_ci": [
+  -0.39659076516636466,
+  -0.26468869662235434
+ ],
+ "seed.ReD_q6.maxdev": 0.015911067142628355,
+ "seed.ReD_q6.order_ok": true,
+ "e8.ReD_q6.struct_ms": 1.1565600938483513,
+ "e3.ReD_q28.zero_slack": 0.9153174603174603,
+ "e3.ReD_q28.missed": 0.003804364366801595,
+ "e3.ReD_q28.size_gap": 0.0,
+ "e5.ReD_q28.joint": 4.866399573232285,
+ "e5.ReD_q28.joint_ci": [
+  4.364263288585365,
+  5.353194461377739
+ ],
+ "seed.ReD_q28.maxdev": 0.0064805086968520165,
+ "seed.ReD_q28.order_ok": true,
+ "e8.ReD_q28.struct_ms": 23.1472115432457,
+ "e3.E6_emotions.gap": 0.1619524103040142,
+ "e3.E6_emotions.zero": 0.3559322033898305,
+ "e3.E6_emotions.oracle_bits": 3.663594911999902,
+ "e3.E6_emotions.rd_bits": 3.7977506466381685,
+ "e3.E6_emotions.oracle_cov": 0.9491525423728814,
+ "e9.E6_emotions.lp_tighter": 0.09322033898305085,
+ "e9.E6_emotions.rd_tighter": 0.0,
+ "e9.E6_emotions.clamps": 3540,
+ "e5.E6_emotions.joint": 0.1507927039134618,
+ "e5.E6_emotions.joint_ci": [
+  0.0643966454715735,
+  0.23349896914997056
+ ],
+ "seed.E6_emotions.maxdev": 0.5458610756388858,
+ "seed.E6_emotions.order_ok": true,
+ "e8.E6_emotions.struct_ms": 0.09167905081069923,
+ "e3.E6_scene.gap": 0.0,
+ "e3.E6_scene.zero": 1.0,
+ "e3.E6_scene.oracle_bits": 1.3811257008504803,
+ "e3.E6_scene.rd_bits": 1.3811257008504803,
+ "e3.E6_scene.oracle_cov": 0.8958333333333334,
+ "e9.E6_scene.lp_tighter": 0.0003333333333333333,
+ "e9.E6_scene.rd_tighter": 0.0,
+ "e9.E6_scene.clamps": 12000,
+ "e5.E6_scene.joint": -0.07030894591291607,
+ "e5.E6_scene.joint_ci": [
+  -0.1622468777901421,
+  0.019588190115917833
+ ],
+ "seed.E6_scene.maxdev": 0.04156384177618477,
+ "seed.E6_scene.order_ok": true,
+ "e8.E6_scene.struct_ms": 0.898353745848605,
+ "e3.E6_yeast.gap": 2.5980422342450704,
+ "e3.E6_yeast.zero": 0.0,
+ "e3.E6_yeast.oracle_bits": 9.36076103891132,
+ "e3.E6_yeast.rd_bits": 10.505044949899903,
+ "e3.E6_yeast.oracle_cov": 0.8423236514522822,
+ "e5.E6_yeast.joint": -0.07796860742818466,
+ "e5.E6_yeast.joint_ci": [
+  -0.14509251247439278,
+  -0.01208681529959119
+ ],
+ "seed.E6_yeast.maxdev": 0.12962502285255617,
+ "seed.E6_yeast.order_ok": true,
+ "e8.E6_yeast.struct_ms": 3.5810784273777867,
+ "e5.E6_enron.joint": 0.0,
+ "e5.E6_enron.joint_ci": [
+  0.0,
+  0.0
+ ],
+ "seed.E6_enron.maxdev": 1.6662013924366121,
+ "seed.E6_enron.order_ok": true,
+ "e8.E6_enron.struct_ms": 67.11922618823176,
+ "sens.cal+assess|test.GoE_q6.BOX_M0.mean": 0.706394401871049,
+ "sens.cal+assess|test.GoE_q6.BOX_M0.ci": [
+  0.689611019794446,
+  0.7232978595871337
+ ],
+ "sens.cal|test.GoE_q6.BOX_M0.mean": 0.7075229858539486,
+ "sens.cal|test.GoE_q6.BOX_M0.ci": [
+  0.6907894840122656,
+  0.7243413231069119
+ ],
+ "sens.cal+assess|test_all.GoE_q6.BOX_M0.mean": 0.7057330214973879,
+ "sens.cal+assess|test_all.GoE_q6.BOX_M0.ci": [
+  0.6887813480139627,
+  0.7221098986652654
+ ],
+ "sens.cal|test_all.GoE_q6.BOX_M0.mean": 0.7066287734216474,
+ "sens.cal|test_all.GoE_q6.BOX_M0.ci": [
+  0.6895907627449096,
+  0.7237541278002638
+ ],
+ "sens.cal+assess|test.GoE_q6.2CNF_M0.mean": 0.08589403096319927,
+ "sens.cal+assess|test.GoE_q6.2CNF_M0.ci": [
+  0.08063906958865404,
+  0.09144573899478603
+ ],
+ "sens.cal|test.GoE_q6.2CNF_M0.mean": 0.09067790704034556,
+ "sens.cal|test.GoE_q6.2CNF_M0.ci": [
+  0.08556120610694848,
+  0.09624600771137622
+ ],
+ "sens.cal+assess|test_all.GoE_q6.2CNF_M0.mean": 0.08615338080294815,
+ "sens.cal+assess|test_all.GoE_q6.2CNF_M0.ci": [
+  0.08069731392524679,
+  0.09134452115717734
+ ],
+ "sens.cal|test_all.GoE_q6.2CNF_M0.mean": 0.09096963678115504,
+ "sens.cal|test_all.GoE_q6.2CNF_M0.ci": [
+  0.08570367973729394,
+  0.09665484251508535
+ ],
+ "sens.cal+assess|test.GoE_q6.RD_PERM.mean": 0.00328832101272573,
+ "sens.cal+assess|test.GoE_q6.RD_PERM.ci": [
+  0.0004587907785744787,
+  0.0061336644185820835
+ ],
+ "sens.cal|test.GoE_q6.RD_PERM.mean": 0.005038102772857369,
+ "sens.cal|test.GoE_q6.RD_PERM.ci": [
+  0.0023790156320160414,
+  0.007944068881426496
+ ],
+ "sens.cal+assess|test_all.GoE_q6.RD_PERM.mean": 0.0029206823857236266,
+ "sens.cal+assess|test_all.GoE_q6.RD_PERM.ci": [
+  0.00033636510770058774,
+  0.0057962840113845
+ ],
+ "sens.cal|test_all.GoE_q6.RD_PERM.mean": 0.004931773055279194,
+ "sens.cal|test_all.GoE_q6.RD_PERM.ci": [
+  0.002308722122900299,
+  0.007774675274836656
+ ],
+ "sens.cal+assess|test.GoE_q6.CDIOC.mean": 1.1715824443011358,
+ "sens.cal+assess|test.GoE_q6.CDIOC.ci": [
+  1.1319830560439637,
+  1.2111099740306868
+ ],
+ "sens.cal|test.GoE_q6.CDIOC.mean": 0.9906473831538521,
+ "sens.cal|test.GoE_q6.CDIOC.ci": [
+  0.9524125136422793,
+  1.0306642985164587
+ ],
+ "sens.cal+assess|test_all.GoE_q6.CDIOC.mean": 1.182423642466616,
+ "sens.cal+assess|test_all.GoE_q6.CDIOC.ci": [
+  1.1431032890274384,
+  1.2205398841502721
+ ],
+ "sens.cal|test_all.GoE_q6.CDIOC.mean": 1.00218801425452,
+ "sens.cal|test_all.GoE_q6.CDIOC.ci": [
+  0.9637203291276829,
+  1.0395910186267954
+ ],
+ "sens.cal+assess|test.GoE_q28.BOX_M0.mean": 7.293341009957179,
+ "sens.cal+assess|test.GoE_q28.BOX_M0.ci": [
+  7.236586758927929,
+  7.350682094955372
+ ],
+ "sens.cal|test.GoE_q28.BOX_M0.mean": 7.393599588901176,
+ "sens.cal|test.GoE_q28.BOX_M0.ci": [
+  7.334504914083386,
+  7.449998087206808
+ ],
+ "sens.cal+assess|test_all.GoE_q28.BOX_M0.mean": 7.289091209744581,
+ "sens.cal+assess|test_all.GoE_q28.BOX_M0.ci": [
+  7.232820443789598,
+  7.343597930415146
+ ],
+ "sens.cal|test_all.GoE_q28.BOX_M0.mean": 7.390879113116551,
+ "sens.cal|test_all.GoE_q28.BOX_M0.ci": [
+  7.334163150906383,
+  7.445947297847662
+ ],
+ "sens.cal+assess|test.GoE_q28.2CNF_M0.mean": 1.0011896793898087,
+ "sens.cal+assess|test.GoE_q28.2CNF_M0.ci": [
+  0.9913402780108636,
+  1.0112231429235807
+ ],
+ "sens.cal|test.GoE_q28.2CNF_M0.mean": 1.1289409171654208,
+ "sens.cal|test.GoE_q28.2CNF_M0.ci": [
+  1.1173420350204293,
+  1.1400128986291744
+ ],
+ "sens.cal+assess|test_all.GoE_q28.2CNF_M0.mean": 1.0003223985118845,
+ "sens.cal+assess|test_all.GoE_q28.2CNF_M0.ci": [
+  0.9906990701067157,
+  1.0100866979091
+ ],
+ "sens.cal|test_all.GoE_q28.2CNF_M0.mean": 1.1278639879256427,
+ "sens.cal|test_all.GoE_q28.2CNF_M0.ci": [
+  1.1172006722823977,
+  1.139199785787527
+ ],
+ "sens.cal+assess|test.GoE_q28.RD_PERM.mean": 0.4947258249684822,
+ "sens.cal+assess|test.GoE_q28.RD_PERM.ci": [
+  0.4860945858022022,
+  0.5034089103108207
+ ],
+ "sens.cal|test.GoE_q28.RD_PERM.mean": 0.520701655631503,
+ "sens.cal|test.GoE_q28.RD_PERM.ci": [
+  0.5120672708347277,
+  0.5294574685846865
+ ],
+ "sens.cal+assess|test_all.GoE_q28.RD_PERM.mean": 0.49650689698303097,
+ "sens.cal+assess|test_all.GoE_q28.RD_PERM.ci": [
+  0.48767396551754927,
+  0.504866351841951
+ ],
+ "sens.cal|test_all.GoE_q28.RD_PERM.mean": 0.5216326717528391,
+ "sens.cal|test_all.GoE_q28.RD_PERM.ci": [
+  0.5122750245471541,
+  0.5302987309088106
+ ],
+ "sens.cal+assess|test.GoE_q28.CDIOC.mean": 10.059975532618703,
+ "sens.cal+assess|test.GoE_q28.CDIOC.ci": [
+  9.893910133047848,
+  10.222651620551765
+ ],
+ "sens.cal|test.GoE_q28.CDIOC.mean": 10.037379723905998,
+ "sens.cal|test.GoE_q28.CDIOC.ci": [
+  9.87803902786426,
+  10.193465827395741
+ ],
+ "sens.cal+assess|test_all.GoE_q28.CDIOC.mean": 10.041072046302531,
+ "sens.cal+assess|test_all.GoE_q28.CDIOC.ci": [
+  9.877046929427678,
+  10.20214576031665
+ ],
+ "sens.cal|test_all.GoE_q28.CDIOC.mean": 10.019403159551045,
+ "sens.cal|test_all.GoE_q28.CDIOC.ci": [
+  9.85861960502627,
+  10.180466640182273
+ ],
+ "sens.cal+assess|test.ReD_q6.BOX_M0.mean": 0.9883273504444594,
+ "sens.cal+assess|test.ReD_q6.BOX_M0.ci": [
+  0.9336291741147681,
+  1.0432212321824872
+ ],
+ "sens.cal|test.ReD_q6.BOX_M0.mean": 0.9959797338655261,
+ "sens.cal|test.ReD_q6.BOX_M0.ci": [
+  0.9426700904011499,
+  1.0474519896021348
+ ],
+ "sens.cal+assess|test.ReD_q6.2CNF_M0.mean": 1.0137399843408452,
+ "sens.cal+assess|test.ReD_q6.2CNF_M0.ci": [
+  0.9644108200272764,
+  1.0645728341277676
+ ],
+ "sens.cal|test.ReD_q6.2CNF_M0.mean": 1.1127203131973706,
+ "sens.cal|test.ReD_q6.2CNF_M0.ci": [
+  1.066083664287628,
+  1.158394117793173
+ ],
+ "sens.cal+assess|test.ReD_q6.RD_PERM.mean": 0.5182779495363177,
+ "sens.cal+assess|test.ReD_q6.RD_PERM.ci": [
+  0.471384609187654,
+  0.5658868590534536
+ ],
+ "sens.cal|test.ReD_q6.RD_PERM.mean": 0.5816727294690144,
+ "sens.cal|test.ReD_q6.RD_PERM.ci": [
+  0.5371998099423988,
+  0.625509300482675
+ ],
+ "sens.cal+assess|test.ReD_q6.CDIOC.mean": 1.2731867200109575,
+ "sens.cal+assess|test.ReD_q6.CDIOC.ci": [
+  1.1863508917463315,
+  1.3604582527697529
+ ],
+ "sens.cal|test.ReD_q6.CDIOC.mean": 1.2344173132677172,
+ "sens.cal|test.ReD_q6.CDIOC.ci": [
+  1.1471441352012275,
+  1.3218196414448493
+ ],
+ "sens.cal+assess|test.ReD_q28.BOX_M0.mean": 4.429986714743501,
+ "sens.cal+assess|test.ReD_q28.BOX_M0.ci": [
+  4.229211699871736,
+  4.635946922830834
+ ],
+ "sens.cal|test.ReD_q28.BOX_M0.mean": 4.805441090585325,
+ "sens.cal|test.ReD_q28.BOX_M0.ci": [
+  4.600358451105678,
+  5.0254736172591
+ ],
+ "sens.cal+assess|test.ReD_q28.2CNF_M0.mean": 3.14959269876355,
+ "sens.cal+assess|test.ReD_q28.2CNF_M0.ci": [
+  3.0188410671720356,
+  3.283563386493648
+ ],
+ "sens.cal|test.ReD_q28.2CNF_M0.mean": 3.3893269194214692,
+ "sens.cal|test.ReD_q28.2CNF_M0.ci": [
+  3.2550053530876104,
+  3.5277795363252866
+ ],
+ "sens.cal+assess|test.ReD_q28.RD_PERM.mean": 1.6549636367747123,
+ "sens.cal+assess|test.ReD_q28.RD_PERM.ci": [
+  1.5444908404346995,
+  1.7666341540932986
+ ],
+ "sens.cal|test.ReD_q28.RD_PERM.mean": 1.7711503244934996,
+ "sens.cal|test.ReD_q28.RD_PERM.ci": [
+  1.657196859568682,
+  1.8837197481252925
+ ],
+ "sens.cal+assess|test.ReD_q28.CDIOC.mean": 7.892226534721432,
+ "sens.cal+assess|test.ReD_q28.CDIOC.ci": [
+  7.4559134505199465,
+  8.33136774207719
+ ],
+ "sens.cal|test.ReD_q28.CDIOC.mean": 8.039646397489427,
+ "sens.cal|test.ReD_q28.CDIOC.ci": [
+  7.615337680627488,
+  8.470894130772269
+ ],
+ "e4.GoE_q6.BOX_M0|mem.mean": 0.9007701050171374,
+ "e4.GoE_q6.BOX_M0|mem.p05": 0.8856542339853317,
+ "e4.GoE_q6.BOX_M0|mem.p95": 0.9160978956228957,
+ "e4.GoE_q6.CDIOC|mem.mean": 0.9005527109460226,
+ "e4.GoE_q6.CDIOC|mem.p05": 0.8847644693532143,
+ "e4.GoE_q6.CDIOC|mem.p95": 0.9167048504695932,
+ "e4.GoE_q6.2CNF_M0|mem.mean": 0.9007872235271743,
+ "e4.GoE_q6.2CNF_M0|mem.p05": 0.8857670893312956,
+ "e4.GoE_q6.2CNF_M0|mem.p95": 0.9153900350888103,
+ "e4.GoE_q6.RD_PERM|mem.mean": 0.9007614691444571,
+ "e4.GoE_q6.RD_PERM|mem.p05": 0.8855671700585493,
+ "e4.GoE_q6.RD_PERM|mem.p95": 0.9154834813148934,
+ "e4.GoE_q6.RD_WR|mem.mean": 0.9007595923688425,
+ "e4.GoE_q6.RD_WR|mem.p05": 0.8862011323249855,
+ "e4.GoE_q6.RD_WR|mem.p95": 0.9151642605305748,
+ "e4.GoE_q28.BOX_M0|mem.mean": 0.9004570835546026,
+ "e4.GoE_q28.BOX_M0|mem.p05": 0.8865935535730094,
+ "e4.GoE_q28.BOX_M0|mem.p95": 0.9140238089348056,
+ "e4.GoE_q28.CDIOC|mem.mean": 0.900859643637507,
+ "e4.GoE_q28.CDIOC|mem.p05": 0.885174924544713,
+ "e4.GoE_q28.CDIOC|mem.p95": 0.9162289501023335,
+ "e4.GoE_q28.2CNF_M0|mem.mean": 0.9009462126010241,
+ "e4.GoE_q28.2CNF_M0|mem.p05": 0.887625645364224,
+ "e4.GoE_q28.2CNF_M0|mem.p95": 0.9138192626214366,
+ "e4.GoE_q28.RD_PERM|mem.mean": 0.9007470777196964,
+ "e4.GoE_q28.RD_PERM|mem.p05": 0.886965810298793,
+ "e4.GoE_q28.RD_PERM|mem.p95": 0.9134576926605181,
+ "e4.GoE_q28.RD_WR|mem.mean": 0.9007363130228231,
+ "e4.GoE_q28.RD_WR|mem.p05": 0.8871538966936255,
+ "e4.GoE_q28.RD_WR|mem.p95": 0.9141175221086376,
+ "e4.ReD_q6.BOX_M0|mem.mean": 0.9024288261575073,
+ "e4.ReD_q6.BOX_M0|mem.p05": 0.8780596918302659,
+ "e4.ReD_q6.BOX_M0|mem.p95": 0.9254929661847932,
+ "e4.ReD_q6.CDIOC|mem.mean": 0.9025965563479387,
+ "e4.ReD_q6.CDIOC|mem.p05": 0.8785750601520127,
+ "e4.ReD_q6.CDIOC|mem.p95": 0.9238833496868013,
+ "e4.ReD_q6.2CNF_M0|mem.mean": 0.9029716239607328,
+ "e4.ReD_q6.2CNF_M0|mem.p05": 0.880765753892039,
+ "e4.ReD_q6.2CNF_M0|mem.p95": 0.9254150037499295,
+ "e4.ReD_q6.RD_PERM|mem.mean": 0.9028092977572069,
+ "e4.ReD_q6.RD_PERM|mem.p05": 0.8813413263453781,
+ "e4.ReD_q6.RD_PERM|mem.p95": 0.924372028040896,
+ "e4.ReD_q6.RD_WR|mem.mean": 0.9030422310142373,
+ "e4.ReD_q6.RD_WR|mem.p05": 0.8800778615971714,
+ "e4.ReD_q6.RD_WR|mem.p95": 0.9248230240209153,
+ "e4.ReD_q28.BOX_M0|mem.mean": 0.9026180642038116,
+ "e4.ReD_q28.BOX_M0|mem.p05": 0.883383922188856,
+ "e4.ReD_q28.BOX_M0|mem.p95": 0.9202619176575713,
+ "e4.ReD_q28.CDIOC|mem.mean": 0.9023178511599979,
+ "e4.ReD_q28.CDIOC|mem.p05": 0.8823107615053494,
+ "e4.ReD_q28.CDIOC|mem.p95": 0.9202970679837765,
+ "e4.ReD_q28.2CNF_M0|mem.mean": 0.90202584565997,
+ "e4.ReD_q28.2CNF_M0|mem.p05": 0.8817318491827132,
+ "e4.ReD_q28.2CNF_M0|mem.p95": 0.9211482357548333,
+ "e4.ReD_q28.RD_PERM|mem.mean": 0.9024018439884285,
+ "e4.ReD_q28.RD_PERM|mem.p05": 0.882551167946443,
+ "e4.ReD_q28.RD_PERM|mem.p95": 0.9210165827919702,
+ "e4.ReD_q28.RD_WR|mem.mean": 0.9030436434884392,
+ "e4.ReD_q28.RD_WR|mem.p05": 0.882237289950505,
+ "e4.ReD_q28.RD_WR|mem.p95": 0.9214813373978001,
+ "e4.E6_emotions.BOX_M0|mem.mean": 0.9102203389830509,
+ "e4.E6_emotions.BOX_M0|mem.p05": 0.8305084745762712,
+ "e4.E6_emotions.BOX_M0|mem.p95": 0.9830508474576272,
+ "e4.E6_emotions.CDIOC|mem.mean": 0.9098305084745762,
+ "e4.E6_emotions.CDIOC|mem.p05": 0.8135593220338984,
+ "e4.E6_emotions.CDIOC|mem.p95": 0.9830508474576272,
+ "e4.E6_emotions.2CNF_M0|mem.mean": 0.9101186440677966,
+ "e4.E6_emotions.2CNF_M0|mem.p05": 0.8305084745762712,
+ "e4.E6_emotions.2CNF_M0|mem.p95": 0.9830508474576272,
+ "e4.E6_emotions.RD_PERM|mem.mean": 0.9083559322033898,
+ "e4.E6_emotions.RD_PERM|mem.p05": 0.8135593220338984,
+ "e4.E6_emotions.RD_PERM|mem.p95": 0.9830508474576272,
+ "e4.E6_emotions.RD_WR|mem.mean": 0.9101355932203389,
+ "e4.E6_emotions.RD_WR|mem.p05": 0.8305084745762712,
+ "e4.E6_emotions.RD_WR|mem.p95": 0.9830508474576272,
+ "e4.E6_scene.BOX_M0|mem.mean": 0.9014791666666666,
+ "e4.E6_scene.BOX_M0|mem.p05": 0.8583333333333333,
+ "e4.E6_scene.BOX_M0|mem.p95": 0.9416666666666667,
+ "e4.E6_scene.CDIOC|mem.mean": 0.9009958333333334,
+ "e4.E6_scene.CDIOC|mem.p05": 0.8583333333333333,
+ "e4.E6_scene.CDIOC|mem.p95": 0.9375,
+ "e4.E6_scene.2CNF_M0|mem.mean": 0.9018999999999999,
+ "e4.E6_scene.2CNF_M0|mem.p05": 0.8583333333333333,
+ "e4.E6_scene.2CNF_M0|mem.p95": 0.9416666666666667,
+ "e4.E6_scene.RD_PERM|mem.mean": 0.9005374999999999,
+ "e4.E6_scene.RD_PERM|mem.p05": 0.8541666666666666,
+ "e4.E6_scene.RD_PERM|mem.p95": 0.9416666666666667,
+ "e4.E6_scene.RD_WR|mem.mean": 0.9010166666666667,
+ "e4.E6_scene.RD_WR|mem.p05": 0.8583333333333333,
+ "e4.E6_scene.RD_WR|mem.p95": 0.9416666666666667,
+ "e4.E6_yeast.BOX_M0|mem.mean": 0.9002531120331952,
+ "e4.E6_yeast.BOX_M0|mem.p05": 0.8547717842323651,
+ "e4.E6_yeast.BOX_M0|mem.p95": 0.941908713692946,
+ "e4.E6_yeast.CDIOC|mem.mean": 0.9003485477178426,
+ "e4.E6_yeast.CDIOC|mem.p05": 0.8589211618257261,
+ "e4.E6_yeast.CDIOC|mem.p95": 0.9377593360995851,
+ "e4.E6_yeast.2CNF_M0|mem.mean": 0.9017676348547721,
+ "e4.E6_yeast.2CNF_M0|mem.p05": 0.8589211618257261,
+ "e4.E6_yeast.2CNF_M0|mem.p95": 0.9379668049792529,
+ "e4.E6_yeast.RD_PERM|mem.mean": 0.9000248962655603,
+ "e4.E6_yeast.RD_PERM|mem.p05": 0.8547717842323651,
+ "e4.E6_yeast.RD_PERM|mem.p95": 0.9377593360995851,
+ "e4.E6_yeast.RD_WR|mem.mean": 0.9015684647302906,
+ "e4.E6_yeast.RD_WR|mem.p05": 0.8628630705394191,
+ "e4.E6_yeast.RD_WR|mem.p95": 0.9377593360995851,
+ "e4.E6_enron.BOX_M0|mem.mean": 0.9018823529411766,
+ "e4.E6_enron.BOX_M0|mem.p05": 0.8529411764705882,
+ "e4.E6_enron.BOX_M0|mem.p95": 0.9470588235294117,
+ "e4.E6_enron.CDIOC|mem.mean": 0.9013823529411767,
+ "e4.E6_enron.CDIOC|mem.p05": 0.8470588235294118,
+ "e4.E6_enron.CDIOC|mem.p95": 0.9470588235294117,
+ "e4.E6_enron.2CNF_M0|mem.mean": 0.9021117647058826,
+ "e4.E6_enron.2CNF_M0|mem.p05": 0.8529411764705882,
+ "e4.E6_enron.2CNF_M0|mem.p95": 0.9470588235294117,
+ "e4.E6_enron.RD_PERM|mem.mean": 0.9010294117647061,
+ "e4.E6_enron.RD_PERM|mem.p05": 0.8529411764705882,
+ "e4.E6_enron.RD_PERM|mem.p95": 0.9470588235294117,
+ "e4.E6_enron.RD_WR|mem.mean": 0.9013764705882356,
+ "e4.E6_enron.RD_WR|mem.p05": 0.8529411764705882,
+ "e4.E6_enron.RD_WR|mem.p95": 0.9470588235294117,
+ "e4.worst_mean_minus_nominal": -0.0006647058823527896,
+ "sel.GoE_q6.WR": [
+  0.05,
+  0.0
+ ],
+ "sel.GoE_q6.PERM": [
+  0.05,
+  0.15
+ ],
+ "sel.GoE_q28.WR": [
+  0.01,
+  0.05
+ ],
+ "sel.GoE_q28.PERM": [
+  0.001,
+  99.0
+ ],
+ "sel.ReD_q6.WR": [
+  0.01,
+  99.0
+ ],
+ "sel.ReD_q6.PERM": [
+  0.001,
+  99.0
+ ],
+ "sel.ReD_q28.WR": [
+  0.05,
+  99.0
+ ],
+ "sel.ReD_q28.PERM": [
+  0.0005,
+  99.0
+ ],
+ "sel.E6_emotions.WR": [
+  0.05,
+  99.0
+ ],
+ "sel.E6_emotions.PERM": [
+  0.05,
+  0.15
+ ],
+ "sel.E6_scene.WR": [
+  0.05,
+  0.05
+ ],
+ "sel.E6_scene.PERM": [
+  0.05,
+  0.05
+ ],
+ "sel.E6_yeast.WR": [
+  0.05,
+  0.5
+ ],
+ "sel.E6_yeast.PERM": [
+  0.001,
+  0.5
+ ],
+ "sel.E6_enron.WR": [
+  0.05,
+  0.05
+ ],
+ "sel.E6_enron.PERM": [
+  0.05,
+  0.05
+ ],
+ "e5full.GoE_q6.joint_unary_same_pwd_gamma": [
+  -0.04994790175347427,
+  -0.07516071584228318,
+  -0.025134674418825238
+ ],
+ "e5full.GoE_q6.perm_matched_to_WR_hyperparameters": [
+  0.00738968466525083,
+  0.0011502333976858143,
+  0.013938562529475854
+ ],
+ "e5full.GoE_q6.anchored_gamma=0.05": [
+  0.001053520940834971,
+  0.0,
+  0.002363775391418953
+ ],
+ "e5full.GoE_q6.anchored_gamma=0.15": [
+  0.0029623203358384925,
+  0.001046301501090159,
+  0.005355980757127986
+ ],
+ "e5full.GoE_q6.anchored_gamma=0.5": [
+  -0.0004917438424375756,
+  -0.0045649405501475785,
+  0.003518610346123904
+ ],
+ "e5full.GoE_q6.anchored_gamma=99.0": [
+  0.00029814926817441805,
+  -0.0037874786643040514,
+  0.004308695815829793
+ ],
+ "e5full.GoE_q28.joint_unary_same_pwd_gamma": [
+  -0.04756612183257976,
+  -0.12201436999267053,
+  0.019964805815621725
+ ],
+ "e5full.GoE_q28.perm_matched_to_WR_hyperparameters": [
+  0.7230337219667703,
+  0.7042312043304365,
+  0.7422815775768716
+ ],
+ "e5full.GoE_q28.anchored_gamma=0.0": [
+  0.010021581551093287,
+  0.007151652943372173,
+  0.013090375889818096
+ ],
+ "e5full.GoE_q28.anchored_gamma=0.15": [
+  -0.016619099882579737,
+  -0.020790892767844526,
+  -0.012539587460741202
+ ],
+ "e5full.GoE_q28.anchored_gamma=0.5": [
+  -0.03405403974593745,
+  -0.04099316615973417,
+  -0.027073784127372727
+ ],
+ "e5full.GoE_q28.anchored_gamma=99.0": [
+  -0.06953218701134212,
+  -0.07987417119111138,
+  -0.05938862679667989
+ ],
+ "e5full.ReD_q6.joint_unary_same_pwd_gamma": [
+  -0.33010795312481167,
+  -0.39659076516636466,
+  -0.26468869662235434
+ ],
+ "e5full.ReD_q6.perm_matched_to_WR_hyperparameters": [
+  0.6397399086972232,
+  0.5779782902606637,
+  0.702897046439481
+ ],
+ "e5full.ReD_q6.anchored_gamma=0.0": [
+  0.237126735278586,
+  0.18498480001626494,
+  0.2886300852462482
+ ],
+ "e5full.ReD_q6.anchored_gamma=0.05": [
+  0.22480321162834366,
+  0.17272038287337532,
+  0.2766151844417381
+ ],
+ "e5full.ReD_q6.anchored_gamma=0.15": [
+  0.19194759439664313,
+  0.14029085326762913,
+  0.24292179293943195
+ ],
+ "e5full.ReD_q6.anchored_gamma=0.5": [
+  0.12231485430012738,
+  0.07320830209486047,
+  0.17300962418637816
+ ],
+ "e5full.ReD_q28.joint_unary_same_pwd_gamma": [
+  4.866399573232285,
+  4.364263288585365,
+  5.353194461377739
+ ],
+ "e5full.ReD_q28.perm_matched_to_WR_hyperparameters": [
+  1.6829981162677676,
+  1.5686608964342283,
+  1.8037531720923772
+ ],
+ "e5full.ReD_q28.anchored_gamma=0.0": [
+  0.7916388825045634,
+  0.7199250234863764,
+  0.866633907807664
+ ],
+ "e5full.ReD_q28.anchored_gamma=0.05": [
+  0.7801663296013724,
+  0.7079083149601743,
+  0.855084657576835
+ ],
+ "e5full.ReD_q28.anchored_gamma=0.15": [
+  0.7183599472528683,
+  0.6451137870970785,
+  0.7924117812842829
+ ],
+ "e5full.ReD_q28.anchored_gamma=0.5": [
+  0.5951552300752828,
+  0.5252610089138839,
+  0.6672554853006138
+ ],
+ "e5full.E6_emotions.joint_unary_same_pwd_gamma": [
+  0.1507927039134618,
+  0.0643966454715735,
+  0.23349896914997056
+ ],
+ "e5full.E6_emotions.perm_matched_to_WR_hyperparameters": [
+  0.8840872522190074,
+  0.7315616047523841,
+  1.0393111317001027
+ ],
+ "e5full.E6_emotions.anchored_gamma=0.0": [
+  -0.07435231380364982,
+  -0.18520359131719924,
+  0.038776128797264574
+ ],
+ "e5full.E6_emotions.anchored_gamma=0.05": [
+  -0.08159555793115231,
+  -0.19066039223506717,
+  0.037442603767085456
+ ],
+ "e5full.E6_emotions.anchored_gamma=0.15": [
+  -0.08656644083659777,
+  -0.19992410928798507,
+  0.02431250418719808
+ ],
+ "e5full.E6_emotions.anchored_gamma=0.5": [
+  -0.003387478984518623,
+  -0.0870766210698092,
+  0.08514010496597353
+ ],
+ "e5full.E6_scene.joint_unary_same_pwd_gamma": [
+  -0.07030894591291607,
+  -0.1622468777901421,
+  0.019588190115917833
+ ],
+ "e5full.E6_scene.perm_matched_to_WR_hyperparameters": [
+  0.2890784635193796,
+  0.2352228405191229,
+  0.3408603676231131
+ ],
+ "e5full.E6_scene.anchored_gamma=0.0": [
+  0.011063965952552308,
+  0.0020226117798760085,
+  0.021514639662663444
+ ],
+ "e5full.E6_scene.anchored_gamma=0.15": [
+  -0.0021440548867906585,
+  -0.013455777885034928,
+  0.006217751839638285
+ ],
+ "e5full.E6_scene.anchored_gamma=0.5": [
+  0.0016346559282448343,
+  -0.011016067457394686,
+  0.014138889468296618
+ ],
+ "e5full.E6_scene.anchored_gamma=99.0": [
+  -0.04347066419698377,
+  -0.06759806236251593,
+  -0.022212743713858778
+ ],
+ "e5full.E6_yeast.joint_unary_same_pwd_gamma": [
+  -0.07796860742818466,
+  -0.14509251247439278,
+  -0.01208681529959119
+ ],
+ "e5full.E6_yeast.perm_matched_to_WR_hyperparameters": [
+  0.8508598244111654,
+  0.6692246904382171,
+  1.0358760843430186
+ ],
+ "e5full.E6_yeast.anchored_gamma=0.0": [
+  -0.09903936481291316,
+  -0.20682119388574113,
+  0.009408821959315259
+ ],
+ "e5full.E6_yeast.anchored_gamma=0.05": [
+  -0.14411375058234732,
+  -0.24412199447386512,
+  -0.044392585253836825
+ ],
+ "e5full.E6_yeast.anchored_gamma=0.15": [
+  0.01417117036871565,
+  -0.06581909707700398,
+  0.09383754824380901
+ ],
+ "e5full.E6_yeast.anchored_gamma=99.0": [
+  0.6480838369483749,
+  0.4817062729835391,
+  0.8312061123018235
+ ],
+ "e5full.E6_enron.joint_unary_same_pwd_gamma": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "e5full.E6_enron.perm_matched_to_WR_hyperparameters": [
+  1.2307327736466454,
+  0.9406855030635449,
+  1.521906741830769
+ ],
+ "e5full.E6_enron.anchored_gamma=0.0": [
+  -0.02053194637255779,
+  -0.07123936602308407,
+  0.03502575856214071
+ ],
+ "e5full.E6_enron.anchored_gamma=0.15": [
+  -0.004552637270522291,
+  -0.12018890137862238,
+  0.1072645152237548
+ ],
+ "e5full.E6_enron.anchored_gamma=0.5": [
+  1.4590439736168275,
+  0.9108704854998055,
+  1.99756299894052
+ ],
+ "e5full.E6_enron.anchored_gamma=99.0": [
+  27.08500110652736,
+  26.054055345934298,
+  28.134381936678157
+ ],
+ "frontier.GoE_q6.undominated": [
+  "BOX_M0@0.05",
+  "CDIOC@0.05",
+  "2CNF_M0@0.05",
+  "2CNF_M0@0.10",
+  "RD_PERM@0.05",
+  "RD_PERM@0.20",
+  "LP_RESTRICTED@0.05",
+  "LP_RESTRICTED@0.10",
+  "LP_RESTRICTED@0.20",
+  "BOX_WR@0.05"
+ ],
+ "frontier.GoE_q28.undominated": [
+  "BOX_M0@0.05",
+  "CDIOC@0.05",
+  "2CNF_M0@0.05",
+  "2CNF_M0@0.10",
+  "2CNF_M0@0.15",
+  "RD_PERM@0.05",
+  "LP_RESTRICTED@0.05",
+  "LP_RESTRICTED@0.10",
+  "LP_RESTRICTED@0.15",
+  "LP_RESTRICTED@0.20",
+  "BOX_WR@0.05"
+ ],
+ "frontier.ReD_q6.undominated": [
+  "BOX_WR@0.05"
+ ],
+ "frontier.ReD_q28.undominated": [
+  "CDIOC@0.05",
+  "2CNF_M0@0.05",
+  "RD_PERM@0.05",
+  "LP_RESTRICTED@0.05"
+ ],
+ "covrange.GoE_q6.0.05": [
+  0.9487110253937641,
+  0.9544969463195114
+ ],
+ "covrange.GoE_q6.0.10": [
+  0.9025425908068143,
+  0.9055126968820316
+ ],
+ "covrange.GoE_q6.0.15": [
+  0.8513179042108646,
+  0.8582063645130181
+ ],
+ "covrange.GoE_q6.0.20": [
+  0.8002828672452589,
+  0.8030954676952747
+ ],
+ "covrange_calonly.GoE_q6.0.10": [
+  0.8872966891674703,
+  0.9071423979427836
+ ],
+ "covrange.GoE_q28.0.05": [
+  0.9500289296046288,
+  0.9580295724847315
+ ],
+ "covrange.GoE_q28.0.10": [
+  0.900498232079717,
+  0.9046737383477982
+ ],
+ "covrange.GoE_q28.0.15": [
+  0.8523368691738991,
+  0.860793956927033
+ ],
+ "covrange.GoE_q28.0.20": [
+  0.7977756348441016,
+  0.8091674702667951
+ ],
+ "covrange_calonly.GoE_q28.0.10": [
+  0.905306975249116,
+  0.9131211828993891
+ ],
+ "covrange.ReD_q6.0.05": [
+  0.9349624772564782,
+  0.9558550646899887
+ ],
+ "covrange.ReD_q6.0.10": [
+  0.8901874862352247,
+  0.9020679652652794
+ ],
+ "covrange.ReD_q6.0.15": [
+  0.8356877151240887,
+  0.8455483416950355
+ ],
+ "covrange.ReD_q6.0.20": [
+  0.7874308570614507,
+  0.7974312809900196
+ ],
+ "covrange_calonly.ReD_q6.0.10": [
+  0.8982855673354865,
+  0.9126207135496556
+ ],
+ "covrange.ReD_q28.0.05": [
+  0.9313145764028979,
+  0.9426495188131321
+ ],
+ "covrange.ReD_q28.0.10": [
+  0.8760194042582105,
+  0.8957338442715661
+ ],
+ "covrange.ReD_q28.0.15": [
+  0.8248939263778365,
+  0.8417197056833925
+ ],
+ "covrange.ReD_q28.0.20": [
+  0.7648770362122981,
+  0.7928191305448951
+ ],
+ "covrange_calonly.ReD_q28.0.10": [
+  0.8857490068959323,
+  0.9035231797990229
+ ],
+ "covrange.E6_emotions.0.05": [
+  0.9421487603305785,
+  0.9917355371900827
+ ],
+ "covrange.E6_emotions.0.10": [
+  0.8925619834710744,
+  0.9504132231404959
+ ],
+ "covrange.E6_emotions.0.15": [
+  0.8347107438016529,
+  0.8925619834710744
+ ],
+ "covrange.E6_emotions.0.20": [
+  0.7768595041322314,
+  0.8512396694214877
+ ],
+ "covrange_calonly.E6_emotions.0.10": [
+  0.9008264462809917,
+  0.9586776859504132
+ ],
+ "covrange.E6_scene.0.05": [
+  0.94824016563147,
+  0.9668737060041408
+ ],
+ "covrange.E6_scene.0.10": [
+  0.8881987577639752,
+  0.9047619047619048
+ ],
+ "covrange.E6_scene.0.15": [
+  0.8322981366459627,
+  0.8633540372670807
+ ],
+ "covrange.E6_scene.0.20": [
+  0.772256728778468,
+  0.7971014492753623
+ ],
+ "covrange_calonly.E6_scene.0.10": [
+  0.8923395445134575,
+  0.9192546583850931
+ ],
+ "covrange.E6_yeast.0.05": [
+  0.9465020576131687,
+  0.9609053497942387
+ ],
+ "covrange.E6_yeast.0.10": [
+  0.8930041152263375,
+  0.9176954732510288
+ ],
+ "covrange.E6_yeast.0.15": [
+  0.8518518518518519,
+  0.8724279835390947
+ ],
+ "covrange.E6_yeast.0.20": [
+  0.7839506172839507,
+  0.8209876543209876
+ ],
+ "covrange_calonly.E6_yeast.0.10": [
+  0.8868312757201646,
+  0.9156378600823045
+ ],
+ "covrange.E6_enron.0.05": [
+  0.935672514619883,
+  1.0
+ ],
+ "covrange.E6_enron.0.10": [
+  0.8801169590643275,
+  1.0
+ ],
+ "covrange.E6_enron.0.15": [
+  0.8216374269005848,
+  1.0
+ ],
+ "covrange.E6_enron.0.20": [
+  0.783625730994152,
+  1.0
+ ],
+ "covrange_calonly.E6_enron.0.10": [
+  0.8801169590643275,
+  1.0
+ ],
+ "memscore.GoE_q6": [
+  1.8324677003468874,
+  1.8324677003468874,
+  0.9027450980392158
+ ],
+ "memscore.GoE_q28": [
+  5.578404409522089,
+  5.650433314874554,
+  0.9053744776599164
+ ],
+ "memscore.ReD_q6": [
+  2.373232094651776,
+  2.373232094651776,
+  0.9020679652652794
+ ],
+ "memscore.ReD_q28": [
+  3.7628706374697245,
+  3.767640703736429,
+  0.8762547521696658
+ ],
+ "memscore.E6_emotions": [
+  3.5998914053288624,
+  3.657839455925693,
+  0.9008264462809917
+ ],
+ "memscore.E6_scene": [
+  1.34824726585807,
+  1.34824726585807,
+  0.9006211180124224
+ ],
+ "memscore.E6_yeast": [
+  10.246057209066771,
+  12.438170706067963,
+  0.9917695473251029
+ ],
+ "memscore.E6_enron": [
+  19.506398037705956,
+  39.970186501242466,
+  0.9824561403508771
+ ],
+ "ratio_range.BOX_M0": [
+  1.6317210032231495,
+  156.86079530253298
+ ],
+ "ratio_range.2CNF_M0": [
+  1.0613452480078567,
+  8.874050103663247
+ ],
+ "ratio_range.RD_PERM": [
+  1.0022818899958723,
+  3.1491525306756896
+ ],
+ "ratio_range.CDIOC": [
+  2.2525864020621142,
+  1067.4668352478836
+ ],
+ "chimera_range.RD_WR": [
+  0.7582254298450435,
+  0.9990961132871347
+ ],
+ "empty.GoE_q6.CDIOC.0.15": 0.00019286403085824494,
+ "empty.GoE_q6.CDIOC.0.20": 0.0011571841851494697,
+ "empty.ReD_q6.CDIOC.0.15": 0.0007867820613690008,
+ "empty.ReD_q6.CDIOC.0.20": 0.0013768686073957514,
+ "empty.ReD_q28.CDIOC.0.20": 0.00013713658804168953,
+ "empty.ReD_q28.BOX_WR.0.05": 0.00041140976412506856,
+ "empty.ReD_q28.BOX_WR.0.10": 0.0017827756445419638,
+ "empty.ReD_q28.BOX_WR.0.15": 0.005211190345584202,
+ "empty.ReD_q28.BOX_WR.0.20": 0.007131102578167855,
+ "empty.ReD_q28.RD_WR.0.05": 0.00027427317608337906,
+ "empty.ReD_q28.RD_WR.0.10": 0.0013713658804168952,
+ "empty.ReD_q28.RD_WR.0.15": 0.0047997805814591335,
+ "empty.ReD_q28.RD_WR.0.20": 0.008228195282501372,
+ "empty.E6_scene.CDIOC.0.05": 0.002070393374741201,
+ "empty.E6_scene.CDIOC.0.10": 0.008281573498964804,
+ "empty.E6_scene.CDIOC.0.15": 0.016563146997929608,
+ "empty.E6_scene.CDIOC.0.20": 0.031055900621118012,
+ "empty.E6_scene.LP_RESTRICTED.0.15": 0.006211180124223602,
+ "empty.E6_scene.LP_RESTRICTED.0.20": 0.010351966873706004,
+ "empty.E6_yeast.CDIOC.0.15": 0.00205761316872428,
+ "holm.max": 0.023397660233976603,
+ "pairs_per_doc.ReD_q6.test": 12.191846522781775,
+ "pairs_per_doc.ReD_q6.calpool": 10.593189964157705,
+ "pairs_per_doc.ReD_q28.test": 15.004115226337449,
+ "pairs_per_doc.ReD_q28.calpool": 12.366715758468336,
+ "plan_sha256": "ac321dc21e2d4629af299aedd9878c37a1d33fb69c33b554725c5cb8a6cedf3e",
+ "frozen_config_sha256": "7c356c9d51924907dc0f0efe735f53dfc30e938461b4b61a5054d9135f067bd0",
+ "completed_utc": "2026-11-21T08:25:31.908437+00:00",
+ "environment": {
+  "cpu_count": 2,
+  "cuda_available": true,
+  "cuda_device": "Tesla T4",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "scipy": "1.16.3",
+  "script_version": "phaseB-1.0.3",
+  "sentence_transformers": "5.7.0",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1"
+ },
+ "b2.repro.GoE_q6": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.GoE_q6.0.05.RD_WR|mem": [
+  0.9487110253937641,
+  2.2302662869054948,
+  [
+   0.9447563522234251,
+   0.9524334744756481
+  ],
+  [
+   2.2216736171776903,
+   2.238891829928724
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q6.0.05.PGM_IO|score": [
+  0.9596914175506268,
+  3.8925747348119577,
+  [
+   0.9559800138741577,
+   0.9632250660617825
+  ],
+  [
+   3.858905676968384,
+   3.9286126611506638
+  ],
+  0.0,
+  1.6623084479064631,
+  [
+   1.6285854370983917,
+   1.698380809394601
+  ],
+  3.165225857049952,
+  0.01098039215686275
+ ],
+ "b2.tree.GoE_q6.0.05.PGM_IO|mem": [
+  0.9519382835101254,
+  3.7234329797492767,
+  [
+   0.9477372782154141,
+   0.9557837403731807
+  ],
+  [
+   3.6883792206091788,
+   3.760300496255156
+  ],
+  0.00019286403085824494,
+  1.4931666928437821,
+  [
+   1.4575996329103704,
+   1.5304518016030078
+  ],
+  2.8150619916527515,
+  0.0032272581163613756
+ ],
+ "b2.tree.GoE_q6.0.05.PGM_UNION|score": [
+  0.9549887495981999,
+  2.722622299579425,
+  [
+   0.9510511307103555,
+   0.9587133394447224
+  ],
+  [
+   2.700133811174818,
+   2.746755738690605
+  ],
+  0.0,
+  0.4923560126739305,
+  [
+   0.469861665920099,
+   0.5162849524452454
+  ],
+  1.4067402972361767,
+  0.006277724204435842
+ ],
+ "b2.tree.GoE_q6.0.10.RD_WR|mem": [
+  0.9027450980392158,
+  1.8324677003468874,
+  [
+   0.8974036516525284,
+   0.9079011577681864
+  ],
+  [
+   1.8204913157255025,
+   1.8444013313410406
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q6.0.10.PGM_IO|score": [
+  0.9095081967213116,
+  2.908196721311475,
+  [
+   0.9039803560026329,
+   0.9149781181606619
+  ],
+  [
+   2.8685724149408682,
+   2.947737522637175
+  ],
+  0.0021215043394406945,
+  1.075729020964588,
+  [
+   1.0380340443539484,
+   1.1135975473486448
+  ],
+  2.1077869072521365,
+  0.006763098682095792
+ ],
+ "b2.tree.GoE_q6.0.10.PGM_IO|mem": [
+  0.9018129218900675,
+  2.8019286403085824,
+  [
+   0.8960577633682674,
+   0.9075752536517684
+  ],
+  [
+   2.7620980826280457,
+   2.8412917829010444
+  ],
+  0.003085824493731919,
+  0.9694609399616951,
+  [
+   0.9315999806535193,
+   1.0067569774623335
+  ],
+  1.9581088151320747,
+  -0.0009321761491483116
+ ],
+ "b2.tree.GoE_q6.0.10.PGM_UNION|score": [
+  0.9055287688846031,
+  2.108930536844424,
+  [
+   0.8999227583551324,
+   0.9110703802900326
+  ],
+  [
+   2.0845171091898993,
+   2.1334502574210243
+  ],
+  0.0021215043394406945,
+  0.2764628364975367,
+  [
+   0.2529534547688743,
+   0.2999945603357063
+  ],
+  1.2112215982465637,
+  0.0027836708453873316
+ ],
+ "b2.tree.GoE_q6.0.15.RD_WR|mem": [
+  0.8568723882995821,
+  1.5210867166768127,
+  [
+   0.8506792917251105,
+   0.8628260140995226
+  ],
+  [
+   1.5098377035435775,
+   1.5329327935532249
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q6.0.15.PGM_IO|score": [
+  0.8631211828993892,
+  2.2757955641272902,
+  [
+   0.8565318394384572,
+   0.8699156367270255
+  ],
+  [
+   2.240483879032742,
+   2.313120129822444
+  ],
+  0.007521697203471553,
+  0.7547088474504777,
+  [
+   0.721696706019525,
+   0.7914044973652813
+  ],
+  1.6872910430453627,
+  0.006248794599807095
+ ],
+ "b2.tree.GoE_q6.0.15.PGM_IO|mem": [
+  0.8556380585020894,
+  2.2210221793635485,
+  [
+   0.8485897652789002,
+   0.8626557532159822
+  ],
+  [
+   2.185419167510235,
+   2.258481536886396
+  ],
+  0.008486017357762778,
+  0.6999354626867361,
+  [
+   0.667177411982375,
+   0.7371089209412011
+  ],
+  1.6244321239732056,
+  -0.001234329797492717
+ ],
+ "b2.tree.GoE_q6.0.15.PGM_UNION|score": [
+  0.8596207007393121,
+  1.7246131120000037,
+  [
+   0.8531811320814052,
+   0.8664305184811366
+  ],
+  [
+   1.702176591392326,
+   1.748061180202276
+  ],
+  0.007521697203471553,
+  0.20352639532319122,
+  [
+   0.18277668029707084,
+   0.22569490804210404
+  ],
+  1.1515095653305178,
+  0.0027483124397299497
+ ],
+ "b2.tree.GoE_q6.0.20.RD_WR|mem": [
+  0.8030954676952747,
+  1.2455301442287814,
+  [
+   0.7955862385201763,
+   0.8100558977443906
+  ],
+  [
+   1.2352211114598293,
+   1.2556635766622182
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q6.0.20.PGM_IO|score": [
+  0.8163966570234651,
+  1.7959498553519768,
+  [
+   0.8089278585984016,
+   0.8240981571306484
+  ],
+  [
+   1.7613695755435195,
+   1.8316918879805626
+  ],
+  0.009836065573770493,
+  0.5504197111231955,
+  [
+   0.5177494365689047,
+   0.5834927338158926
+  ],
+  1.464511692034747,
+  0.013301189328190355
+ ],
+ "b2.tree.GoE_q6.0.20.PGM_IO|mem": [
+  0.8131243972999036,
+  1.7714561234329798,
+  [
+   0.8056180178872507,
+   0.8208792862249836
+  ],
+  [
+   1.7373072867461068,
+   1.8061874172308956
+  ],
+  0.010607521697203472,
+  0.5259259792041985,
+  [
+   0.4932387861685108,
+   0.5586403077267288
+  ],
+  1.4398574414132672,
+  0.010028929604628867
+ ],
+ "b2.tree.GoE_q6.0.20.PGM_UNION|score": [
+  0.8132722597235615,
+  1.43070601185282,
+  [
+   0.8057302209777994,
+   0.820995620847816
+  ],
+  [
+   1.4088037871073407,
+   1.4532034180651021
+  ],
+  0.009836065573770493,
+  0.1851758676240389,
+  [
+   0.16535117628032653,
+   0.20609641767571635
+  ],
+  1.1369555621136245,
+  0.010176792028286807
+ ],
+ "b2.repro.GoE_q28": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.GoE_q28.0.05.RD_WR|mem": [
+  0.9500289296046288,
+  7.6721895817197625,
+  [
+   0.9463062807577872,
+   0.9535561830394392
+  ],
+  [
+   7.645125878325427,
+   7.699724391206748
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q28.0.05.PGM_IO|score": [
+  0.9911700417872068,
+  25.304532304725168,
+  [
+   0.9894050910327192,
+   0.9929758746648415
+  ],
+  [
+   25.19297170006197,
+   25.421001758899642
+  ],
+  0.0,
+  17.632342723005404,
+  [
+   17.515222864567278,
+   17.75053054367619
+  ],
+  203172.09248424717,
+  0.04114111218257799
+ ],
+ "b2.tree.GoE_q28.0.05.PGM_IO|mem": [
+  0.956882031501125,
+  20.811571841851496,
+  [
+   0.9527812557155138,
+   0.9607692705304646
+  ],
+  [
+   20.633943981597483,
+   20.988996454288543
+  ],
+  0.0,
+  13.139382260131734,
+  [
+   12.963349874137576,
+   13.321514097888114
+  ],
+  9022.942396586477,
+  0.006853101896496239
+ ],
+ "b2.tree.GoE_q28.0.05.PGM_UNION|score": [
+  0.9880713596914175,
+  23.459037416706103,
+  [
+   0.9861329807653585,
+   0.9900931407863669
+  ],
+  [
+   23.345681709710817,
+   23.57627646737857
+  ],
+  0.0,
+  15.786847834986336,
+  [
+   15.668821495105416,
+   15.904683879037712
+  ],
+  56534.6535760822,
+  0.03804243008678865
+ ],
+ "b2.tree.GoE_q28.0.10.RD_WR|mem": [
+  0.902600450016072,
+  5.578404409522089,
+  [
+   0.897354366148637,
+   0.907656878258522
+  ],
+  [
+   5.557362340792778,
+   5.599454265683871
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q28.0.10.PGM_IO|score": [
+  0.9594246223079396,
+  20.30202507232401,
+  [
+   0.9556643225225816,
+   0.9630879047598466
+  ],
+  [
+   20.120139935210567,
+   20.483049238746045
+  ],
+  0.0,
+  14.723620662801924,
+  [
+   14.542501982727392,
+   14.903059193077992
+  ],
+  27055.244577723024,
+  0.056824172291867536
+ ],
+ "b2.tree.GoE_q28.0.10.PGM_IO|mem": [
+  0.9032594021215042,
+  15.749276759884282,
+  [
+   0.8974537979714086,
+   0.9090665607933791
+  ],
+  [
+   15.548587232375006,
+   15.954779028175466
+  ],
+  0.0,
+  10.170872350362194,
+  [
+   9.969457456706984,
+   10.374104286107512
+  ],
+  1152.756711793265,
+  0.0006589521054322089
+ ],
+ "b2.tree.GoE_q28.0.10.PGM_UNION|score": [
+  0.9533011893281903,
+  18.399508406654142,
+  [
+   0.949339384525844,
+   0.9572082556324419
+  ],
+  [
+   18.21961706007306,
+   18.579889048207203
+  ],
+  0.0,
+  12.821103997132054,
+  [
+   12.64179224439072,
+   12.999581842384986
+  ],
+  7236.638538331346,
+  0.05070073931211827
+ ],
+ "b2.tree.GoE_q28.0.15.RD_WR|mem": [
+  0.8578142076502732,
+  4.755325979164516,
+  [
+   0.8517657534499068,
+   0.8639652050665538
+  ],
+  [
+   4.743997834870384,
+   4.766816370724816
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q28.0.15.PGM_IO|score": [
+  0.9176663452266153,
+  16.44628736740598,
+  [
+   0.912487116991167,
+   0.9228648024250123
+  ],
+  [
+   16.243974194849006,
+   16.647904971663
+  ],
+  0.0,
+  11.690961388241464,
+  [
+   11.492225457263888,
+   11.88980327067463
+  ],
+  3306.207113878325,
+  0.05985213757634211
+ ],
+ "b2.tree.GoE_q28.0.15.PGM_IO|mem": [
+  0.8558084217293475,
+  12.787463837994213,
+  [
+   0.8490715208623995,
+   0.8625693860479
+  ],
+  [
+   12.585866610596915,
+   12.987564570624745
+  ],
+  0.00019286403085824494,
+  8.032137858829698,
+  [
+   7.832484139722684,
+   8.229693417360656
+  ],
+  261.76671614158744,
+  -0.0020057859209257067
+ ],
+ "b2.tree.GoE_q28.0.15.PGM_UNION|score": [
+  0.9099871423979426,
+  14.597553484401091,
+  [
+   0.9045651143803499,
+   0.9152939070809206
+  ],
+  [
+   14.401523712210807,
+   14.794012516458237
+  ],
+  0.0,
+  9.842227505236576,
+  [
+   9.647603069264173,
+   10.034466592329567
+  ],
+  917.9218402760554,
+  0.052172934747669486
+ ],
+ "b2.tree.GoE_q28.0.20.RD_WR|mem": [
+  0.8091674702667951,
+  4.04940795730653,
+  [
+   0.8023881850074626,
+   0.816115393699242
+  ],
+  [
+   4.041176402102387,
+   4.057473491080529
+  ],
+  0.0
+ ],
+ "b2.tree.GoE_q28.0.20.PGM_IO|score": [
+  0.8691996142719381,
+  13.441080038572807,
+  [
+   0.8627356910225307,
+   0.8756732187276566
+  ],
+  [
+   13.244932004430417,
+   13.636983655258257
+  ],
+  0.0,
+  9.391672081266277,
+  [
+   9.19700321080693,
+   9.5855204001632
+  ],
+  671.6994704322342,
+  0.06003214400514301
+ ],
+ "b2.tree.GoE_q28.0.20.PGM_IO|mem": [
+  0.8021632915461268,
+  10.378592092574735,
+  [
+   0.7943009036625085,
+   0.8102594732655477
+  ],
+  [
+   10.191790406177635,
+   10.565269079811085
+  ],
+  0.0003857280617164899,
+  6.329184135268205,
+  [
+   6.142956091819176,
+   6.511999762807287
+  ],
+  80.40337384943304,
+  -0.007004178720668386
+ ],
+ "b2.tree.GoE_q28.0.20.PGM_UNION|score": [
+  0.8597557055609129,
+  11.664404398581937,
+  [
+   0.853160201267217,
+   0.8665572600360039
+  ],
+  [
+   11.476345564022104,
+   11.85517501555537
+  ],
+  0.0,
+  7.614996441275407,
+  [
+   7.429616177274795,
+   7.802219245567073
+  ],
+  196.03894005432645,
+  0.05058823529411771
+ ],
+ "b2.repro.ReD_q6": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.ReD_q6.0.05.RD_WR|mem": [
+  0.9532090205008006,
+  2.6942636986775916,
+  [
+   0.942067833166057,
+   0.9631057316882751
+  ],
+  [
+   2.6585774182198505,
+   2.7260412663346956
+  ],
+  0.0
+ ],
+ "b2.tree.ReD_q6.0.05.PGM_IO|score": [
+  0.9724675005559713,
+  4.780369674821652,
+  [
+   0.9633866989220498,
+   0.9806510507176964
+  ],
+  [
+   4.70324898881356,
+   4.856240745901828
+  ],
+  0.0001966955153422502,
+  2.086105976144061,
+  [
+   2.006888061029186,
+   2.1640529922355873
+  ],
+  4.246004723390785,
+  0.019258480055170724
+ ],
+ "b2.tree.ReD_q6.0.05.PGM_IO|mem": [
+  0.9557881504035591,
+  4.553634272757698,
+  [
+   0.9454866130631415,
+   0.9655938682271301
+  ],
+  [
+   4.473677360614781,
+   4.631085139839839
+  ],
+  0.0001966955153422502,
+  1.8593705740801063,
+  [
+   1.7749099623545743,
+   1.9397792658185347
+  ],
+  3.6284932194418036,
+  0.002579129902758548
+ ],
+ "b2.tree.ReD_q6.0.05.PGM_UNION|score": [
+  0.957527313333187,
+  3.8432767925578015,
+  [
+   0.9468595238211402,
+   0.9672316977630888
+  ],
+  [
+   3.7717463620430136,
+   3.9118682448197912
+  ],
+  0.0001966955153422502,
+  1.1490130938802103,
+  [
+   1.0737855326946453,
+   1.2233305982336786
+  ],
+  2.2176214142160444,
+  0.004318292832386383
+ ],
+ "b2.tree.ReD_q6.0.10.RD_WR|mem": [
+  0.9020679652652794,
+  2.373232094651776,
+  [
+   0.8864827074631106,
+   0.9168598371512301
+  ],
+  [
+   2.322726191999578,
+   2.419831154691215
+  ],
+  0.0
+ ],
+ "b2.tree.ReD_q6.0.10.PGM_IO|score": [
+  0.9295409895668831,
+  4.2359243322688425,
+  [
+   0.9156340465462129,
+   0.9423048573918863
+  ],
+  [
+   4.147311196154017,
+   4.3227866528361005
+  ],
+  0.004917387883556255,
+  1.8626922376170665,
+  [
+   1.7670428428751357,
+   1.9584056102078229
+  ],
+  3.636857093258543,
+  0.0274730243016037
+ ],
+ "b2.tree.ReD_q6.0.10.PGM_IO|mem": [
+  0.9023579259371222,
+  3.983006526287775,
+  [
+   0.8861842325410741,
+   0.9178176625600218
+  ],
+  [
+   3.8895350855665427,
+   4.075710993437838
+  ],
+  0.007671125098347758,
+  1.6097744316359992,
+  [
+   1.5085616373869601,
+   1.7107954292759031
+  ],
+  3.0520411876398255,
+  0.0002899606718427261
+ ],
+ "b2.tree.ReD_q6.0.10.PGM_UNION|score": [
+  0.9074986741685608,
+  3.2780112246441946,
+  [
+   0.891919313874059,
+   0.9222932372217516
+  ],
+  [
+   3.2003402990604113,
+   3.354981432702698
+  ],
+  0.004917387883556255,
+  0.9047791299924184,
+  [
+   0.8141770239770794,
+   0.9964560800487497
+  ],
+  1.8722578388208329,
+  0.005430708903281345
+ ],
+ "b2.tree.ReD_q6.0.15.RD_WR|mem": [
+  0.8435036477246399,
+  1.9527376102800993,
+  [
+   0.825286125037858,
+   0.8609266859551551
+  ],
+  [
+   1.8924326968530196,
+   2.0085727262720425
+  ],
+  0.0
+ ],
+ "b2.tree.ReD_q6.0.15.PGM_IO|score": [
+  0.8812716873964375,
+  3.756763282655488,
+  [
+   0.8641396097611966,
+   0.8982288598170414
+  ],
+  [
+   3.6632416534715166,
+   3.852310787558265
+  ],
+  0.008261211644374508,
+  1.8040256723753891,
+  [
+   1.693656969103308,
+   1.9149680935535764
+  ],
+  3.4919325019943717,
+  0.03776803967179754
+ ],
+ "b2.tree.ReD_q6.0.15.PGM_IO|mem": [
+  0.8586814022009752,
+  3.526239488456395,
+  [
+   0.8405743879236608,
+   0.8764446898342018
+  ],
+  [
+   3.426938483447837,
+   3.626724326885688
+  ],
+  0.015145554681353266,
+  1.5735018781762953,
+  [
+   1.460619176305643,
+   1.6925703336895104
+  ],
+  2.9762627135098176,
+  0.015177754476335292
+ ],
+ "b2.tree.ReD_q6.0.15.PGM_UNION|score": [
+  0.8549932663727372,
+  2.8445070530194485,
+  [
+   0.83620766212805,
+   0.8735490621021881
+  ],
+  [
+   2.7642823918875368,
+   2.9278629243904906
+  ],
+  0.008261211644374508,
+  0.8917694427393492,
+  [
+   0.7880313778913068,
+   0.9963936791463589
+  ],
+  1.8554504095042266,
+  0.011489618648097277
+ ],
+ "b2.tree.ReD_q6.0.20.RD_WR|mem": [
+  0.7974312809900196,
+  1.6999397278048822,
+  [
+   0.7764319773406584,
+   0.8178077110609927
+  ],
+  [
+   1.637453045946972,
+   1.7587240608292665
+  ],
+  0.0
+ ],
+ "b2.tree.ReD_q6.0.20.PGM_IO|score": [
+  0.8337559760757077,
+  3.350694752910479,
+  [
+   0.8126191935204558,
+   0.8540645747156923
+  ],
+  [
+   3.2464274659547043,
+   3.457319692551103
+  ],
+  0.02025963808025177,
+  1.6507550251055965,
+  [
+   1.5272082950516266,
+   1.7752023423063235
+  ],
+  3.1399792494631686,
+  0.03632469508568814
+ ],
+ "b2.tree.ReD_q6.0.20.PGM_IO|mem": [
+  0.79956440062252,
+  3.0959189867238845,
+  [
+   0.7764344151416465,
+   0.8211954179618617
+  ],
+  [
+   2.9892341869053385,
+   3.209660659213919
+  ],
+  0.031864673485444535,
+  1.3959792589190025,
+  [
+   1.2667965301244286,
+   1.5230324514409912
+  ],
+  2.6316712152442454,
+  0.002133119632500402
+ ],
+ "b2.tree.ReD_q6.0.20.PGM_UNION|score": [
+  0.8077142005062922,
+  2.484830267121675,
+  [
+   0.7866371244166621,
+   0.8288274441104311
+  ],
+  [
+   2.39976376527709,
+   2.571002000134547
+  ],
+  0.02025963808025177,
+  0.7848905393167926,
+  [
+   0.6748979934445575,
+   0.8948150222176092
+  ],
+  1.7229615892959247,
+  0.010282919516272582
+ ],
+ "b2.repro.ReD_q28": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.ReD_q28.0.05.RD_WR|mem": [
+  0.9357780384840144,
+  4.48061353500575,
+  [
+   0.9244324750850661,
+   0.9460355274494625
+  ],
+  [
+   4.412512771541864,
+   4.546260083712634
+  ],
+  0.00027427317608337906
+ ],
+ "b2.tree.ReD_q28.0.05.PGM_IO|score": [
+  0.967726431265073,
+  19.01395970531513,
+  [
+   0.9594233167352283,
+   0.975065939400443
+  ],
+  [
+   18.596541823698285,
+   19.404467291533408
+  ],
+  0.00013713658804168953,
+  14.533346170309384,
+  [
+   14.098821576856293,
+   14.950597436514114
+  ],
+  23712.270175019465,
+  0.03194839278105854
+ ],
+ "b2.tree.ReD_q28.0.05.PGM_IO|mem": [
+  0.9422571172396963,
+  17.120754230750645,
+  [
+   0.9300567106229884,
+   0.9532920893645247
+  ],
+  [
+   16.678549395900127,
+   17.540922235863135
+  ],
+  0.00041140976412506856,
+  12.640140695744893,
+  [
+   12.183938529743358,
+   13.073901402077144
+  ],
+  6383.538747172272,
+  0.006479078755681877
+ ],
+ "b2.tree.ReD_q28.0.05.PGM_UNION|score": [
+  0.9592488903478923,
+  16.899803069516924,
+  [
+   0.9501970372996922,
+   0.9673115548691841
+  ],
+  [
+   16.475141489084045,
+   17.289944769182377
+  ],
+  0.00013713658804168953,
+  12.419189534511174,
+  [
+   11.979687192314845,
+   12.828698371470175
+  ],
+  5477.07353416041,
+  0.023470851863877873
+ ],
+ "b2.tree.ReD_q28.0.10.RD_WR|mem": [
+  0.8760194042582105,
+  3.7628706374697245,
+  [
+   0.8600874517805059,
+   0.8912110041105945
+  ],
+  [
+   3.6923932536695587,
+   3.832155316331039
+  ],
+  0.0013713658804168952
+ ],
+ "b2.tree.ReD_q28.0.10.PGM_IO|score": [
+  0.9221870983825046,
+  14.295049009606913,
+  [
+   0.9087960183266296,
+   0.9348128102221469
+  ],
+  [
+   13.827897531113956,
+   14.747211088900075
+  ],
+  0.0030170049369171695,
+  10.532178372137189,
+  [
+   10.037433440911927,
+   11.01158977385316
+  ],
+  1480.8177438545595,
+  0.04616769412429411
+ ],
+ "b2.tree.ReD_q28.0.10.PGM_IO|mem": [
+  0.8950162575656224,
+  12.844178789107701,
+  [
+   0.8794892563877542,
+   0.9097175297199235
+  ],
+  [
+   12.382231901139898,
+   13.293808459340811
+  ],
+  0.005485463521667581,
+  9.081308151637977,
+  [
+   8.590925445855772,
+   9.558860992761304
+  ],
+  541.6841817459398,
+  0.018996853307411965
+ ],
+ "b2.tree.ReD_q28.0.10.PGM_UNION|score": [
+  0.9071875721710331,
+  12.273081500813507,
+  [
+   0.8930469237674682,
+   0.9203968531002772
+  ],
+  [
+   11.817948474249295,
+   12.713302814620738
+  ],
+  0.0030170049369171695,
+  8.510210863343785,
+  [
+   8.02722990077613,
+   8.975540871323869
+  ],
+  364.61013735273787,
+  0.03116816791282262
+ ],
+ "b2.tree.ReD_q28.0.15.RD_WR|mem": [
+  0.8278720373022077,
+  3.3305198388602464,
+  [
+   0.8092154855158814,
+   0.8457874018822087
+  ],
+  [
+   3.2635125608491604,
+   3.4007281644224308
+  ],
+  0.0047997805814591335
+ ],
+ "b2.tree.ReD_q28.0.15.PGM_IO|score": [
+  0.8821836226643724,
+  11.789790622487496,
+  [
+   0.8658437489732926,
+   0.8974108019767683
+  ],
+  [
+   11.35500787667887,
+   12.212411309111776
+  ],
+  0.007816785518376303,
+  8.459270783627248,
+  [
+   7.988941880814586,
+   8.913451507849492
+  ],
+  351.9607604058212,
+  0.05431158536216474
+ ],
+ "b2.tree.ReD_q28.0.15.PGM_IO|mem": [
+  0.8438837433022256,
+  10.530883365228718,
+  [
+   0.8247960946275137,
+   0.8607983804879835
+  ],
+  [
+   10.108130099317263,
+   10.947864037102141
+  ],
+  0.013987931980252331,
+  7.200363526368472,
+  [
+   6.746899271145244,
+   7.64418815370295
+  ],
+  147.07044318092767,
+  0.01601170600001789
+ ],
+ "b2.tree.ReD_q28.0.15.PGM_UNION|score": [
+  0.8611987218061525,
+  9.844979987627191,
+  [
+   0.8443564966661743,
+   0.876919721363835
+  ],
+  [
+   9.429619568792104,
+   10.252224813092553
+  ],
+  0.007816785518376303,
+  6.514460148766946,
+  [
+   6.064713595390885,
+   6.95328681604409
+  ],
+  91.42140898360731,
+  0.033326684503944826
+ ],
+ "b2.tree.ReD_q28.0.20.RD_WR|mem": [
+  0.7651401633292108,
+  2.8823307691398385,
+  [
+   0.7441229372956005,
+   0.784205169735116
+  ],
+  [
+   2.815347111069066,
+   2.9509166385913916
+  ],
+  0.008228195282501372
+ ],
+ "b2.tree.ReD_q28.0.20.PGM_IO|score": [
+  0.8390135283553166,
+  10.146222349913074,
+  [
+   0.819519278800593,
+   0.8555569780144747
+  ],
+  [
+   9.704454053923044,
+   10.576662092656026
+  ],
+  0.018513439385628085,
+  7.263891580773236,
+  [
+   6.7920511341088465,
+   7.718338776054043
+  ],
+  153.69128830980696,
+  0.07387336502610586
+ ],
+ "b2.tree.ReD_q28.0.20.PGM_IO|mem": [
+  0.8006219826047257,
+  9.028973071713807,
+  [
+   0.7807155022727383,
+   0.8189328928657169
+  ],
+  [
+   8.607630322871369,
+   9.442013420498935
+  ],
+  0.027153044432254525,
+  6.146642302573968,
+  [
+   5.694141923391152,
+   6.593483395541553
+  ],
+  70.84736554861904,
+  0.03548181927551497
+ ],
+ "b2.tree.ReD_q28.0.20.PGM_UNION|score": [
+  0.8155055108112008,
+  8.342191154146917,
+  [
+   0.7955163279157453,
+   0.8332253515196142
+  ],
+  [
+   7.933843072055259,
+   8.738103345698468
+  ],
+  0.018513439385628085,
+  5.459860385007079,
+  [
+   5.017436008666505,
+   5.885157026717447
+  ],
+  44.01307866419611,
+  0.050365347481990064
+ ],
+ "b2.repro.E6_emotions": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.E6_emotions.0.05.RD_WR|mem": [
+  0.9421487603305785,
+  3.929763022797771,
+  [
+   0.8925619834710744,
+   0.9834710743801653
+  ],
+  [
+   3.800878422647183,
+   4.052127246285628
+  ],
+  0.0
+ ],
+ "b2.tree.E6_emotions.0.05.PGM_IO|score": [
+  0.9752066115702479,
+  5.181818181818182,
+  [
+   0.9421487603305785,
+   1.0
+  ],
+  [
+   5.016528925619835,
+   5.330578512396694
+  ],
+  0.0,
+  1.25205515902041,
+  [
+   1.1108677197765435,
+   1.3852565990180996
+  ],
+  2.38180476129149,
+  0.03305785123966942
+ ],
+ "b2.tree.E6_emotions.0.05.PGM_IO|mem": [
+  0.9586776859504132,
+  4.9421487603305785,
+  [
+   0.9173553719008265,
+   0.9917355371900827
+  ],
+  [
+   4.743801652892562,
+   5.115909090909089
+  ],
+  0.0,
+  1.0123857375328067,
+  [
+   0.8586576365151892,
+   1.1664095369693455
+  ],
+  2.017244194087474,
+  0.016528925619834767
+ ],
+ "b2.tree.E6_emotions.0.05.PGM_UNION|score": [
+  0.9669421487603306,
+  4.582991814278377,
+  [
+   0.9338842975206612,
+   0.9917355371900827
+  ],
+  [
+   4.415212383936422,
+   4.7388846413712225
+  ],
+  0.0,
+  0.6532287914806053,
+  [
+   0.5319538345755468,
+   0.7705176772170612
+  ],
+  1.5726839704325908,
+  0.024793388429752095
+ ],
+ "b2.tree.E6_emotions.0.10.RD_WR|mem": [
+  0.8925619834710744,
+  3.5998914053288624,
+  [
+   0.8347107438016529,
+   0.9421487603305785
+  ],
+  [
+   3.4704457198484726,
+   3.723047497665695
+  ],
+  0.0
+ ],
+ "b2.tree.E6_emotions.0.10.PGM_IO|score": [
+  0.9421487603305785,
+  4.900826446280992,
+  [
+   0.9008264462809917,
+   0.9834710743801653
+  ],
+  [
+   4.702479338842975,
+   5.082851239669418
+  ],
+  0.008264462809917356,
+  1.300935040952129,
+  [
+   1.1288679606679979,
+   1.4737632222511197
+  ],
+  2.4638852050529674,
+  0.04958677685950408
+ ],
+ "b2.tree.E6_emotions.0.10.PGM_IO|mem": [
+  0.9090909090909091,
+  4.454545454545454,
+  [
+   0.8512396694214877,
+   0.9586776859504132
+  ],
+  [
+   4.181818181818182,
+   4.710743801652892
+  ],
+  0.01652892561983471,
+  0.854654049216592,
+  [
+   0.605215816522723,
+   1.0940128300759666
+  ],
+  1.808325076158978,
+  0.016528925619834656
+ ],
+ "b2.tree.E6_emotions.0.10.PGM_UNION|score": [
+  0.9421487603305785,
+  4.234765195355742,
+  [
+   0.9008264462809917,
+   0.9834710743801653
+  ],
+  [
+   4.034922265526746,
+   4.424845295293565
+  ],
+  0.008264462809917356,
+  0.6348737900268788,
+  [
+   0.46837239867308395,
+   0.8084207613233064
+  ],
+  1.552801901708918,
+  0.04958677685950408
+ ],
+ "b2.tree.E6_emotions.0.15.RD_WR|mem": [
+  0.8347107438016529,
+  2.8356378308955565,
+  [
+   0.7603305785123967,
+   0.8925619834710744
+  ],
+  [
+   2.700883878521312,
+   2.9641497977632096
+  ],
+  0.0
+ ],
+ "b2.tree.E6_emotions.0.15.PGM_IO|score": [
+  0.9338842975206612,
+  4.595041322314049,
+  [
+   0.8842975206611571,
+   0.9752066115702479
+  ],
+  [
+   4.363636363636363,
+   4.809917355371901
+  ],
+  0.008264462809917356,
+  1.7594034914184928,
+  [
+   1.532996944749406,
+   1.9684045298633714
+  ],
+  3.385581129741533,
+  0.09917355371900827
+ ],
+ "b2.tree.E6_emotions.0.15.PGM_IO|mem": [
+  0.8099173553719008,
+  3.6859504132231407,
+  [
+   0.7355371900826446,
+   0.8760330578512396
+  ],
+  [
+   3.371900826446281,
+   4.0
+  ],
+  0.04132231404958678,
+  0.8503125823275837,
+  [
+   0.5421327477783577,
+   1.1615573068433183
+  ],
+  1.8028915074036507,
+  -0.024793388429752095
+ ],
+ "b2.tree.E6_emotions.0.15.PGM_UNION|score": [
+  0.8925619834710744,
+  3.782958962473394,
+  [
+   0.8347107438016529,
+   0.9421487603305785
+  ],
+  [
+   3.572331759381577,
+   3.990039254093109
+  ],
+  0.008264462809917356,
+  0.9473211315778373,
+  [
+   0.7382051220456562,
+   1.1529678378138632
+  ],
+  1.9282887883075155,
+  0.05785123966942152
+ ],
+ "b2.tree.E6_emotions.0.20.RD_WR|mem": [
+  0.8264462809917356,
+  2.706398648246832,
+  [
+   0.7520661157024794,
+   0.8925619834710744
+  ],
+  [
+   2.56979494965981,
+   2.844482860985362
+  ],
+  0.0
+ ],
+ "b2.tree.E6_emotions.0.20.PGM_IO|score": [
+  0.8677685950413223,
+  4.066115702479339,
+  [
+   0.8016528925619835,
+   0.9256198347107438
+  ],
+  [
+   3.793388429752066,
+   4.338842975206612
+  ],
+  0.03305785123966942,
+  1.359717054232507,
+  [
+   1.077704825437008,
+   1.639474320273458
+  ],
+  2.566348425657437,
+  0.04132231404958675
+ ],
+ "b2.tree.E6_emotions.0.20.PGM_IO|mem": [
+  0.8099173553719008,
+  3.4710743801652892,
+  [
+   0.7355371900826446,
+   0.8760330578512396
+  ],
+  [
+   3.1487603305785123,
+   3.8016528925619837
+  ],
+  0.049586776859504134,
+  0.7646757319184573,
+  [
+   0.4298420321025612,
+   1.0888983489833084
+  ],
+  1.6989880814414364,
+  -0.016528925619834767
+ ],
+ "b2.tree.E6_emotions.0.20.PGM_UNION|score": [
+  0.8264462809917356,
+  3.3211707815474454,
+  [
+   0.7520661157024794,
+   0.8925619834710744
+  ],
+  [
+   3.0765482740868784,
+   3.5727749576017263
+  ],
+  0.03305785123966942,
+  0.6147721333006134,
+  [
+   0.3630699601048749,
+   0.8677474369600972
+  ],
+  1.5313161140237734,
+  0.0
+ ],
+ "b2.repro.E6_scene": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.E6_scene.0.05.RD_WR|mem": [
+  0.9523809523809523,
+  1.8649629953868745,
+  [
+   0.9337474120082816,
+   0.9710144927536232
+  ],
+  [
+   1.7863460893352956,
+   1.9424429115645434
+  ],
+  0.0
+ ],
+ "b2.tree.E6_scene.0.05.PGM_IO|score": [
+  0.9585921325051759,
+  3.9233954451345756,
+  [
+   0.9399585921325052,
+   0.9772256728778468
+  ],
+  [
+   3.79296066252588,
+   4.05175983436853
+  ],
+  0.012422360248447204,
+  2.058432449747701,
+  [
+   1.915335827005604,
+   2.202039596908962
+  ],
+  4.165334768234682,
+  0.006211180124223614
+ ],
+ "b2.tree.E6_scene.0.05.PGM_IO|mem": [
+  0.9503105590062112,
+  3.6956521739130435,
+  [
+   0.9296066252587992,
+   0.968944099378882
+  ],
+  [
+   3.5630952380952383,
+   3.8219461697722568
+  ],
+  0.012422360248447204,
+  1.830689178526169,
+  [
+   1.6869223899242642,
+   1.9752745344394003
+  ],
+  3.557069538644978,
+  -0.0020703933747411307
+ ],
+ "b2.tree.E6_scene.0.05.PGM_UNION|score": [
+  0.9503105590062112,
+  3.016568534424632,
+  [
+   0.9316770186335404,
+   0.968944099378882
+  ],
+  [
+   2.922005788667843,
+   3.1118342885825014
+  ],
+  0.012422360248447204,
+  1.151605539037758,
+  [
+   1.039772602826196,
+   1.2596897448483257
+  ],
+  2.2216099427725777,
+  -0.0020703933747411307
+ ],
+ "b2.tree.E6_scene.0.10.RD_WR|mem": [
+  0.9006211180124224,
+  1.34824726585807,
+  [
+   0.8737060041407867,
+   0.927536231884058
+  ],
+  [
+   1.2682965376536142,
+   1.4270677477275522
+  ],
+  0.0
+ ],
+ "b2.tree.E6_scene.0.10.PGM_IO|score": [
+  0.9109730848861284,
+  2.8716356107660457,
+  [
+   0.8840579710144928,
+   0.9358178053830227
+  ],
+  [
+   2.74120082815735,
+   2.997929606625259
+  ],
+  0.014492753623188406,
+  1.5233883449079757,
+  [
+   1.3758100857531832,
+   1.6731751593919715
+  ],
+  2.8746540488403682,
+  0.010351966873705987
+ ],
+ "b2.tree.E6_scene.0.10.PGM_IO|mem": [
+  0.8923395445134575,
+  2.579710144927536,
+  [
+   0.8633540372670807,
+   0.9192546583850931
+  ],
+  [
+   2.451345755693582,
+   2.7039855072463763
+  ],
+  0.020703933747412008,
+  1.2314628790694664,
+  [
+   1.086593119166727,
+   1.3836992468108904
+  ],
+  2.348049591752103,
+  -0.008281573498964856
+ ],
+ "b2.tree.E6_scene.0.10.PGM_UNION|score": [
+  0.9026915113871635,
+  2.2151295686888255,
+  [
+   0.8757763975155279,
+   0.9296066252587992
+  ],
+  [
+   2.1220172275364857,
+   2.3059088422874683
+  ],
+  0.014492753623188406,
+  0.8668823028307558,
+  [
+   0.7538278526330581,
+   0.9822154752052907
+  ],
+  1.8237175434287818,
+  0.0020703933747411307
+ ],
+ "b2.tree.E6_scene.0.15.RD_WR|mem": [
+  0.8633540372670807,
+  1.0562188499519547,
+  [
+   0.8322981366459627,
+   0.8923913043478258
+  ],
+  [
+   0.9789352915726764,
+   1.1311721582117042
+  ],
+  0.0
+ ],
+ "b2.tree.E6_scene.0.15.PGM_IO|score": [
+  0.8571428571428571,
+  2.5341614906832297,
+  [
+   0.8219461697722568,
+   0.8902691511387164
+  ],
+  [
+   2.393374741200828,
+   2.668737060041408
+  ],
+  0.043478260869565216,
+  1.4779426407312752,
+  [
+   1.3208593078971853,
+   1.6395977398562434
+  ],
+  2.78551221158487,
+  -0.006211180124223614
+ ],
+ "b2.tree.E6_scene.0.15.PGM_IO|mem": [
+  0.8467908902691511,
+  2.399585921325052,
+  [
+   0.8115942028985508,
+   0.8799171842650103
+  ],
+  [
+   2.25879917184265,
+   2.540372670807453
+  ],
+  0.053830227743271224,
+  1.3433670713730972,
+  [
+   1.1859878188119484,
+   1.5079031484137375
+  ],
+  2.5374283258012706,
+  -0.0165631469979296
+ ],
+ "b2.tree.E6_scene.0.15.PGM_UNION|score": [
+  0.8488612836438924,
+  1.9517355581018951,
+  [
+   0.8157349896480331,
+   0.8819875776397516
+  ],
+  [
+   1.8511186040010648,
+   2.0491104502605975
+  ],
+  0.043478260869565216,
+  0.8955167081499404,
+  [
+   0.7730566972857722,
+   1.0197570045460378
+  ],
+  1.8602760327126688,
+  -0.01449275362318836
+ ],
+ "b2.tree.E6_scene.0.20.RD_WR|mem": [
+  0.7971014492753623,
+  0.7325057065403845,
+  [
+   0.7639233954451345,
+   0.832349896480331
+  ],
+  [
+   0.6680794309087252,
+   0.7973884063535879
+  ],
+  0.0
+ ],
+ "b2.tree.E6_scene.0.20.PGM_IO|score": [
+  0.8178053830227743,
+  2.153209109730849,
+  [
+   0.782608695652174,
+   0.8509316770186336
+  ],
+  [
+   2.018633540372671,
+   2.2960662525879916
+  ],
+  0.07246376811594203,
+  1.4207034031904644,
+  [
+   1.265421960544675,
+   1.5769283365724105
+  ],
+  2.677160072775313,
+  0.020703933747411973
+ ],
+ "b2.tree.E6_scene.0.20.PGM_IO|mem": [
+  0.8012422360248447,
+  2.0476190476190474,
+  [
+   0.7639751552795031,
+   0.8364389233954451
+  ],
+  [
+   1.9130434782608696,
+   2.1904761904761907
+  ],
+  0.07867494824016563,
+  1.3151133410786633,
+  [
+   1.1637316245829654,
+   1.4738801226024494
+  ],
+  2.4882187784843905,
+  0.0041407867494823725
+ ],
+ "b2.tree.E6_scene.0.20.PGM_UNION|score": [
+  0.7971014492753623,
+  1.693287294290825,
+  [
+   0.7619047619047619,
+   0.832349896480331
+  ],
+  [
+   1.5953892668619731,
+   1.795884434441747
+  ],
+  0.07246376811594203,
+  0.9607815877504404,
+  [
+   0.8402730218564581,
+   1.078228876368494
+  ],
+  1.94636406238357,
+  0.0
+ ],
+ "b2.repro.E6_yeast": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.E6_yeast.0.05.RD_WR|mem": [
+  0.9526748971193416,
+  11.52170100235742,
+  [
+   0.9341049382716049,
+   0.9711934156378601
+  ],
+  [
+   11.390647277345193,
+   11.655948998374177
+  ],
+  0.0
+ ],
+ "b2.tree.E6_yeast.0.05.PGM_IO|score": [
+  0.9917695473251029,
+  13.637860082304528,
+  [
+   0.9835390946502057,
+   0.9979423868312757
+  ],
+  [
+   13.584362139917696,
+   13.687242798353909
+  ],
+  0.0,
+  2.1161590799471073,
+  [
+   1.9631644937481572,
+   2.260819152745432
+  ],
+  4.33538188544894,
+  0.039094650205761305
+ ],
+ "b2.tree.E6_yeast.0.05.PGM_IO|mem": [
+  0.9382716049382716,
+  12.380658436213992,
+  [
+   0.9156378600823045,
+   0.9588477366255144
+  ],
+  [
+   12.1440329218107,
+   12.58230452674897
+  ],
+  0.0,
+  0.8589574338565724,
+  [
+   0.5888375885137955,
+   1.0879559304153035
+  ],
+  1.8137271437787685,
+  -0.01440329218107006
+ ],
+ "b2.tree.E6_yeast.0.05.PGM_UNION|score": [
+  0.9835390946502057,
+  13.159572317452543,
+  [
+   0.9711934156378601,
+   0.9938271604938271
+  ],
+  [
+   13.095874011363557,
+   13.21657733655434
+  ],
+  0.0,
+  1.6378713150951234,
+  [
+   1.486823995548693,
+   1.7779854724326571
+  ],
+  3.1120631053465164,
+  0.030864197530864113
+ ],
+ "b2.tree.E6_yeast.0.10.RD_WR|mem": [
+  0.8991769547325102,
+  10.246057209066771,
+  [
+   0.8724279835390947,
+   0.9259259259259259
+  ],
+  [
+   10.070021889084456,
+   10.423892132200494
+  ],
+  0.0
+ ],
+ "b2.tree.E6_yeast.0.10.PGM_IO|score": [
+  0.9732510288065843,
+  13.088477366255145,
+  [
+   0.9567901234567902,
+   0.98559670781893
+  ],
+  [
+   12.948559670781894,
+   13.213991769547325
+  ],
+  0.0,
+  2.842420157188373,
+  [
+   2.635249139910249,
+   3.051284546471113
+  ],
+  7.172222064185501,
+  0.07407407407407407
+ ],
+ "b2.tree.E6_yeast.0.10.PGM_IO|mem": [
+  0.8621399176954733,
+  11.312757201646091,
+  [
+   0.831275720164609,
+   0.8909465020576132
+  ],
+  [
+   10.995884773662551,
+   11.609053497942387
+  ],
+  0.018518518518518517,
+  1.0666999925793197,
+  [
+   0.7240629445619532,
+   1.3912161341396252
+  ],
+  2.0946366306908826,
+  -0.03703703703703698
+ ],
+ "b2.tree.E6_yeast.0.10.PGM_UNION|score": [
+  0.948559670781893,
+  12.3122184209014,
+  [
+   0.9279835390946503,
+   0.9670781893004116
+  ],
+  [
+   12.141270882014094,
+   12.468661112112695
+  ],
+  0.0,
+  2.0661612118346286,
+  [
+   1.8428656277665123,
+   2.2885136188183455
+  ],
+  4.187709051140435,
+  0.04938271604938271
+ ],
+ "b2.tree.E6_yeast.0.15.RD_WR|mem": [
+  0.8621399176954733,
+  9.536232428717707,
+  [
+   0.8292181069958847,
+   0.8909465020576132
+  ],
+  [
+   9.35525365488939,
+   9.728941127800944
+  ],
+  0.0
+ ],
+ "b2.tree.E6_yeast.0.15.PGM_IO|score": [
+  0.948559670781893,
+  12.47119341563786,
+  [
+   0.9279835390946503,
+   0.9670781893004116
+  ],
+  [
+   12.26332304526749,
+   12.670833333333333
+  ],
+  0.00205761316872428,
+  2.9349609869201556,
+  [
+   2.668336415551407,
+   3.1746208501382576
+  ],
+  7.6473557396412,
+  0.08641975308641969
+ ],
+ "b2.tree.E6_yeast.0.15.PGM_IO|mem": [
+  0.8539094650205762,
+  10.650205761316872,
+  [
+   0.8229938271604939,
+   0.8827160493827161
+  ],
+  [
+   10.327109053497942,
+   10.983539094650206
+  ],
+  0.024691358024691357,
+  1.1139733325991679,
+  [
+   0.7540484165462619,
+   1.4661591034685404
+  ],
+  2.164409280801816,
+  -0.008230452674897082
+ ],
+ "b2.tree.E6_yeast.0.15.PGM_UNION|score": [
+  0.9135802469135802,
+  11.45183883612974,
+  [
+   0.8888888888888888,
+   0.9362139917695473
+  ],
+  [
+   11.217405136107837,
+   11.673728616352665
+  ],
+  0.00205761316872428,
+  1.9156064074120362,
+  [
+   1.6314068422086512,
+   2.17655043772005
+  ],
+  3.772723597798188,
+  0.05144032921810693
+ ],
+ "b2.tree.E6_yeast.0.20.RD_WR|mem": [
+  0.8004115226337448,
+  8.72950147467113,
+  [
+   0.7633744855967078,
+   0.8353909465020576
+  ],
+  [
+   8.544705709420729,
+   8.92553148904429
+  ],
+  0.0
+ ],
+ "b2.tree.E6_yeast.0.20.PGM_IO|score": [
+  0.9300411522633745,
+  11.761316872427983,
+  [
+   0.9053497942386831,
+   0.9526748971193416
+  ],
+  [
+   11.481481481481481,
+   12.041152263374485
+  ],
+  0.01440329218106996,
+  3.0318153977568527,
+  [
+   2.700879263800986,
+   3.325768591895045
+  ],
+  8.178381700627401,
+  0.12962962962962965
+ ],
+ "b2.tree.E6_yeast.0.20.PGM_IO|mem": [
+  0.7839506172839507,
+  9.823045267489713,
+  [
+   0.7448559670781894,
+   0.8189300411522634
+  ],
+  [
+   9.421810699588477,
+   10.228446502057613
+  ],
+  0.059670781893004114,
+  1.093543792818581,
+  [
+   0.6598558497989948,
+   1.5052810620567736
+  ],
+  2.13397576628735,
+  -0.016460905349794164
+ ],
+ "b2.tree.E6_yeast.0.20.PGM_UNION|score": [
+  0.8703703703703703,
+  10.643721641214738,
+  [
+   0.8395061728395061,
+   0.897119341563786
+  ],
+  [
+   10.34769629994133,
+   10.94906963074333
+  ],
+  0.01440329218106996,
+  1.914220166543607,
+  [
+   1.5688859884065487,
+   2.232070884261736
+  ],
+  3.7691002458998524,
+  0.06995884773662553
+ ],
+ "b2.repro.E6_enron": [
+  true,
+  48,
+  0.0
+ ],
+ "b2.tree.E6_enron.0.05.RD_WR|mem": [
+  0.935672514619883,
+  26.93612256998217,
+  [
+   0.9093567251461988,
+   0.9590643274853801
+  ],
+  [
+   26.05268422844495,
+   27.773059623745723
+  ],
+  0.0
+ ],
+ "b2.tree.E6_enron.0.05.PGM_IO|score": [
+  0.9883040935672515,
+  51.9766081871345,
+  [
+   0.9765350877192982,
+   0.9970760233918129
+  ],
+  [
+   51.49985380116959,
+   52.37426900584796
+  ],
+  0.0,
+  25.040485617152335,
+  [
+   24.038191267048113,
+   26.03384609915541
+  ],
+  34509389.53408775,
+  0.052631578947368474
+ ],
+ "b2.tree.E6_enron.0.05.PGM_IO|mem": [
+  0.9619883040935673,
+  48.42690058479532,
+  [
+   0.9385964912280702,
+   0.97953216374269
+  ],
+  [
+   47.40051169590643,
+   49.37149122807018
+  ],
+  0.008771929824561403,
+  21.49077801481315,
+  [
+   19.98027664051588,
+   22.95581556891444
+  ],
+  2946923.164718098,
+  0.026315789473684292
+ ],
+ "b2.tree.E6_enron.0.05.PGM_UNION|score": [
+  0.9883040935672515,
+  51.57276597226981,
+  [
+   0.9765350877192982,
+   0.9970760233918129
+  ],
+  [
+   51.0525811374532,
+   52.01703691959447
+  ],
+  0.0,
+  24.636643402287646,
+  [
+   23.62111611784965,
+   25.66079670747721
+  ],
+  26083667.568352316,
+  0.052631578947368474
+ ],
+ "b2.tree.E6_enron.0.10.RD_WR|mem": [
+  0.9005847953216374,
+  19.506398037705956,
+  [
+   0.8654970760233918,
+   0.9298245614035088
+  ],
+  [
+   19.06485631259128,
+   19.937178084958525
+  ],
+  0.0
+ ],
+ "b2.tree.E6_enron.0.10.PGM_IO|score": [
+  0.9736842105263158,
+  48.94736842105263,
+  [
+   0.956140350877193,
+   0.9883040935672515
+  ],
+  [
+   48.03508771929825,
+   49.771929824561404
+  ],
+  0.0029239766081871343,
+  29.44097038334668,
+  [
+   28.310411481005442,
+   30.49738690176143
+  ],
+  728811449.7242064,
+  0.07309941520467844
+ ],
+ "b2.tree.E6_enron.0.10.PGM_IO|mem": [
+  0.9152046783625731,
+  42.42690058479532,
+  [
+   0.8859649122807017,
+   0.9444444444444444
+  ],
+  [
+   40.80109649122807,
+   43.96505847953216
+  ],
+  0.011695906432748537,
+  22.92050254708937,
+  [
+   21.065571988720546,
+   24.682535149649933
+  ],
+  7938871.68158904,
+  0.014619883040935755
+ ],
+ "b2.tree.E6_enron.0.10.PGM_UNION|score": [
+  0.9619883040935673,
+  47.96964380849807,
+  [
+   0.9415204678362573,
+   0.97953216374269
+  ],
+  [
+   46.99403397998751,
+   48.868699774889365
+  ],
+  0.0029239766081871343,
+  28.463245770792117,
+  [
+   27.252611318188386,
+   29.607112779296706
+  ],
+  370075854.8170656,
+  0.061403508771929904
+ ],
+ "b2.tree.E6_enron.0.15.RD_WR|mem": [
+  0.847953216374269,
+  15.745340729406,
+  [
+   0.8070175438596491,
+   0.8830409356725146
+  ],
+  [
+   15.437208623854458,
+   16.056459742116964
+  ],
+  0.0
+ ],
+ "b2.tree.E6_enron.0.15.PGM_IO|score": [
+  0.9385964912280702,
+  45.3859649122807,
+  [
+   0.9122807017543859,
+   0.9619883040935673
+  ],
+  [
+   44.0671783625731,
+   46.64327485380117
+  ],
+  0.005847953216374269,
+  29.640624182874703,
+  [
+   28.197322868858873,
+   31.04126290158171
+  ],
+  836983640.1099961,
+  0.09064327485380119
+ ],
+ "b2.tree.E6_enron.0.15.PGM_IO|mem": [
+  0.8830409356725146,
+  38.87426900584796,
+  [
+   0.847953216374269,
+   0.9152046783625731
+  ],
+  [
+   36.961988304093566,
+   40.70519005847953
+  ],
+  0.029239766081871343,
+  23.128928276441954,
+  [
+   21.074130517796153,
+   25.132103690731473
+  ],
+  9172784.250799147,
+  0.03508771929824561
+ ],
+ "b2.tree.E6_enron.0.15.PGM_UNION|score": [
+  0.9239766081871345,
+  44.16317678540674,
+  [
+   0.8947368421052632,
+   0.9502923976608187
+  ],
+  [
+   42.81000767899881,
+   45.46189438754258
+  ],
+  0.005847953216374269,
+  28.41783605600074,
+  [
+   26.91347162440929,
+   29.89035719033696
+  ],
+  358608900.8121776,
+  0.07602339181286544
+ ],
+ "b2.tree.E6_enron.0.20.RD_WR|mem": [
+  0.8216374269005848,
+  14.25225717334654,
+  [
+   0.7777777777777778,
+   0.8596491228070176
+  ],
+  [
+   13.970403895954018,
+   14.53091258736964
+  ],
+  0.0
+ ],
+ "b2.tree.E6_enron.0.20.PGM_IO|score": [
+  0.9152046783625731,
+  42.89473684210526,
+  [
+   0.8830409356725146,
+   0.9415204678362573
+  ],
+  [
+   41.309868421052634,
+   44.353801169590646
+  ],
+  0.008771929824561403,
+  28.642479668758718,
+  [
+   26.940412719907428,
+   30.253223866875288
+  ],
+  419030399.03281826,
+  0.0935672514619883
+ ],
+ "b2.tree.E6_enron.0.20.PGM_IO|mem": [
+  0.804093567251462,
+  35.134502923976605,
+  [
+   0.7660818713450293,
+   0.8450292397660819
+  ],
+  [
+   32.99700292397661,
+   37.21980994152047
+  ],
+  0.05555555555555555,
+  20.882245750630066,
+  [
+   18.63831997870007,
+   23.08546586737669
+  ],
+  1932779.6652853496,
+  -0.01754385964912286
+ ],
+ "b2.tree.E6_enron.0.20.PGM_UNION|score": [
+  0.9064327485380117,
+  41.53415431073329,
+  [
+   0.8742690058479532,
+   0.935672514619883
+  ],
+  [
+   39.911067373510825,
+   43.061641818148516
+  ],
+  0.008771929824561403,
+  27.281897137386746,
+  [
+   25.52394895330377,
+   28.94925960460409
+  ],
+  163180919.8712836,
+  0.08479532163742687
+ ],
+ "b2.tree.holm": {
+  "GoE_q28: PGM_IO|mem - RD_WR|mem": 0.0023997600239976003,
+  "GoE_q28: PGM_IO|score - RD_WR|mem": 0.0023997600239976003,
+  "GoE_q28: PGM_UNION|score - RD_WR|mem": 0.0023997600239976003,
+  "GoE_q6: PGM_IO|mem - RD_WR|mem": 0.0023997600239976003,
+  "GoE_q6: PGM_IO|score - RD_WR|mem": 0.0023997600239976003,
+  "GoE_q6: PGM_UNION|score - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q28: PGM_IO|mem - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q28: PGM_IO|score - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q28: PGM_UNION|score - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q6: PGM_IO|mem - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q6: PGM_IO|score - RD_WR|mem": 0.0023997600239976003,
+  "ReD_q6: PGM_UNION|score - RD_WR|mem": 0.0023997600239976003
+ },
+ "b2.e12.ReD_q28.rule": {
+  "condition_matched_at_least_0.895": true,
+  "condition_pool_below_0.90": true,
+  "matched_mean": 0.9027189880962744,
+  "pool_mean": 0.8901605839011699,
+  "supported": true
+ },
+ "b2.e12.ReD_q28.density": {
+  "calibration_pool": {
+   "documents": 679,
+   "entity_pairs_per_document": 12.366715758468336,
+   "relation_labels_per_entity_pair": 1.6341550553769204
+  },
+  "development_file": {
+   "documents": 487,
+   "entity_pairs_per_document": 14.373716632443532,
+   "relation_labels_per_entity_pair": 1.6384285714285713
+  },
+  "test_file": {
+   "documents": 486,
+   "entity_pairs_per_document": 15.004115226337449,
+   "relation_labels_per_entity_pair": 1.617114646187603
+  }
+ },
+ "b2.e12a.ReD_q28.2CNF_M0.0.05": [
+  0.9534728414487562,
+  0.9385418216901361,
+  0.9670880807454318,
+  0.9456361394817997,
+  0.9379367541406205,
+  0.9532502799307726,
+  0.9455782681637424
+ ],
+ "b2.e12a.ReD_q28.2CNF_M0.0.10": [
+  0.9032598087916721,
+  0.8815014595704965,
+  0.9250631143812863,
+  0.894168775108964,
+  0.883166122896005,
+  0.9056073737034916,
+  0.894155858784929
+ ],
+ "b2.e12a.ReD_q28.2CNF_M0.0.15": [
+  0.8534594189718866,
+  0.8268848759537603,
+  0.8788570794195129,
+  0.8443919353168817,
+  0.8308797206501066,
+  0.8571045204558888,
+  0.8442506644159948
+ ],
+ "b2.e12a.ReD_q28.2CNF_M0.0.20": [
+  0.803008130197531,
+  0.7717980087656793,
+  0.830735524353338,
+  0.7874784206313151,
+  0.7717122719339793,
+  0.8027816765967268,
+  0.7873682494990377
+ ],
+ "b2.e12a.ReD_q28.BOX_M0.0.05": [
+  0.9533406158083751,
+  0.9385435615630499,
+  0.9653000114277935,
+  0.9396973783058069,
+  0.9320670895480929,
+  0.9481531346819669,
+  0.9396686732105272
+ ],
+ "b2.e12a.ReD_q28.BOX_M0.0.10": [
+  0.9035002538253024,
+  0.8822469576828771,
+  0.923424055839787,
+  0.88786581391079,
+  0.8772500086616296,
+  0.8986482185361029,
+  0.8878269042629252
+ ],
+ "b2.e12a.ReD_q28.BOX_M0.0.15": [
+  0.8534305967016864,
+  0.82799986236459,
+  0.8775069587719583,
+  0.8384632617398513,
+  0.8253897323047522,
+  0.8511187882634103,
+  0.838375326642344
+ ],
+ "b2.e12a.ReD_q28.BOX_M0.0.20": [
+  0.8030023881755725,
+  0.7722877867997165,
+  0.8306271730498317,
+  0.7944746195385921,
+  0.7798156228771629,
+  0.8085860190716023,
+  0.7944572685048295
+ ],
+ "b2.e12a.ReD_q28.BOX_WR.0.05": [
+  0.9534452952035566,
+  0.9389871218713866,
+  0.9662747062147903,
+  0.9491351278554546,
+  0.9417399250013377,
+  0.9563951562014215,
+  0.9492331303021142
+ ],
+ "b2.e12a.ReD_q28.BOX_WR.0.10": [
+  0.9027981798317155,
+  0.882093921894212,
+  0.9222801240525708,
+  0.8953332919187038,
+  0.8849770034548098,
+  0.9053484899881651,
+  0.8956269335391622
+ ],
+ "b2.e12a.ReD_q28.BOX_WR.0.15": [
+  0.8524127466963307,
+  0.8256024289868586,
+  0.8767102128013369,
+  0.8405449887098636,
+  0.826799283724614,
+  0.8540700004357515,
+  0.8407956047501998
+ ],
+ "b2.e12a.ReD_q28.BOX_WR.0.20": [
+  0.8024647962282564,
+  0.7706915996738385,
+  0.8305999546187447,
+  0.7796358299467208,
+  0.763389729116425,
+  0.7951878451105456,
+  0.7798120693867587
+ ],
+ "b2.e12a.ReD_q28.CDIOC.0.05": [
+  0.9537909949215797,
+  0.9403567265180284,
+  0.9659003365858961,
+  0.9445307237688849,
+  0.9375486753804374,
+  0.9516226288641795,
+  0.9444071735674193
+ ],
+ "b2.e12a.ReD_q28.CDIOC.0.10": [
+  0.9033332611094254,
+  0.8835220495136642,
+  0.9218557278680729,
+  0.8966094340328726,
+  0.8865086855294216,
+  0.9069234614385152,
+  0.8965611834801012
+ ],
+ "b2.e12a.ReD_q28.CDIOC.0.15": [
+  0.8531196199053617,
+  0.8280523217538339,
+  0.8767487294278513,
+  0.8420606724429742,
+  0.8295239544599251,
+  0.8541660321819965,
+  0.8421311487129035
+ ],
+ "b2.e12a.ReD_q28.CDIOC.0.20": [
+  0.8030204180195688,
+  0.7761723887579624,
+  0.8292856054966102,
+  0.7919317289900875,
+  0.7784110601517416,
+  0.8052878824355322,
+  0.7919699577631825
+ ],
+ "b2.e12a.ReD_q28.LP_RESTRICTED.0.05": [
+  0.9534934950365582,
+  0.9395495529055613,
+  0.9656898941579475,
+  0.9466793681606527,
+  0.9393634586686135,
+  0.9540553773927521,
+  0.946577873463907
+ ],
+ "b2.e12a.ReD_q28.LP_RESTRICTED.0.10": [
+  0.9034186773150182,
+  0.8828246813502065,
+  0.9235374839777509,
+  0.8960051419014479,
+  0.8855661930265355,
+  0.9065136563321922,
+  0.8960514481345682
+ ],
+ "b2.e12a.ReD_q28.LP_RESTRICTED.0.15": [
+  0.8533177936772626,
+  0.8273102289486816,
+  0.8773349140476381,
+  0.8493467082972249,
+  0.8365832755113705,
+  0.8615744992786619,
+  0.8492841022006222
+ ],
+ "b2.e12a.ReD_q28.LP_RESTRICTED.0.20": [
+  0.8030431458369081,
+  0.7726212464471417,
+  0.8303069430137595,
+  0.790308079286113,
+  0.7750855937013617,
+  0.804749963683347,
+  0.7901628162058453
+ ],
+ "b2.e12a.ReD_q28.RD_PERM.0.05": [
+  0.9538855413269705,
+  0.94123881206597,
+  0.9653220254359276,
+  0.9480797789751584,
+  0.9415149851487933,
+  0.9543233660800435,
+  0.9479313344853216
+ ],
+ "b2.e12a.ReD_q28.RD_PERM.0.10": [
+  0.903331882379856,
+  0.883284279533348,
+  0.923042659105135,
+  0.8994093431101683,
+  0.8892841003991309,
+  0.9091899133810208,
+  0.89948388861101
+ ],
+ "b2.e12a.ReD_q28.RD_PERM.0.15": [
+  0.8526139221517317,
+  0.8274681535445061,
+  0.875628370033609,
+  0.8389170339529048,
+  0.8263957009715405,
+  0.8521528350925289,
+  0.8390194069300739
+ ],
+ "b2.e12a.ReD_q28.RD_PERM.0.20": [
+  0.802925025552224,
+  0.7745605021663939,
+  0.8300048817413794,
+  0.7798169173002256,
+  0.7648440993228095,
+  0.7948377793869079,
+  0.7797713189762963
+ ],
+ "b2.e12a.ReD_q28.RD_WR.0.05": [
+  0.9536058666930043,
+  0.9402076661368425,
+  0.9666359853161147,
+  0.9485370483316837,
+  0.9418993988055653,
+  0.955525625219257,
+  0.9484777397534007
+ ],
+ "b2.e12a.ReD_q28.RD_WR.0.10": [
+  0.9027189880962744,
+  0.8821401739763807,
+  0.9220687264603966,
+  0.8901605839011699,
+  0.8793737363632524,
+  0.9008816104270181,
+  0.89045070493315
+ ],
+ "b2.e12a.ReD_q28.RD_WR.0.15": [
+  0.8522274677368077,
+  0.8262408668631402,
+  0.8773769721166468,
+  0.8398074106780031,
+  0.826408389147275,
+  0.852621190759755,
+  0.840096811474207
+ ],
+ "b2.e12a.ReD_q28.RD_WR.0.20": [
+  0.8024563412014838,
+  0.7716325123780591,
+  0.8319826752067607,
+  0.7744895976745543,
+  0.7574277031472437,
+  0.7901671214271156,
+  0.7745647886549922
+ ],
+ "b2.e12b.ReD_q28.2CNF_M0|mem.0.05": [
+  0.9476362345888935,
+  [
+   0.9374226694097462,
+   0.956595474522384
+  ],
+  6.397755099596569,
+  0.9411522666658224,
+  [
+   0.9304346771351998,
+   0.9507937909326806
+  ],
+  0.006483967923071043
+ ],
+ "b2.e12b.ReD_q28.2CNF_M0|mem.0.10": [
+  0.900520229875637,
+  [
+   0.8872759704742957,
+   0.9127200087128118
+  ],
+  5.136114553425575,
+  0.8957338442715661,
+  [
+   0.8829957429101767,
+   0.9082215773478
+  ],
+  0.004786385604070853
+ ],
+ "b2.e12b.ReD_q28.2CNF_M0|mem.0.15": [
+  0.8493497266015615,
+  [
+   0.8341714596052453,
+   0.8638043474301527
+  ],
+  4.305211687323654,
+  0.8416569981275672,
+  [
+   0.825691353792624,
+   0.8568071916830845
+  ],
+  0.00769272847399427
+ ],
+ "b2.e12b.ReD_q28.2CNF_M0|mem.0.20": [
+  0.7914879240144986,
+  [
+   0.7733642584707189,
+   0.8083402394156818
+  ],
+  3.70026970503336,
+  0.7770498979785553,
+  [
+   0.7583288873020413,
+   0.7943651743988857
+  ],
+  0.014438026035943352
+ ],
+ "b2.e12b.ReD_q28.BOX_M0|mem.0.05": [
+  0.945796315064464,
+  [
+   0.9367258702751136,
+   0.953984796680525
+  ],
+  3.9734032148312304,
+  0.9334758896358013,
+  [
+   0.9233404614535784,
+   0.9425250326647877
+  ],
+  0.01232042542866274
+ ],
+ "b2.e12b.ReD_q28.BOX_M0|mem.0.10": [
+  0.8898267415756231,
+  [
+   0.8762297125010111,
+   0.9025777003842663
+  ],
+  3.404825180794051,
+  0.8772578839496554,
+  [
+   0.8636004089043561,
+   0.8903686588996608
+  ],
+  0.012568857625967711
+ ],
+ "b2.e12b.ReD_q28.BOX_M0|mem.0.15": [
+  0.845851753396233,
+  [
+   0.830050818913984,
+   0.8601810384759658
+  ],
+  3.015476426641731,
+  0.8312666746552323,
+  [
+   0.8149042838705798,
+   0.8465380981413757
+  ],
+  0.014585078741000679
+ ],
+ "b2.e12b.ReD_q28.BOX_M0|mem.0.20": [
+  0.7869952096153515,
+  [
+   0.7683961966381356,
+   0.8043031324275485
+  ],
+  2.659983961827654,
+  0.7806603393791955,
+  [
+   0.7618262658302848,
+   0.7980933691434903
+  ],
+  0.006334870236155976
+ ],
+ "b2.e12b.ReD_q28.BOX_WR|mem.0.05": [
+  0.9339672700741102,
+  [
+   0.9224494482082068,
+   0.9446560386249634
+  ],
+  5.341258313457416,
+  0.9313145764028979,
+  [
+   0.9195674287741231,
+   0.9420934054208397
+  ],
+  0.002652693671212236
+ ],
+ "b2.e12b.ReD_q28.BOX_WR|mem.0.10": [
+  0.8859929780078541,
+  [
+   0.8708835089419779,
+   0.9005517487512387
+  ],
+  4.307164835027518,
+  0.8807968845954621,
+  [
+   0.8651138336856958,
+   0.89556630486011
+  ],
+  0.005196093412392022
+ ],
+ "b2.e12b.ReD_q28.BOX_WR|mem.0.15": [
+  0.8355150659664249,
+  [
+   0.8170875830949693,
+   0.8520232487701862
+  ],
+  3.6958303700571986,
+  0.8248939263778365,
+  [
+   0.8067513292272537,
+   0.8421783210357179
+  ],
+  0.010621139588588346
+ ],
+ "b2.e12b.ReD_q28.BOX_WR|mem.0.20": [
+  0.7900381196643235,
+  [
+   0.7701674424906942,
+   0.8090820067541291
+  ],
+  3.2688334087851048,
+  0.7648770362122981,
+  [
+   0.7441294366951489,
+   0.7846942175084863
+  ],
+  0.02516108345202539
+ ],
+ "b2.e12b.ReD_q28.CDIOC|mem.0.05": [
+  0.9451091668734175,
+  [
+   0.9346034846963903,
+   0.9544301101861423
+  ],
+  1.579249781756372,
+  0.9385598109210399,
+  [
+   0.9271180144139555,
+   0.9486534700972954
+  ],
+  0.0065493559523776
+ ],
+ "b2.e12b.ReD_q28.CDIOC|mem.0.10": [
+  0.891697039054184,
+  [
+   0.8769714055449348,
+   0.9045593776550014
+  ],
+  1.1789993978355753,
+  0.8881128683709035,
+  [
+   0.8739266809503746,
+   0.901263436868702
+  ],
+  0.00358417068328043
+ ],
+ "b2.e12b.ReD_q28.CDIOC|mem.0.15": [
+  0.8449339337592752,
+  [
+   0.828292626554597,
+   0.8611301701073066
+  ],
+  0.9575841717792288,
+  0.8382264747102643,
+  [
+   0.8213413193963522,
+   0.8549640153392749
+  ],
+  0.006707459049010822
+ ],
+ "b2.e12b.ReD_q28.CDIOC|mem.0.20": [
+  0.7986340651656926,
+  [
+   0.7800917959430507,
+   0.8176043650885053
+  ],
+  0.8365826582079656,
+  0.7928191305448951,
+  [
+   0.7745934742864324,
+   0.8112939976539861
+  ],
+  0.005814934620797518
+ ],
+ "b2.e12b.ReD_q28.LP_RESTRICTED|mem.0.05": [
+  0.9454176221252767,
+  [
+   0.9347627731179261,
+   0.9546822258333507
+  ],
+  7.013082369689633,
+  0.9426495188131321,
+  [
+   0.9318863053145761,
+   0.9521190889053014
+  ],
+  0.0027681033121446097
+ ],
+ "b2.e12b.ReD_q28.LP_RESTRICTED|mem.0.10": [
+  0.895482250462046,
+  [
+   0.88304076229404,
+   0.9073006827517489
+  ],
+  5.385989748123595,
+  0.8868794703190879,
+  [
+   0.8739305843732491,
+   0.8992474033090464
+  ],
+  0.008602780142958122
+ ],
+ "b2.e12b.ReD_q28.LP_RESTRICTED|mem.0.15": [
+  0.8437643346656483,
+  [
+   0.8279662640319215,
+   0.8582671857802883
+  ],
+  4.454558206995687,
+  0.8417197056833925,
+  [
+   0.8258276732282354,
+   0.8561161692077301
+  ],
+  0.0020446289822557695
+ ],
+ "b2.e12b.ReD_q28.LP_RESTRICTED|mem.0.20": [
+  0.7991650987793891,
+  [
+   0.7821353980849846,
+   0.8150157907306574
+  ],
+  3.8757948098001607,
+  0.7807800960921943,
+  [
+   0.7626808089215743,
+   0.7972361367337194
+  ],
+  0.018385002687194785
+ ],
+ "b2.e12b.ReD_q28.RD_PERM|mem.0.05": [
+  0.945305507886451,
+  [
+   0.9358627528790207,
+   0.9537524054485352
+  ],
+  5.4484063557739,
+  0.9388995419371093,
+  [
+   0.92902152156672,
+   0.9476849464015349
+  ],
+  0.006405965949341619
+ ],
+ "b2.e12b.ReD_q28.RD_PERM|mem.0.10": [
+  0.8895725655028047,
+  [
+   0.8763902833651454,
+   0.9017200492464321
+  ],
+  4.320798626904332,
+  0.8886274515175673,
+  [
+   0.8756178522745018,
+   0.9011812879060652
+  ],
+  0.0009451139852374446
+ ],
+ "b2.e12b.ReD_q28.RD_PERM|mem.0.15": [
+  0.8441692952497353,
+  [
+   0.8292666552601358,
+   0.857950461284482
+  ],
+  3.7487564635415804,
+  0.8313234441047833,
+  [
+   0.8149381504334177,
+   0.8465592752058148
+  ],
+  0.012845851144951959
+ ],
+ "b2.e12b.ReD_q28.RD_PERM|mem.0.20": [
+  0.7890585642533616,
+  [
+   0.7710209564740756,
+   0.8057853010915708
+  ],
+  3.2329680979213236,
+  0.7706922731545226,
+  [
+   0.751694919866088,
+   0.7878232339684592
+  ],
+  0.018366291098839027
+ ],
+ "b2.e12b.ReD_q28.RD_WR|mem.0.05": [
+  0.9412730368502003,
+  [
+   0.9304946063717402,
+   0.9508465514436051
+  ],
+  5.889397289853099,
+  0.9357780384840144,
+  [
+   0.9244324750850661,
+   0.9460355274494625
+  ],
+  0.005494998366185833
+ ],
+ "b2.e12b.ReD_q28.RD_WR|mem.0.10": [
+  0.8862898049585167,
+  [
+   0.8711508767636511,
+   0.9009688863832315
+  ],
+  4.6609240898899165,
+  0.8760194042582105,
+  [
+   0.8600874517805059,
+   0.8912110041105945
+  ],
+  0.01027040070030627
+ ],
+ "b2.e12b.ReD_q28.RD_WR|mem.0.15": [
+  0.8408925778425107,
+  [
+   0.8225863775887585,
+   0.8580727414967
+  ],
+  3.9810330309486637,
+  0.8278720373022077,
+  [
+   0.8092154855158814,
+   0.8457874018822087
+  ],
+  0.013020540540302994
+ ],
+ "b2.e12b.ReD_q28.RD_WR|mem.0.20": [
+  0.7931009860788447,
+  [
+   0.7733179115061687,
+   0.8122441950730644
+  ],
+  3.465036523246499,
+  0.7651401633292108,
+  [
+   0.7441229372956005,
+   0.784205169735116
+  ],
+  0.027960822749633962
+ ],
+ "b2.e12b.size.ReD_q28.2CNF_M0|mem": [
+  0.900520229875637,
+  7.124561964143135,
+  6.912463336233275,
+  0.21209862790986023
+ ],
+ "b2.e12b.size.ReD_q28.BOX_M0|mem": [
+  0.8898267415756231,
+  8.822900905824612,
+  8.192857352213226,
+  0.6300435536113866
+ ],
+ "b2.e12b.size.ReD_q28.BOX_WR|mem": [
+  0.8859929780078541,
+  10.561910471331073,
+  10.333288196604256,
+  0.22862227472681695
+ ],
+ "b2.e12b.size.ReD_q28.CDIOC|mem": [
+  0.891697039054184,
+  11.82810016214661,
+  11.655097172191157,
+  0.17300298995545305
+ ],
+ "b2.e12b.size.ReD_q28.LP_RESTRICTED|mem": [
+  0.895482250462046,
+  4.620411587691401,
+  4.547492390751791,
+  0.07291919693961013
+ ],
+ "b2.e12b.size.ReD_q28.RD_PERM|mem": [
+  0.8895725655028047,
+  5.441289066334528,
+  5.417834274244436,
+  0.02345479209009227
+ ],
+ "b2.e12b.size.ReD_q28.RD_WR|mem": [
+  0.8862898049585167,
+  3.863225217581953,
+  3.7628706374697245,
+  0.10035458011222831
+ ],
+ "b2.e12b.contrast.ReD_q28.2CNF_M0|mem - RD_WR|mem": [
+  3.2613367465611827,
+  [
+   3.1283886944781916,
+   3.3969757031482364
+  ],
+  9.588710057608669,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q28.BOX_M0|mem - RD_WR|mem": [
+  4.959675688242658,
+  [
+   4.7465783166464375,
+   5.177877215562003
+  ],
+  31.117962344265845,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q28.CDIOC|mem - RD_WR|mem": [
+  7.964874944564656,
+  [
+   7.524036088996263,
+   8.402646652219026
+  ],
+  249.84247301918106,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q28.RD_PERM|mem - RD_WR|mem": [
+  1.578063848752576,
+  [
+   1.4680206835073415,
+   1.6897018624078748
+  ],
+  2.9856889000581077,
+  0.0015998400159984002
+ ],
+ "b2.e12.ReD_q6.rule": {
+  "condition_matched_at_least_0.895": true,
+  "condition_pool_below_0.90": false,
+  "matched_mean": 0.9033990075598533,
+  "pool_mean": 0.9141244119699211,
+  "supported": false
+ },
+ "b2.e12.ReD_q6.density": {
+  "calibration_pool": {
+   "documents": 558,
+   "entity_pairs_per_document": 10.593189964157705,
+   "relation_labels_per_entity_pair": 1.5166638470647944
+  },
+  "development_file": {
+   "documents": 425,
+   "entity_pairs_per_document": 11.548235294117648,
+   "relation_labels_per_entity_pair": 1.5024449877750612
+  },
+  "test_file": {
+   "documents": 417,
+   "entity_pairs_per_document": 12.191846522781775,
+   "relation_labels_per_entity_pair": 1.4846577498033044
+  }
+ },
+ "b2.e12a.ReD_q6.2CNF_M0.0.05": [
+  0.9541764993814287,
+  0.9377616492302143,
+  0.9686049107203856,
+  0.9524785109970685,
+  0.9445941762912593,
+  0.9601052566461332,
+  0.9524296777435489
+ ],
+ "b2.e12a.ReD_q6.2CNF_M0.0.10": [
+  0.903498168838997,
+  0.8797730787309924,
+  0.9251746556848919,
+  0.8995271480586966,
+  0.8877757105487272,
+  0.9107422996605964,
+  0.8996685270100124
+ ],
+ "b2.e12a.ReD_q6.2CNF_M0.0.15": [
+  0.8537221024977285,
+  0.8249806889396271,
+  0.8800496145406036,
+  0.8398486250044993,
+  0.8253913783378038,
+  0.8538425548349762,
+  0.8397495104857535
+ ],
+ "b2.e12a.ReD_q6.2CNF_M0.0.20": [
+  0.8032083024713151,
+  0.7710813821184183,
+  0.8315232271666189,
+  0.7893796127647069,
+  0.773033025279137,
+  0.8047101581038283,
+  0.7894042435916807
+ ],
+ "b2.e12a.ReD_q6.BOX_M0.0.05": [
+  0.9540974166462838,
+  0.9372008704702746,
+  0.9691470065633327,
+  0.9443708973753845,
+  0.9348574941527303,
+  0.9537292240513228,
+  0.9442709450903953
+ ],
+ "b2.e12a.ReD_q6.BOX_M0.0.10": [
+  0.9040399750349983,
+  0.8779284781139712,
+  0.9262137254963905,
+  0.8992023536920402,
+  0.8867462702750462,
+  0.9107018839406554,
+  0.8990244520264874
+ ],
+ "b2.e12a.ReD_q6.BOX_M0.0.15": [
+  0.8532599238590005,
+  0.8201728489192102,
+  0.8826026167694576,
+  0.84657611659195,
+  0.8306419559638054,
+  0.8613193902928633,
+  0.8466833527596245
+ ],
+ "b2.e12a.ReD_q6.BOX_M0.0.20": [
+  0.8028599088864177,
+  0.7657624661110581,
+  0.8354724879033875,
+  0.7893240701212004,
+  0.7712924695586466,
+  0.8065331717212318,
+  0.7894231992672196
+ ],
+ "b2.e12a.ReD_q6.BOX_WR.0.05": [
+  0.95399777393811,
+  0.9358283086528478,
+  0.9695212277154867,
+  0.955215913051867,
+  0.9464525953703473,
+  0.963739104273606,
+  0.9551919726797743
+ ],
+ "b2.e12a.ReD_q6.BOX_WR.0.10": [
+  0.9034902940299699,
+  0.8780502059840615,
+  0.9267671234221896,
+  0.9085994526831289,
+  0.8966595749986525,
+  0.9199555263255681,
+  0.9086685761784756
+ ],
+ "b2.e12a.ReD_q6.BOX_WR.0.15": [
+  0.8535314158051401,
+  0.8234637709949822,
+  0.8817289433181822,
+  0.8471943226046599,
+  0.8321267179593013,
+  0.8627007630269099,
+  0.8472080209448898
+ ],
+ "b2.e12a.ReD_q6.BOX_WR.0.20": [
+  0.8032912674408694,
+  0.7699073124857723,
+  0.8357219312518585,
+  0.793510152961006,
+  0.7765336031103883,
+  0.8107784049637615,
+  0.7935462252234827
+ ],
+ "b2.e12a.ReD_q6.CDIOC.0.05": [
+  0.9539681213841368,
+  0.934295821120566,
+  0.9710254293872557,
+  0.9509038571653018,
+  0.9414458078822516,
+  0.9603621063525949,
+  0.9508026778314631
+ ],
+ "b2.e12a.ReD_q6.CDIOC.0.10": [
+  0.9037158161514365,
+  0.8759892544210288,
+  0.9278393208360329,
+  0.8940480031363325,
+  0.880242646509445,
+  0.9081674389745311,
+  0.8939157181768861
+ ],
+ "b2.e12a.ReD_q6.CDIOC.0.15": [
+  0.8540282684131596,
+  0.8231585130817367,
+  0.8839693914852513,
+  0.8488473994597011,
+  0.8333502445586248,
+  0.8649631579030375,
+  0.848545390015369
+ ],
+ "b2.e12a.ReD_q6.CDIOC.0.20": [
+  0.8039585782503125,
+  0.7681823054333011,
+  0.840075071491037,
+  0.8033934877705919,
+  0.7862582173826849,
+  0.8216398748392871,
+  0.8031353340960558
+ ],
+ "b2.e12a.ReD_q6.LP_RESTRICTED.0.05": [
+  0.9542112679133465,
+  0.9381213284566855,
+  0.9685882701474989,
+  0.9525669013626039,
+  0.9449981831432648,
+  0.9598177106930167,
+  0.952529752702484
+ ],
+ "b2.e12a.ReD_q6.LP_RESTRICTED.0.10": [
+  0.9033231393359086,
+  0.8797580065420088,
+  0.9243983776544201,
+  0.9047763837619129,
+  0.8938725027156064,
+  0.9158121937974181,
+  0.9049358619459861
+ ],
+ "b2.e12a.ReD_q6.LP_RESTRICTED.0.15": [
+  0.8534099917404728,
+  0.825662304043185,
+  0.8796375106589651,
+  0.8361399877663233,
+  0.8219821263321488,
+  0.850268932819864,
+  0.8360872853104804
+ ],
+ "b2.e12a.ReD_q6.LP_RESTRICTED.0.20": [
+  0.8032312276692346,
+  0.7712040164043801,
+  0.8334457705548575,
+  0.7862935990687873,
+  0.7702772219063951,
+  0.8017263470803407,
+  0.7863617690727355
+ ],
+ "b2.e12a.ReD_q6.RD_PERM.0.05": [
+  0.9541915672856669,
+  0.9359357992604057,
+  0.9702110038836431,
+  0.9518606371240304,
+  0.942839254910933,
+  0.959918432377861,
+  0.9518154864771112
+ ],
+ "b2.e12a.ReD_q6.RD_PERM.0.10": [
+  0.9039491626474425,
+  0.8803074384347205,
+  0.9267093788349937,
+  0.9049330598417911,
+  0.893452025354558,
+  0.9165822544235704,
+  0.9048257198458809
+ ],
+ "b2.e12a.ReD_q6.RD_PERM.0.15": [
+  0.8533343300839265,
+  0.8264930011187162,
+  0.8794176399636399,
+  0.8403308864766329,
+  0.826586109825639,
+  0.8541737705437631,
+  0.8403687123274816
+ ],
+ "b2.e12a.ReD_q6.RD_PERM.0.20": [
+  0.8027204520561977,
+  0.7691875589280007,
+  0.8341459213865603,
+  0.7935553207125203,
+  0.7767337979816131,
+  0.81014349246727,
+  0.7936377247055945
+ ],
+ "b2.e12a.ReD_q6.RD_WR.0.05": [
+  0.9539263843501284,
+  0.9362829426745033,
+  0.9692832997144889,
+  0.9566492715618788,
+  0.9481934636493929,
+  0.9652574622982847,
+  0.9566224592852572
+ ],
+ "b2.e12a.ReD_q6.RD_WR.0.10": [
+  0.9033990075598533,
+  0.8770071311091245,
+  0.9268275184631981,
+  0.9141244119699211,
+  0.9025852675024756,
+  0.9254791221562687,
+  0.9141815849257265
+ ],
+ "b2.e12a.ReD_q6.RD_WR.0.15": [
+  0.853111178045104,
+  0.822978240387365,
+  0.8819321639697483,
+  0.8436633660296059,
+  0.8283862828430278,
+  0.8593331036731056,
+  0.8438441622737647
+ ],
+ "b2.e12a.ReD_q6.RD_WR.0.20": [
+  0.8030117580863768,
+  0.7680738133304738,
+  0.8368155431044838,
+  0.7993742676766259,
+  0.7830359780681749,
+  0.8167671159027818,
+  0.7995693456307219
+ ],
+ "b2.e12b.ReD_q6.2CNF_M0|mem.0.05": [
+  0.9502656704628052,
+  [
+   0.9382443631070941,
+   0.9609334640760439
+  ],
+  3.0032871622959165,
+  0.9515360827044405,
+  [
+   0.9396942796325869,
+   0.9624675535715747
+  ],
+  -0.001270412241635266
+ ],
+ "b2.e12b.ReD_q6.2CNF_M0|mem.0.10": [
+  0.890682552367193,
+  [
+   0.8739588068495147,
+   0.9076198031498999
+  ],
+  2.3689690252179294,
+  0.8901874862352247,
+  [
+   0.873061163048416,
+   0.9067332075024183
+  ],
+  0.0004950661319682581
+ ],
+ "b2.e12b.ReD_q6.2CNF_M0|mem.0.15": [
+  0.8446267231998801,
+  [
+   0.8249865759177263,
+   0.8646043146617738
+  ],
+  1.9487226976670713,
+  0.837446192052544,
+  [
+   0.8174357050708285,
+   0.8573540312082139
+  ],
+  0.007180531147336078
+ ],
+ "b2.e12b.ReD_q6.2CNF_M0|mem.0.20": [
+  0.8080843073338622,
+  [
+   0.7867905492190003,
+   0.8282154372079455
+  ],
+  1.6913899934103331,
+  0.7946208650043672,
+  [
+   0.7729397846208287,
+   0.8152552218378787
+  ],
+  0.013463442329494923
+ ],
+ "b2.e12b.ReD_q6.BOX_M0|mem.0.05": [
+  0.9499205591836997,
+  [
+   0.9376394220822676,
+   0.9612606053941851
+  ],
+  2.037561211054181,
+  0.9349624772564782,
+  [
+   0.9197874724066597,
+   0.9491141629261457
+  ],
+  0.014958081927221478
+ ],
+ "b2.e12b.ReD_q6.BOX_M0|mem.0.10": [
+  0.8930018142264085,
+  [
+   0.8758923067031058,
+   0.9093085121413497
+  ],
+  1.6820710406696997,
+  0.8903756425591539,
+  [
+   0.8725123762445622,
+   0.9072116989274395
+  ],
+  0.00262617166725454
+ ],
+ "b2.e12b.ReD_q6.BOX_M0|mem.0.15": [
+  0.8432284854894302,
+  [
+   0.8223689682452056,
+   0.8629029154133094
+  ],
+  1.4535538426738384,
+  0.8373747715633507,
+  [
+   0.8160116281483011,
+   0.8573101502502019
+  ],
+  0.0058537139260794735
+ ],
+ "b2.e12b.ReD_q6.BOX_M0|mem.0.20": [
+  0.8005967515397477,
+  [
+   0.7784372436040696,
+   0.8234530002429951
+  ],
+  1.3033046488602893,
+  0.7913505478314558,
+  [
+   0.7693273661467357,
+   0.8145568577141012
+  ],
+  0.009246203708291989
+ ],
+ "b2.e12b.ReD_q6.BOX_WR|mem.0.05": [
+  0.9509093078716123,
+  [
+   0.9396644027577868,
+   0.9606553475645593
+  ],
+  3.4296514841307495,
+  0.9558550646899887,
+  [
+   0.944858771224972,
+   0.965395988920209
+  ],
+  -0.00494575681837639
+ ],
+ "b2.e12b.ReD_q6.BOX_WR|mem.0.10": [
+  0.8936036042851216,
+  [
+   0.8769083934445226,
+   0.9087123292252229
+  ],
+  2.523422893766946,
+  0.8977334577828862,
+  [
+   0.8817661992939599,
+   0.9129562975508979
+  ],
+  -0.004129853497764513
+ ],
+ "b2.e12b.ReD_q6.BOX_WR|mem.0.15": [
+  0.8512542201425349,
+  [
+   0.8329174702252892,
+   0.8682678048298857
+  ],
+  2.0852389284533346,
+  0.8455483416950355,
+  [
+   0.8268490750058316,
+   0.8637778674724758
+  ],
+  0.0057058784474994795
+ ],
+ "b2.e12b.ReD_q6.BOX_WR|mem.0.20": [
+  0.796040279091452,
+  [
+   0.7750736437566973,
+   0.8172440634279838
+  ],
+  1.726046644932101,
+  0.7874308570614507,
+  [
+   0.7663015662785227,
+   0.8081077808390381
+  ],
+  0.008609422030001368
+ ],
+ "b2.e12b.ReD_q6.CDIOC|mem.0.05": [
+  0.9539827574230405,
+  [
+   0.9428395565395993,
+   0.9637612800905327
+  ],
+  1.2156834435808985,
+  0.9490306408467452,
+  [
+   0.9366061280087191,
+   0.9596399899150557
+  ],
+  0.004952116576295351
+ ],
+ "b2.e12b.ReD_q6.CDIOC|mem.0.10": [
+  0.9009371225618935,
+  [
+   0.8850046473999902,
+   0.9165586748271657
+  ],
+  0.977529020193685,
+  0.8972675151536593,
+  [
+   0.8811091290827092,
+   0.9126131276412821
+  ],
+  0.003669607408234188
+ ],
+ "b2.e12b.ReD_q6.CDIOC|mem.0.15": [
+  0.8380131394578896,
+  [
+   0.8178673807699879,
+   0.8587486887601369
+  ],
+  0.8061175616684707,
+  0.8357689560115099,
+  [
+   0.8158934290234199,
+   0.8564562722128074
+  ],
+  0.002244183446379666
+ ],
+ "b2.e12b.ReD_q6.CDIOC|mem.0.20": [
+  0.7934584839521366,
+  [
+   0.769851776065196,
+   0.816445542819652
+  ],
+  0.6769006395825958,
+  0.7936649122161188,
+  [
+   0.7704505477401021,
+   0.8166300421249587
+  ],
+  -0.0002064282639822057
+ ],
+ "b2.e12b.ReD_q6.LP_RESTRICTED|mem.0.05": [
+  0.9489915816480962,
+  [
+   0.937119270047495,
+   0.9597865627637829
+  ],
+  3.1024186102365388,
+  0.9489915816480962,
+  [
+   0.937119270047495,
+   0.9597865627637829
+  ],
+  0.0
+ ],
+ "b2.e12b.ReD_q6.LP_RESTRICTED|mem.0.10": [
+  0.8947555806824915,
+  [
+   0.8792017643859485,
+   0.9104791375611765
+  ],
+  2.4263267278087817,
+  0.8994870398760388,
+  [
+   0.8836439435721476,
+   0.9147583120017241
+  ],
+  -0.004731459193547338
+ ],
+ "b2.e12b.ReD_q6.LP_RESTRICTED|mem.0.15": [
+  0.8494319861249472,
+  [
+   0.8302557278400742,
+   0.8680046722061252
+  ],
+  2.0170891513953597,
+  0.8356877151240887,
+  [
+   0.8160150686750012,
+   0.8556693013291292
+  ],
+  0.01374427100085851
+ ],
+ "b2.e12b.ReD_q6.LP_RESTRICTED|mem.0.20": [
+  0.8074947308505349,
+  [
+   0.7862871307866705,
+   0.8277258757086798
+  ],
+  1.725190181069633,
+  0.792213434505171,
+  [
+   0.7706357005730757,
+   0.8128944525117904
+  ],
+  0.015281296345363904
+ ],
+ "b2.e12b.ReD_q6.RD_PERM|mem.0.05": [
+  0.948010698902273,
+  [
+   0.9360015065950644,
+   0.9587919051272401
+  ],
+  2.6785158217060703,
+  0.947239886980382,
+  [
+   0.9353852864419719,
+   0.9580682601325872
+  ],
+  0.0007708119218909903
+ ],
+ "b2.e12b.ReD_q6.RD_PERM|mem.0.10": [
+  0.8927073824753765,
+  [
+   0.8765984610242542,
+   0.9084949742119777
+  ],
+  2.031439351129323,
+  0.8945650093179125,
+  [
+   0.8781827242587714,
+   0.9103218658448425
+  ],
+  -0.0018576268425359865
+ ],
+ "b2.e12b.ReD_q6.RD_PERM|mem.0.15": [
+  0.8445366893763574,
+  [
+   0.8255177580572349,
+   0.8623615192385695
+  ],
+  1.7031972555771173,
+  0.8401887814934138,
+  [
+   0.8209479144712908,
+   0.8588273867043018
+  ],
+  0.004347907882943591
+ ],
+ "b2.e12b.ReD_q6.RD_PERM|mem.0.20": [
+  0.8010622600060904,
+  [
+   0.7795276721593621,
+   0.8223164359989102
+  ],
+  1.4525413927601734,
+  0.7929462872451495,
+  [
+   0.771595749658675,
+   0.8140842210360149
+  ],
+  0.008115972760940893
+ ],
+ "b2.e12b.ReD_q6.RD_WR|mem.0.05": [
+  0.9511724403415012,
+  [
+   0.9399784232919793,
+   0.9612420393895406
+  ],
+  3.561294356286363,
+  0.9532090205008006,
+  [
+   0.942067833166057,
+   0.9631057316882751
+  ],
+  -0.002036580159299417
+ ],
+ "b2.e12b.ReD_q6.RD_WR|mem.0.10": [
+  0.8868498141808284,
+  [
+   0.8700112159418003,
+   0.9019263768178882
+  ],
+  2.6001419850945027,
+  0.9020679652652794,
+  [
+   0.8864827074631106,
+   0.9168598371512301
+  ],
+  -0.015218151084451015
+ ],
+ "b2.e12b.ReD_q6.RD_WR|mem.0.15": [
+  0.8472598676903923,
+  [
+   0.8292345136845877,
+   0.8645516441075461
+  ],
+  2.1949425213369573,
+  0.8435036477246399,
+  [
+   0.825286125037858,
+   0.8609266859551551
+  ],
+  0.003756219965752372
+ ],
+ "b2.e12b.ReD_q6.RD_WR|mem.0.20": [
+  0.8005647338237121,
+  [
+   0.7793962037547656,
+   0.8209746102460959
+  ],
+  1.8613635521487084,
+  0.7974312809900196,
+  [
+   0.7764319773406584,
+   0.8178077110609927
+  ],
+  0.003133452833692485
+ ],
+ "b2.e12b.size.ReD_q6.2CNF_M0|mem": [
+  0.890682552367193,
+  3.4007510844937228,
+  3.3869720789926214,
+  0.013779005501101338
+ ],
+ "b2.e12b.size.ReD_q6.BOX_M0|mem": [
+  0.8930018142264085,
+  3.385812709604306,
+  3.3615594450962356,
+  0.024253264508070416
+ ],
+ "b2.e12b.size.ReD_q6.BOX_WR|mem": [
+  0.8936036042851216,
+  3.4351700090966273,
+  3.4963705625647847,
+  -0.06120055346815745
+ ],
+ "b2.e12b.size.ReD_q6.CDIOC|mem": [
+  0.9009371225618935,
+  3.702139931964411,
+  3.646418814662734,
+  0.05572111730167695
+ ],
+ "b2.e12b.size.ReD_q6.LP_RESTRICTED|mem": [
+  0.8947555806824915,
+  2.8542520571344174,
+  2.880886725664883,
+  -0.0266346685304657
+ ],
+ "b2.e12b.size.ReD_q6.RD_PERM|mem": [
+  0.8927073824753765,
+  2.8642145469291505,
+  2.891510044188094,
+  -0.027295497258943424
+ ],
+ "b2.e12b.size.ReD_q6.RD_WR|mem": [
+  0.8868498141808284,
+  2.2735119650519255,
+  2.373232094651776,
+  -0.09972012959985044
+ ],
+ "b2.e12b.contrast.ReD_q6.2CNF_M0|mem - RD_WR|mem": [
+  1.1272391194417974,
+  [
+   1.074073274999726,
+   1.1824472860454944
+  ],
+  2.1844031153107033,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q6.BOX_M0|mem - RD_WR|mem": [
+  1.1123007445523807,
+  [
+   1.0548399000206834,
+   1.1710108253630416
+  ],
+  2.1619014275958492,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q6.CDIOC|mem - RD_WR|mem": [
+  1.4286279669124857,
+  [
+   1.3396944293551671,
+   1.517694990356648
+  ],
+  2.691905877351453,
+  0.0015998400159984002
+ ],
+ "b2.e12b.contrast.ReD_q6.RD_PERM|mem - RD_WR|mem": [
+  0.5907025818772251,
+  [
+   0.5389170638911858,
+   0.6429128144977722
+  ],
+  1.505979970031967,
+  0.0015998400159984002
+ ],
+ "b2.e12.data": {
+  "dev_documents": 500,
+  "dev_sha256": "051ee1d057204a5d08ef5502beacdadf191245b5eaf0e29ec2c607cf002c016f",
+  "duplicates_of_evaluated_test_documents": 0,
+  "duplicates_of_training_documents": 0,
+  "eligible_documents": 499,
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "encoding_device": "cuda",
+  "tracks": {
+   "ReD_q28": {
+    "documents": 487,
+    "entity_pairs": 7000,
+    "title_groups": 487
+   },
+   "ReD_q6": {
+    "documents": 425,
+    "entity_pairs": 4908,
+    "title_groups": 425
+   }
+  }
+ },
+ "b2.e14.E6_emotions": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 0.3224022148812261,
+   "median_ms": 0.1955650000127207
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.2950086115752805,
+   "median_ms": 0.18277899994245672
+  },
+  "membership_test": {
+   "mean_ms": 0.1214916859537857,
+   "median_ms": 0.09829999999055872
+  },
+  "per_input_ms": {
+   "clamped_bounds": 0.1780388016537803,
+   "couplings": 0.0012026446275432278,
+   "marginal_logits": 0.0009057355365550678
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.32847976859925404,
+   "median_ms": 0.16135999999278283
+  },
+  "processes": 1,
+  "q": 6,
+  "regions": 121,
+  "threads": 1
+ },
+ "b2.e14.E6_enron": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 6.1476224152064844,
+   "median_ms": 5.547029000013026
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 10.774613646203388,
+   "median_ms": 10.39003649998449
+  },
+  "membership_test": {
+   "mean_ms": 0.15246307894914127,
+   "median_ms": 0.14173049999044451
+  },
+  "per_input_ms": {
+   "clamped_bounds": 19.764816845029557,
+   "couplings": 0.2154020263155047,
+   "marginal_logits": 0.012078514620224114
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 1.1334587543833337,
+   "median_ms": 1.039303499851485
+  },
+  "processes": 1,
+  "q": 53,
+  "regions": 342,
+  "threads": 1
+ },
+ "b2.e14.E6_scene": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 0.1673860848844789,
+   "median_ms": 0.14646099998572026
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.04954194202477136,
+   "median_ms": 0.03982699990956462
+  },
+  "membership_test": {
+   "mean_ms": 0.0845846149069239,
+   "median_ms": 0.08098299986158963
+  },
+  "per_input_ms": {
+   "clamped_bounds": 0.08442074741222268,
+   "couplings": 0.0015576645959333533,
+   "marginal_logits": 0.0015514968943320104
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.1324675010355293,
+   "median_ms": 0.11731800009329163
+  },
+  "processes": 1,
+  "q": 6,
+  "regions": 483,
+  "threads": 1
+ },
+ "b2.e14.E6_yeast": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 0.42585815226499074,
+   "median_ms": 0.40771650003534887
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.584334298358497,
+   "median_ms": 0.568713999996362
+  },
+  "membership_test": {
+   "mean_ms": 0.0904873662554673,
+   "median_ms": 0.0841185000126643
+  },
+  "per_input_ms": {
+   "clamped_bounds": 0.49756487242813197,
+   "couplings": 0.0029800987657435754,
+   "marginal_logits": 0.0008151563785456043
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.25424208230085577,
+   "median_ms": 0.23956400013958046
+  },
+  "processes": 1,
+  "q": 14,
+  "regions": 486,
+  "threads": 1
+ },
+ "b2.e14.GoE_q28": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 1.907148811001889,
+   "median_ms": 1.7099570000027597
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 3.455997191997767,
+   "median_ms": 3.1068225000012717
+  },
+  "membership_test": {
+   "mean_ms": 0.11863550000055056,
+   "median_ms": 0.10739099997181256
+  },
+  "per_input_ms": {
+   "clamped_bounds": 2.5064286909999964,
+   "couplings": 0.021291036999969037,
+   "marginal_logits": 0.0020331260000148177
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 1.0969198290009672,
+   "median_ms": 0.9811429999899701
+  },
+  "processes": 1,
+  "q": 28,
+  "regions": 1000,
+  "threads": 1
+ },
+ "b2.e14.GoE_q6": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 0.13712374900171653,
+   "median_ms": 0.12629400004016134
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.06059355899901675,
+   "median_ms": 0.0572894999777418
+  },
+  "membership_test": {
+   "mean_ms": 0.07712347599920122,
+   "median_ms": 0.06941300000562478
+  },
+  "per_input_ms": {
+   "clamped_bounds": 0.1318990219999705,
+   "couplings": 0.00477496999997129,
+   "marginal_logits": 0.004354798999997911
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.1264162959995474,
+   "median_ms": 0.11624100000062754
+  },
+  "processes": 1,
+  "q": 6,
+  "regions": 1000,
+  "threads": 1
+ },
+ "b2.e14.ReD_q28": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 1.9247014840004795,
+   "median_ms": 1.8614280000974759
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.5366610940016017,
+   "median_ms": 0.40158900003461895
+  },
+  "membership_test": {
+   "mean_ms": 0.10986274200081425,
+   "median_ms": 0.10453700008383748
+  },
+  "per_input_ms": {
+   "clamped_bounds": 1.9726127660001114,
+   "couplings": 0.07789586800004145,
+   "marginal_logits": 0.008206951000147455
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.5175661699936427,
+   "median_ms": 0.4946530000324856
+  },
+  "processes": 1,
+  "q": 28,
+  "regions": 1000,
+  "threads": 1
+ },
+ "b2.e14.ReD_q6": {
+  "bound_batch": 64,
+  "clause_extraction_and_closure": {
+   "mean_ms": 0.13507904399943982,
+   "median_ms": 0.12556849998190955
+  },
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "exact_counting": {
+   "mean_ms": 0.07888002499873892,
+   "median_ms": 0.08038850000957609
+  },
+  "membership_test": {
+   "mean_ms": 0.0769408909992535,
+   "median_ms": 0.07036199997401127
+  },
+  "per_input_ms": {
+   "clamped_bounds": 0.1278366740000365,
+   "couplings": 0.007817970000019159,
+   "marginal_logits": 0.009966819000055693
+  },
+  "pgm_max_marginals": {
+   "mean_ms": 0.11338253700307632,
+   "median_ms": 0.10385500002030312
+  },
+  "processes": 1,
+  "q": 6,
+  "regions": 1000,
+  "threads": 1
+ },
+ "b2.tree.fit": {
+  "GoE_q6": [
+   true,
+   15,
+   11397
+  ],
+  "GoE_q28": [
+   true,
+   378,
+   11397
+  ],
+  "ReD_q6": [
+   true,
+   15,
+   7393
+  ],
+  "ReD_q28": [
+   true,
+   378,
+   10555
+  ],
+  "E6_emotions": [
+   true,
+   15,
+   266
+  ],
+  "E6_scene": [
+   true,
+   15,
+   1083
+  ],
+  "E6_yeast": [
+   true,
+   91,
+   1087
+  ],
+  "E6_enron": [
+   true,
+   1378,
+   765
+  ]
+ },
+ "b2.d.n_contrasts": [
+  96,
+  96
+ ],
+ "b2.d.smallest_diff": [
+  "GoE_q6",
+  "0.20",
+  "PGM_UNION|score",
+  0.1851758676240389,
+  [
+   0.16535117628032653,
+   0.20609641767571635
+  ]
+ ],
+ "b2.d.largest_diff": 29.640624182874703,
+ "b2.d.ratio_range_010.lang": [
+  1.2112215982465637,
+  27055.244577723024
+ ],
+ "b2.d.ratio_range_010.bench": [
+  1.552801901708918,
+  728811449.7242064
+ ],
+ "b2.d.cov_range_010.RD_WR|mem": [
+  0.8760194042582105,
+  0.9027450980392158
+ ],
+ "b2.d.max_empty.RD_WR|mem": 0.008228195282501372,
+ "b2.d.cov_range_010.PGM_IO|score": [
+  0.9095081967213116,
+  0.9736842105263158
+ ],
+ "b2.d.max_empty.PGM_IO|score": 0.07246376811594203,
+ "b2.d.cov_range_010.PGM_IO|mem": [
+  0.8621399176954733,
+  0.9152046783625731
+ ],
+ "b2.d.max_empty.PGM_IO|mem": 0.07867494824016563,
+ "b2.d.cov_range_010.PGM_UNION|score": [
+  0.9026915113871635,
+  0.9619883040935673
+ ],
+ "b2.d.max_empty.PGM_UNION|score": 0.07246376811594203,
+ "b2.d.own_membership_reduction": [
+  0.024493731918997064,
+  7.760233918128655,
+  32,
+  32
+ ],
+ "b2.d.frontier": [
+  65,
+  27,
+  4
+ ],
+ "b2.d.union_chimera_010": {
+  "GoE_q6": [
+   0.8794567062818336,
+   0.989247311827957,
+   1767.0
+  ],
+  "GoE_q28": [
+   0.4493362460090741,
+   0.7835657872626449,
+   11902.0
+  ],
+  "ReD_q6": [
+   0.8118346670582189,
+   0.9994126716100139,
+   13621.0
+  ],
+  "ReD_q28": [
+   0.4658626328699918,
+   0.9871218315617334,
+   24460.0
+  ]
+ },
+ "b2.d.interval_chimera_max": 0.0,
+ "b2.d.never_cooccurring_010": {
+  "E6_emotions": {
+   "RD_WR|mem": [
+    168,
+    174,
+    0.9655172413793104
+   ],
+   "PGM_IO|score": [
+    0,
+    159,
+    0.0
+   ],
+   "PGM_IO|mem": [
+    0,
+    139,
+    0.0
+   ],
+   "PGM_UNION|score": [
+    32,
+    159,
+    0.20125786163522014
+   ]
+  },
+  "E6_scene": {
+   "RD_WR|mem": [
+    265,
+    266,
+    0.9962406015037594
+   ],
+   "PGM_IO|score": [
+    0,
+    640,
+    0.0
+   ],
+   "PGM_IO|mem": [
+    0,
+    525,
+    0.0
+   ],
+   "PGM_UNION|score": [
+    244,
+    640,
+    0.38125
+   ]
+  },
+  "E6_yeast": {
+   "RD_WR|mem": [
+    1450,
+    1450,
+    1.0
+   ],
+   "PGM_IO|score": [
+    0,
+    1139,
+    0.0
+   ],
+   "PGM_IO|mem": [
+    0,
+    578,
+    0.0
+   ],
+   "PGM_UNION|score": [
+    23,
+    1139,
+    0.02019315188762072
+   ]
+  },
+  "E6_enron": {
+   "RD_WR|mem": [
+    202270,
+    238540,
+    0.8479500293451832
+   ],
+   "PGM_IO|score": [
+    0,
+    238839,
+    0.0
+   ],
+   "PGM_IO|mem": [
+    0,
+    191519,
+    0.0
+   ],
+   "PGM_UNION|score": [
+    782,
+    238839,
+    0.003274172141065739
+   ]
+  }
+ },
+ "b2.d.tree_vs_marginal_interval": [
+  6,
+  [
+   "E6_emotions",
+   "E6_yeast"
+  ],
+  15.749276759884282,
+  12.871745419479268
+ ],
+ "b2.d.additive_vs_tree_interval": [
+  8,
+  {
+   "GoE_q6": [
+    1.9183617313100865,
+    2.8019286403085824
+   ],
+   "GoE_q28": [
+    6.5795940889118985,
+    15.749276759884282
+   ],
+   "ReD_q6": [
+    3.3869720789926214,
+    3.983006526287775
+   ],
+   "ReD_q28": [
+    6.912463336233275,
+    12.844178789107701
+   ],
+   "E6_emotions": [
+    4.275998060073165,
+    4.454545454545454
+   ],
+   "E6_scene": [
+    1.969949584340093,
+    2.579710144927536
+   ],
+   "E6_yeast": [
+    11.00995087308172,
+    11.312757201646091
+   ],
+   "E6_enron": [
+    23.667724854080113,
+    42.42690058479532
+   ]
+  }
+ ],
+ "b2.d.ratio_bench_max_mantissa": 7.288114497242065,
+ "b2.d.frontier_dominated": 65,
+ "b2.d.frontier_not_dominated": 31,
+ "b2.design": {
+  "reading_rule": [
+   0.895,
+   0.9
+  ],
+  "halvings": 1000,
+  "ridge": 0.0001,
+  "hidden_units": 16,
+  "epochs": 500,
+  "cpu_ghz": 2.0,
+  "max_inputs": 1000,
+  "batch": 64,
+  "sets_checked_per_dataset": 48
+ },
+ "b2.d.e12.ReD_q28.ci_reach_nominal": [
+  9,
+  27,
+  28
+ ],
+ "b2.d.e12.ReD_q28.quadratic_shift": [
+  0.005494998366185833,
+  0.01027040070030627,
+  0.013020540540302994,
+  0.027960822749633962
+ ],
+ "b2.d.e12.ReD_q28.quadratic_gap_dev": [
+  0.008726963149799705,
+  0.013710195041483297,
+  0.009107422157489276,
+  0.006899013921155328
+ ],
+ "b2.d.e12.ReD_q28.quadratic_gap_pool": [
+  0.014221961515985537,
+  0.023980595741789568,
+  0.02212796269779227,
+  0.03485983667078929
+ ],
+ "b2.d.e12.ReD_q28.ratio_range": [
+  2.9856889000581077,
+  249.84247301918106
+ ],
+ "b2.d.e12.ReD_q6.ci_reach_nominal": [
+  27,
+  28,
+  28
+ ],
+ "b2.d.e12.ReD_q6.quadratic_shift": [
+  -0.002036580159299417,
+  -0.015218151084451015,
+  0.003756219965752372,
+  0.003133452833692485
+ ],
+ "b2.d.e12.ReD_q6.quadratic_gap_dev": [
+  -0.001172440341501213,
+  0.0131501858191716,
+  0.002740132309607679,
+  -0.000564733823712027
+ ],
+ "b2.d.e12.ReD_q6.quadratic_gap_pool": [
+  -0.00320902050080063,
+  -0.0020679652652794145,
+  0.006496352275360051,
+  0.002568719009980458
+ ],
+ "b2.d.e12.ReD_q6.ratio_range": [
+  1.505979970031967,
+  2.691905877351453
+ ],
+ "b2.d.e12.ratio_range_both": [
+  1.505979970031967,
+  249.84247301918106
+ ],
+ "b2.d.e14.bounds_by_q": {
+  "E6_emotions": [
+   6,
+   0.1780388016537803
+  ],
+  "E6_enron": [
+   53,
+   19.764816845029557
+  ],
+  "E6_scene": [
+   6,
+   0.08442074741222268
+  ],
+  "E6_yeast": [
+   14,
+   0.49756487242813197
+  ],
+  "GoE_q28": [
+   28,
+   2.5064286909999964
+  ],
+  "GoE_q6": [
+   6,
+   0.1318990219999705
+  ],
+  "ReD_q28": [
+   28,
+   1.9726127660001114
+  ],
+  "ReD_q6": [
+   6,
+   0.1278366740000365
+  ]
+ },
+ "b2.d.e14.closure_median_by_q": {
+  "E6_emotions": [
+   6,
+   0.1955650000127207
+  ],
+  "E6_enron": [
+   53,
+   5.547029000013026
+  ],
+  "E6_scene": [
+   6,
+   0.14646099998572026
+  ],
+  "E6_yeast": [
+   14,
+   0.40771650003534887
+  ],
+  "GoE_q28": [
+   28,
+   1.7099570000027597
+  ],
+  "GoE_q6": [
+   6,
+   0.12629400004016134
+  ],
+  "ReD_q28": [
+   28,
+   1.8614280000974759
+  ],
+  "ReD_q6": [
+   6,
+   0.12556849998190955
+  ]
+ },
+ "b2.d.e14.pgm_median_by_q": {
+  "E6_emotions": [
+   6,
+   0.16135999999278283
+  ],
+  "E6_enron": [
+   53,
+   1.039303499851485
+  ],
+  "E6_scene": [
+   6,
+   0.11731800009329163
+  ],
+  "E6_yeast": [
+   14,
+   0.23956400013958046
+  ],
+  "GoE_q28": [
+   28,
+   0.9811429999899701
+  ],
+  "GoE_q6": [
+   6,
+   0.11624100000062754
+  ],
+  "ReD_q28": [
+   28,
+   0.4946530000324856
+  ],
+  "ReD_q6": [
+   6,
+   0.10385500002030312
+  ]
+ },
+ "b2.d.e14.membership_range": [
+  0.06941300000562478,
+  0.14173049999044451
+ ],
+ "b2.d.e14.counting_max_median": 10.39003649998449,
+ "b2.d.e14.couplings_range": [
+  0.0012026446275432278,
+  0.2154020263155047
+ ],
+ "data.goe_training_file_comments": 43410,
+ "data.red_training_file_documents": 3053,
+ "descriptive.clause_structure": {
+  "GoE_q6": {
+   "RD_WR": {
+    "mean_gap": 2.6725168756027,
+    "mean_gap_2clauses": 2.687560270009643,
+    "share_regions_empty": 0.0
+   },
+   "2CNF_M0": {
+    "mean_gap": 2.658052073288332,
+    "mean_gap_2clauses": 2.345805207328833,
+    "share_regions_empty": 0.0
+   }
+  },
+  "GoE_q28": {
+   "RD_WR": {
+    "mean_gap": 26.79787849566056,
+    "mean_gap_2clauses": 332.94811957569914,
+    "share_regions_empty": 0.0
+   },
+   "2CNF_M0": {
+    "mean_gap": 25.62950819672131,
+    "mean_gap_2clauses": 282.0227579556413,
+    "share_regions_empty": 0.0
+   }
+  },
+  "ReD_q6": {
+   "RD_WR": {
+    "mean_gap": 3.65514336553236,
+    "mean_gap_2clauses": 5.0388530455867535,
+    "share_regions_empty": 0.0
+   },
+   "2CNF_M0": {
+    "mean_gap": 4.352661100458684,
+    "mean_gap_2clauses": 3.7231123092698692,
+    "share_regions_empty": 0.0
+   }
+  },
+  "ReD_q28": {
+   "RD_WR": {
+    "mean_gap": 11.075893771286784,
+    "mean_gap_2clauses": 65.78541050444677,
+    "share_regions_empty": 0.0013713658804168952
+   },
+   "2CNF_M0": {
+    "mean_gap": 18.018962366737288,
+    "mean_gap_2clauses": 124.7521207033058,
+    "share_regions_empty": 0.0
+   }
+  }
+ },
+ "descriptive.goe_q6_example": {
+  "test_region_zero_based": 16,
+  "candidate_zero_based": 12,
+  "a": [
+   "disapproval"
+  ],
+  "b": [
+   "neutral"
+  ],
+  "fixed_true": [],
+  "fixed_false": [
+   "admiration",
+   "approval",
+   "annoyance",
+   "gratitude"
+  ],
+  "forbidden_union": [
+   "neutral",
+   "disapproval"
+  ],
+  "third": [],
+  "quadratic_size": 3,
+  "marginal_interval_size": 4,
+  "interval_projection_size": 4,
+  "n_raters": 5
+ },
+ "descriptive.coverage_by_retained_raters": {
+  "GoE_q6": {
+   "1\u20132": {
+    "comments": 122,
+    "coverage": 0.9508196721311475
+   },
+   "3": {
+    "comments": 3474,
+    "coverage": 0.9128766071771253
+   },
+   "\u22654": {
+    "comments": 1589,
+    "coverage": 0.876903713027061
+   }
+  },
+  "GoE_q28": {
+   "1\u20132": {
+    "comments": 122,
+    "coverage": 0.8975409836065574
+   },
+   "3": {
+    "comments": 3474,
+    "coverage": 0.9004989445403954
+   },
+   "\u22654": {
+    "comments": 1589,
+    "coverage": 0.9075833857772184
+   }
+  }
+ },
+ "descriptive.re_docred_candidate_types": {
+  "ReD_q28": {
+   "swaps_with_observed_union": 22,
+   "matched_swaps_with_observed_union": 17,
+   "swap": {
+    "n": 2961,
+    "excluded": 2949
+   },
+   "cross": {
+    "n": 16271,
+    "excluded": 16007
+   }
+  },
+  "ReD_q6": {
+   "swaps_with_observed_union": 63,
+   "matched_swaps_with_observed_union": 37,
+   "swap": {
+    "n": 1670,
+    "excluded": 1670
+   },
+   "cross": {
+    "n": 8287,
+    "excluded": 8278
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "PASS": true,
+  "bound_soundness_violations": 0,
+  "r_le_s_violations": 0,
+  "counter_vs_original_mismatches": 0,
+  "counter_vs_enumeration_mismatches": 0,
+  "exact_clamped_max_abs_error": 2.6645352591003757e-15,
+  "membership_consistency_mismatches": {},
+  "tau_mem_le_tau_score_RD_WR": true,
+  "lp_restricted_checks": {
+    "consistency_mismatches": {},
+    "inf_threshold_full_space": true
+  }
+}

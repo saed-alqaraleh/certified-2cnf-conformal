@@ -1,0 +1,15 @@
+{
+  "phase_b_results_sha256": "99ee4db8b2f8ec4ee4035eae9eff8ed693b7562419d7a7a17b6fc82c65f4a3a2",
+  "results_block": "cal+assess|test",
+  "track": "ReD_q28",
+  "epsilon": "0.10",
+  "difference": "2CNF_M0|mem - RD_WR|mem",
+  "mean_bits": 3.14959269876355,
+  "paired_ci95_bits": [
+    3.0188410671720356,
+    3.283563386493648
+  ],
+  "paired_bootstrap_replicates": 10000,
+  "mean_size_ratio": 8.874050103663247,
+  "coverage_difference": 0.01971444001335565
+}

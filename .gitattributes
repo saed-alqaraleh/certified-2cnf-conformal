@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json -text
+*.tex -text
+*.npz binary
+*.npy binary
+*.png binary
+SHA256SUMS.txt text eol=lf
+
+plans/*.md -text
+
+figure_data/fig2_frontier_data.csv text eol=lf

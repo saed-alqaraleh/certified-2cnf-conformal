@@ -1,0 +1,15 @@
+{
+  "figure_data/fig1_example.json": "f85a7f3bba196e272cb9313118819ff1cf26d96cfbdda5d4a06bcff9dafc282a",
+  "figure_data/fig2_frontier_data.csv": "dca06422a36b6af482c0feb44fd209ec070d8b324914eae7f9e75b6656316995",
+  "figure_data/fig2_registered_contrast.json": "1c99191428ef5f88ae9919f6d5bcd3878ca4e2ad1994f0b2055b2b2e2d36c75a",
+  "figures/fig1_overview.pdf": "367935e3d45f62af865f7a6fe8f21161a27a5cd10223784261c566e7f6732f8c",
+  "figures/fig2_frontier.pdf": "8494641f16de245ab0dfba81dadbf6d0656d474b28492ba6cccd6bb9d7a30144",
+  "figures/fig3_coherence.pdf": "bb1d21b0bc4de440dbf54468b4ab90959f3d7442e7af81049a54348150cc07d9",
+  "figures/fig3_example.pdf": "ebb2287a54c550030512fd1f2a611438942cc03e33cc8c516a58f4b4b047bc24",
+  "figures/fig4_coverage.pdf": "1d3e8e10ed01d1239c8c8b72cd00e381feb40cc2960addaa5ddbb21c0680d0a2",
+  "scripts/article_figstyle.py": "5ec02bda000a5d06a62c5739880958a02117f1af585a7464ebee4b93f57cf612",
+  "scripts/asset_functions.py": "f30e6032906d43ec2a880e607f49e3d441c05a6a0d045d9f2bc1d8933d704245",
+  "scripts/make_fig2_frontier.py": "b73cac93260981904faa7a02c2093788545158396bf185551b34eac73b2e0835",
+  "scripts/make_fig3_example_cards.py": "eca4877c044d3ee68907c694194b61cda42606b49f7fb2c1ca10df3d50bd1846",
+  "scripts/reproduce_assets.py": "e1d6178998e570c783665da6536a312f109eec1e85bf51402b503bbb797891d5"
+}

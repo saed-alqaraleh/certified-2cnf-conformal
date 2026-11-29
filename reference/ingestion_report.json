@@ -1,0 +1,182 @@
+{
+  "structural_errors": [],
+  "decision_rules": {
+    "R1": {
+      "GoE_q6": true,
+      "GoE_q28": true,
+      "ReD_q6": false,
+      "ReD_q28": true
+    },
+    "R2": {
+      "GoE_q6": {
+        "score_calibrated_gap": 0.739690341978245,
+        "membership_calibrated_gap": 0.6205003709078497,
+        "shrinks_materially": false
+      },
+      "GoE_q28": {
+        "score_calibrated_gap": 19.16381954280521,
+        "membership_calibrated_gap": 6.2921513305673695,
+        "shrinks_materially": true
+      },
+      "ReD_q6": {
+        "score_calibrated_gap": 0.9858982888738386,
+        "membership_calibrated_gap": -0.025412633896385844,
+        "shrinks_materially": true
+      },
+      "ReD_q28": {
+        "score_calibrated_gap": 12.023628263117425,
+        "membership_calibrated_gap": 1.2803940159799516,
+        "shrinks_materially": true
+      }
+    },
+    "R5": {
+      "GoE_q6: BOX_M0|mem - RD_WR|mem": {
+        "mean": 0.706394401871049,
+        "ci95": [
+          0.689611019794446,
+          0.7232978595871337
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q6: 2CNF_M0|mem - RD_WR|mem": {
+        "mean": 0.08589403096319927,
+        "ci95": [
+          0.08063906958865404,
+          0.09144573899478603
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q6: RD_PERM|mem - RD_WR|mem": {
+        "mean": 0.00328832101272573,
+        "ci95": [
+          0.0004587907785744787,
+          0.0061336644185820835
+        ],
+        "holm_p": 0.023397660233976603,
+        "supported": true
+      },
+      "GoE_q6: CDIOC|mem - RD_WR|mem": {
+        "mean": 1.1715824443011358,
+        "ci95": [
+          1.1319830560439637,
+          1.2111099740306868
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q28: BOX_M0|mem - RD_WR|mem": {
+        "mean": 7.293341009957179,
+        "ci95": [
+          7.236586758927929,
+          7.350682094955372
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q28: 2CNF_M0|mem - RD_WR|mem": {
+        "mean": 1.0011896793898087,
+        "ci95": [
+          0.9913402780108636,
+          1.0112231429235807
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q28: RD_PERM|mem - RD_WR|mem": {
+        "mean": 0.4947258249684822,
+        "ci95": [
+          0.4860945858022022,
+          0.5034089103108207
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "GoE_q28: CDIOC|mem - RD_WR|mem": {
+        "mean": 10.059975532618703,
+        "ci95": [
+          9.893910133047848,
+          10.222651620551765
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q6: BOX_M0|mem - RD_WR|mem": {
+        "mean": 0.9883273504444594,
+        "ci95": [
+          0.9336291741147681,
+          1.0432212321824872
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q6: 2CNF_M0|mem - RD_WR|mem": {
+        "mean": 1.0137399843408452,
+        "ci95": [
+          0.9644108200272764,
+          1.0645728341277676
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q6: RD_PERM|mem - RD_WR|mem": {
+        "mean": 0.5182779495363177,
+        "ci95": [
+          0.471384609187654,
+          0.5658868590534536
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q6: CDIOC|mem - RD_WR|mem": {
+        "mean": 1.2731867200109575,
+        "ci95": [
+          1.1863508917463315,
+          1.3604582527697529
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q28: BOX_M0|mem - RD_WR|mem": {
+        "mean": 4.429986714743501,
+        "ci95": [
+          4.229211699871736,
+          4.635946922830834
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q28: 2CNF_M0|mem - RD_WR|mem": {
+        "mean": 3.14959269876355,
+        "ci95": [
+          3.0188410671720356,
+          3.283563386493648
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q28: RD_PERM|mem - RD_WR|mem": {
+        "mean": 1.6549636367747123,
+        "ci95": [
+          1.5444908404346995,
+          1.7666341540932986
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      },
+      "ReD_q28: CDIOC|mem - RD_WR|mem": {
+        "mean": 7.892226534721432,
+        "ci95": [
+          7.4559134505199465,
+          8.33136774207719
+        ],
+        "holm_p": 0.0031996800319968005,
+        "supported": true
+      }
+    },
+    "R5_any_primary_contrast_unsupported": false
+  },
+  "notes": [],
+  "plan_sha256": "ac321dc21e2d4629af299aedd9878c37a1d33fb69c33b554725c5cb8a6cedf3e"
+}

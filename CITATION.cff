@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "From Scores to Logic: Certified Pairwise Exclusions for Multi-Label Conformal Prediction"
+authors:
+  - family-names: Alqaraleh
+    given-names: Saed
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/saed-alqaraleh/certified-2cnf-conformal"
+keywords:
+  - conformal prediction
+  - multi-label classification
+  - uncertainty quantification
+  - Boolean constraints
+  - 2-SAT
+  - structured prediction
+  - reproducible research

@@ -1,0 +1,16 @@
+# Reproduction scope
+
+| Level | Evidence and verification |
+|---|---|
+| Mathematical algorithms | Original synthetic verification plus independent enumeration of satisfiability, entailment, score-set inclusion and nesting; tree estimators checked against brute force. |
+| Confirmatory numerical replay | 20 checkpoints, 960 method/threshold cells, region and unit decisions, cluster-weighted size and coverage, chimeric counts, exact-count flags and empty sets. |
+| Confirmatory inference | All 880 paired contrasts and archived coverage, size and chimera confidence intervals recomputed from the original group-weighted draws; all 16 primary p-values and Holm adjustments reconstructed. |
+| Post-confirmatory inference | Twenty additional Holm adjustments recomputed from archived p-values; original E12/E13 resampling and E14 timing measurements are archived, not independently rerun. |
+| Manuscript tables | 1,490 generated register entries and 24 table files reproduced byte-for-byte; additional descriptive values checked separately. The final inline clause-structure table is exported as CSV. The contribution summary table is explanatory prose, not an experimental output. |
+| Manuscript figures | Numerical frontier inputs and registered contrast verified against original results. The supplied frontier and label-only example scripts generate outputs on demand; the example omits the source comment. The earlier overview generator reproduces the geometry, not the exact final editable artwork. Coherence and coverage use the original numerical generator. Original figure fingerprints are retained. The separately pinned artwork environment is recorded in `requirements-artwork.txt`; the default replay environment is pinned in `requirements-figures.txt`. |
+| Frozen models | All 40 model/support file and scientific parameter hashes verified. Original features reconstructed for the four OpenML benchmarks. Model-level evaluation at all four levels verified for Emotions, Scene and Yeast (2,160 threshold/array checks); Enron's full model evaluation was not completed. Language raw-file checks and split reconstruction are verified. Full language encoder and model evaluation are not verified. |
+| Full re-fit | Fitting operators and frozen protocols are supplied; a complete end-to-end refit has not been verified. |
+
+Group maps were reconstructed from pinned upstream annotations with the original eligibility, overlap, ordering and grouping rules. They preserve integer indices and original group ordering for reproducible seeded draws; they do not include original text, source IDs or rater identifiers. Candidate-type indicators identify directional swap and cross-region constructions without raw label vectors. They are not a guarantee of anonymity against linkage.
+
+The original confirmatory checkpoint bytes are unchanged. Timings refer to measurements on the original machine; no new hardware measurement is represented as a published result. Some original result JSON fields preserve IEEE non-finite values where scientifically meaningful. Exact counting is distinct from polynomial-time construction and membership. No unconditional empirical guarantee of exchangeability is made.
