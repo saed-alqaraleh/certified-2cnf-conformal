@@ -7,6 +7,12 @@ authors:
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/saed-alqaraleh/certified-2cnf-conformal"
+date-released: 2026-11-29
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24663835"
+    description: "Zenodo research artifact record"
+url: "https://github.com/saed-alqaraleh/certified-2cnf-conformal/releases/tag/v1.0.0"
 keywords:
   - conformal prediction
   - multi-label classification

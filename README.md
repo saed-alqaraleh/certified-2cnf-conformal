@@ -1,8 +1,22 @@
 # From Scores to Logic: Certified Pairwise Exclusions for Multi-Label Conformal Prediction
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663835.svg)](https://doi.org/10.5281/zenodo.24663835) [![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/saed-alqaraleh/certified-2cnf-conformal/releases/tag/v1.0.0) [![Verification](https://github.com/saed-alqaraleh/certified-2cnf-conformal/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/certified-2cnf-conformal/actions/workflows/verify.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Research implementation and reproducibility materials for certified 2-CNF prediction sets. A learned, input-dependent quadratic score is converted into unary and binary exclusions using sound clamped upper bounds. The representation supports construction, membership and satisfiability without enumerating the label powerset. Calibration of the formula's own membership score controls expected within-cluster miscoverage under the independence and cluster-exchangeability conditions in the article. Exact model counting is an evaluation operation, not a polynomial-time inference claim.
 
 **Research areas:** conformal prediction · multi-label classification · uncertainty quantification · Boolean constraints · 2-SAT · structured prediction
+
+## Research artifact and availability
+
+| Resource | Persistent access |
+|---|---|
+| Versioned research implementation | [v1.0.0 release](https://github.com/saed-alqaraleh/certified-2cnf-conformal/releases/tag/v1.0.0) |
+| Zenodo record | [10.5281/zenodo.24663835](https://doi.org/10.5281/zenodo.24663835) |
+| Numerical evidence and provenance | [Results mapping](docs/RESULTS_MAP.md) · [Source provenance](docs/SOURCE_PROVENANCE.md) |
+| Verification and reproduction | [Reproduction scope](docs/REPRODUCTION_SCOPE.md) · [Automated verification](https://github.com/saed-alqaraleh/certified-2cnf-conformal/actions/workflows/verify.yml) |
+| Original benchmark data | [Provider links and exact dataset identifiers](data/README.md) |
+
+The versioned public source release includes the implementation, frozen analysis protocols and configurations, numerical evaluation checkpoints, statistical replay code, numerical register, and table- and figure-generation scripts. The archived numerical evidence supports CPU-based verification without downloading the original datasets or fitted models. Source datasets are obtained from their original providers. Frozen-model evaluation additionally requires the separate matching model archive (40 parameter/support artifacts), whose checksum and inventory are recorded in the repository; the ZIP is not included in the source release. See [model replay](docs/MODEL_REPLAY.md) for access requirements and verification commands.
 
 ## Experimental scope
 
@@ -92,4 +106,8 @@ The coverage theorem assumes independent fitting and selection before calibratio
 
 ## Citation and license
 
-Citation information is provided in [CITATION.cff](CITATION.cff). The original software is licensed under the [MIT License](LICENSE). Third-party datasets and data-derived artifacts are governed separately; see [data usage](docs/DATA_USAGE.md).
+For reproducible research, cite the versioned software release and its archival DOI. Citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+Alqaraleh, S. (2026). *From Scores to Logic: Certified Pairwise Exclusions for Multi-Label Conformal Prediction* (v1.0.0) [Research software]. [Zenodo record](https://doi.org/10.5281/zenodo.24663835) · [Source release](https://github.com/saed-alqaraleh/certified-2cnf-conformal/releases/tag/v1.0.0).
+
+The original software is licensed under the [MIT License](LICENSE). Third-party datasets and data-derived artifacts are governed separately; see [data usage](docs/DATA_USAGE.md).
